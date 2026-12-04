@@ -116,7 +116,7 @@ const field = (line, key) => { const m = line.match(new RegExp(`${key}: '((?:[^'
     let hit = 0;
     const next = lines.map(line => {
       if (!line.includes('title:') || (!line.includes(`'${isbn}'`) && !line.includes(`/${isbn}.jpg`))) return line;
-      const tags = field(line, 'tags') !== '' || /tags: \[\]/.test(line) ? (line.match(/tags: \[[^\]]*\]/) || ['tags: []'])[0] : 'tags: []';
+      const tags = (line.match(/tags: \[[^\]]*\]/) || ['tags: []'])[0];
       const parts = [
         `title: '${esc(succ.title)}'`, `author: '${esc(succ.author)}'`, `publisher: '${esc(succ.publisher)}'`,
         `price: ${succ.price}`, `originalPrice: ${succ.orig || succ.price}`, `discount: '${(succ.pct || '0%').trim()}'`,
