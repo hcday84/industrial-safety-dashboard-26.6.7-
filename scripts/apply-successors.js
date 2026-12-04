@@ -18,7 +18,6 @@ const BOOKS_FILE = path.join(ROOT, 'books_data.js');
 const DRY_RUN = process.argv.includes('--dry-run');
 const CONCURRENCY = 6;
 const PLACEHOLDER_BYTES = 34150;
-const STATUS = { '001': '판매중', '002': '품절', '003': '절판', '008': '예약판매', '010': '품절' };
 
 const dec = s => s.replace(/&amp;/g, '&').replace(/&#40;/g, '(').replace(/&#41;/g, ')').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ');
 const norm = s => s.replace(/20\d\d년?(판)?/g, '').replace(/[\s·・ㆍ,.\-()[\]&+/!:~'"]/g, '');
