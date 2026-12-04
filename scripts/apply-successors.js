@@ -69,8 +69,6 @@ async function pool(items, fn) {
   await Promise.all(Array.from({ length: CONCURRENCY }, async () => { while (q.length) await fn(q.shift()); }));
 }
 
-const field = (line, key) => { const m = line.match(new RegExp(`${key}: '((?:[^'\\\\]|\\\\.)*)'`)); return m ? m[1].replace(/\\(.)/g, '$1') : ''; };
-
 (async () => {
   const src = fs.readFileSync(BOOKS_FILE, 'utf8');
   const REAL_BOOKS = new Function(src + ';return REAL_BOOKS')();
