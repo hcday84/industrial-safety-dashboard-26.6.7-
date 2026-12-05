@@ -45,12 +45,14 @@ function parseSearch(html) {
   return out;
 }
 
+const FETCH_TIMEOUT_MS = 15000;
+
 async function search(keyword) {
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
-      const r = await fetch('https://search.kyobobook.co.kr/search?keyword=' + encodeURIComponent(keyword) + '&len=40', { headers: { 'User-Agent': 'Mozilla/5.0' } });
+      const r = await fetch('https://search.kyobobook.co.kr/search?keyword=' + encodeURIComponent(keyword) + '&len=40', { headers: { 'User-Agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(FETCH_TIMEOUT_MS) });
       if (r.ok) return parseSearch(await r.text());
-    } catch (e) { /* 재시도 */ }
+    } catch (e) { /* 재시도(타임아웃 포함) */ }
     await new Promise(res => setTimeout(res, 1500 * (attempt + 1)));
   }
   return null;
@@ -58,7 +60,7 @@ async function search(keyword) {
 
 async function isPlaceholder(isbn) {
   try {
-    const r = await fetch(`https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/${isbn}.jpg`);
+    const r = await fetch(`https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/${isbn}.jpg`, { signal: AbortSignal.timeout(FETCH_TIMEOUT_MS) });
     return !r.ok || (await r.arrayBuffer()).byteLength === PLACEHOLDER_BYTES;
   } catch (e) { return true; }
 }
