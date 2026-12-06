@@ -215,18 +215,52 @@ function parseExamItems(items) {
   const only2027 = (list, allowed, roundOf) => allowed == null ? list
     : list.filter(x => !String(x.writtenApply || x.writtenExam || x.date || '').startsWith('2027') || allowed.includes(roundOf(x)));
 
+  // 2027년 기능사 종목별 시행회(일반 검정) — 같은 공고의 '기능사 종목별 시행회' 표. '상시' = 상시검정 종목, '' = 미시행
+  const CRAFT_ROUNDS_2027 = {
+    '3D프린터운용': '1234', '가스': '1234', '가스텅스텐아크용접': '1234', '거푸집': '1234', '건설재료시험': '124',
+    '공조냉동기계': '1234', '굴착기운전': '상시', '귀금속가공': '24', '금속재창호': '24', '기계가공조립': '124',
+    '기중기운전': '1234', '농기계운전': '234', '도배': '1234', '로더운전': '1234', '롤러운전': '124',
+    '목재가공': '4', '미장': '2', '방수': '1234', '배관': '24', '버섯종균': '234',
+    '복어조리': '124', '불도저운전': '24', '비계': '124', '산림': '123', '선체건조': '3',
+    '승강기': '1234', '식육처리': '124', '식품가공': '123', '신재생에너지발전설비(태양광)': '234', '실내건축': '1234',
+    '양식조리': '상시', '열처리': '12', '온수온돌': '1234', '원예': '2', '웹디자인': '1234',
+    '위험물': '1234', '유기농업': '1234', '유리시공': '3', '이산화탄소가스아크용접': '1234', '일식조리': '상시',
+    '임업종묘': '1', '자동차보수도장': '234', '자동차정비': '1234', '자동차차체수리': '124', '전기': '1234',
+    '전산응용건축제도': '1234', '전산응용기계제도': '1234', '제과': '상시', '제빵': '상시', '조경': '1234',
+    '조적': '12', '조주': '1234', '종자': '123', '주조': '4', '중식조리': '상시',
+    '지게차운전': '상시', '천공기운전': '124', '천장크레인운전': '124', '축산': '234', '측량': '134',
+    '컨테이너크레인운전': '24', '콘크리트': '123', '타워크레인운전': '14', '타일': '1234', '판금제관': '1',
+    '펄프종이제조': '2', '플라스틱창호': '2', '피복아크용접': '1234', '한식조리': '상시', '화학분석': '1234',
+    '화훼장식': '1234',
+  };
+  // 2027년 기능장 종목별 시행회 — '기능장 종목별 시행회' 표
+  const MASTER_ROUNDS_2027 = {
+    '가스': '81·82', '금형': '81', '배관': '81·82', '산림': '82', '용접': '81·82',
+    '위험물': '81·82', '자동차정비': '81·82', '전기': '81·82', '조리': '81·82',
+  };
+  // 상시검정 종목은 2027 정기 회차 대신 안내 카드 하나를 둔다(year로 연도 정리에 쓰임)
+  const ALWAYS_2027 = { round: '2027년 상시검정', year: 2027, writtenApply: '상시 접수 (큐넷 상시검정 일정에서 날짜·시험장 선택)', writtenExam: '상시', writtenResult: '응시 후 발표', practicalApply: '상시', practicalExam: '상시', practicalResult: '응시 후 발표' };
+
   Object.values(CERTIFICATIONS).forEach(cert => {
     const n = cert.name;
     // 운전면허·상시 자격증 제외
     if (n.includes('운전면허') || n.includes('운전기능사') || n === 'SQLD') return;
     // 수시검정 신설 종목·일부 회차만 시행하는 종목은 certs_data.js의 자체 일정 유지
     if (cert.ownSchedule) return;
+    const key = n.replace(/s/g, '');
     if (n.endsWith('기능장') || n.includes('기능장(')) {
-      cert.schedules  = SCHEDULES.기능장.schedules;
-      cert.milestones = SCHEDULES.기능장.milestones;
+      const allowed = MASTER_ROUNDS_2027[key.replace('기능장', '')];
+      cert.schedules  = only2027(SCHEDULES.기능장.schedules, allowed, s => s.round.slice(0, 2));
+      cert.milestones = only2027(SCHEDULES.기능장.milestones, allowed, m => m.label.slice(0, 2));
     } else if (n.endsWith('기능사') || n.includes('기능사(')) {
-      cert.schedules  = SCHEDULES.기능사.schedules;
-      cert.milestones = SCHEDULES.기능사.milestones;
+      const allowed = CRAFT_ROUNDS_2027[key.replace('기능사', '').replace(/·/g, '')];
+      if (allowed === '상시') {
+        cert.schedules  = [...only2027(SCHEDULES.기능사.schedules, '', s => s.round[0]), ALWAYS_2027];
+        cert.milestones = only2027(SCHEDULES.기능사.milestones, '', m => m.label[0]);
+      } else {
+        cert.schedules  = only2027(SCHEDULES.기능사.schedules, allowed, s => s.round[0]);
+        cert.milestones = only2027(SCHEDULES.기능사.milestones, allowed, m => m.label[0]);
+      }
     } else if (n.endsWith('기사') || n.endsWith('산업기사')) {
       const isInd = n.endsWith('산업기사');
       const r = ROUNDS_2027[(isInd ? n.slice(0, -4) : n.slice(0, -2)).replace(/s/g, '')];
@@ -240,6 +274,7 @@ function parseExamItems(items) {
 // 해가 바뀌는 시기에는 지난해 회차와 새해 회차가 함께 들어 있다.
 // 지난해 회차는 아직 끝나지 않은 것(합격 발표 전)만 남기고, 회차명 앞에 연도를 붙인다(예: '2026년 3회').
 function roundYear(s) {
+  if (s.year) return s.year;
   const m = String(s.writtenApply || s.writtenExam || '').match(/(20\d\d)-\d\d-\d\d/);
   return m ? Number(m[1]) : null;
 }
