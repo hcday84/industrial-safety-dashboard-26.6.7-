@@ -47,4 +47,5 @@
 
 ## 외부 API
 - `openapi.q-net.or.kr` 도메인 API는 사용하지 않는다. Vercel에서 항상 타임아웃이 난다. 시험 일정은 `apis.data.go.kr` 경로만 쓴다.
-- API 키는 Vercel 환경변수(`GOV_API_KEY`, `ALADIN_TTB_KEY`)에만 둔다. 소스에 하드코딩하지 않는다.
+- API 키는 Vercel 환경변수(`GOV_API_KEY`, `ALADIN_TTB_KEY`, `KUKSIWON_API_KEY`, `NAVER_CLIENT_ID`/`NAVER_CLIENT_SECRET`)에만 둔다. 소스에 하드코딩하지 않는다.
+- 브라우저에서 바로 실행되는 정적 JS(`<script>`로 불러오는 파일)는 환경변수를 못 읽는다. 외부 API를 키와 함께 쓰려면 `api/*.js`(서버리스 함수)에서 호출하고, 정적 JS는 그 `/api/...` 경로만 부르게 한다(`api/exam-schedule.js`·`api/kuksiwon-schedule.js` 참고).
