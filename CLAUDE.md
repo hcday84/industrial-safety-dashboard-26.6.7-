@@ -32,9 +32,9 @@
 |---|---|---|---|
 | 매주 화 10:00 | `weekly-new-books` | [scripts/add-new-books.js](scripts/add-new-books.js) | 판매량순 상위 20위 안의 미등록 신간을 자격증당 최대 2권, `tags: []`로 추가 |
 | 매주 목 10:00 | `weekly-book-rankings` | [scripts/refresh-rankings.js](scripts/refresh-rankings.js) | 평점·리뷰 실제 값으로 갱신 → 베스트 5(판매량순)·추천 5(평점순) 태그를 다시 달고 줄 순서 정렬 |
-| 매달 1일 10:00 | `monthly-book-check` | [scripts/check-books.js](scripts/check-books.js) | 가격 갱신, 품절·절판 `saleStatus` 표시, 전자책 배지·링크를 현재 판에 맞춤(`--apply-ebooks`), 후속판 리포트 → 교체 → 전자책 다시 대조(`--ebooks-only`) |
+| 매달 1일 10:00 | `monthly-book-check` | [scripts/check-books.js](scripts/check-books.js), [scripts/apply-successors.js](scripts/apply-successors.js) | 가격 갱신, 품절·절판 `saleStatus` 표시, 전자책 배지·링크를 현재 판에 맞춤(`--apply-ebooks`) → 후속판 교체(`apply-successors.js`, dry-run으로 먼저 검토) → 전자책 다시 대조(`--ebooks-only`) |
 
-- 세 스크립트 모두 `reports/`에 리포트를 남긴다. `add-new-books.js`와 `refresh-rankings.js`는 `--dry-run`을 지원한다.
+- 모든 스크립트가 `reports/`에 리포트를 남긴다. `add-new-books.js`·`refresh-rankings.js`·`apply-successors.js`는 `--dry-run`을 지원한다.
 - 신간 등록 필터:
   - 제목에 자격증명이 있어야 한다. 자격증명 바로 앞에 한글이 붙어 있으면 다른 자격증으로 본다('실내건축기사' ≠ 건축기사). 3글자 이하 자격증명은 바로 뒤의 한글도 확인한다.
   - 제목에 수험서 단어(필기·실기·기출·문제·합격…)가 있어야 한다.
