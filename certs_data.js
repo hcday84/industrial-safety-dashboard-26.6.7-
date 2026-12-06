@@ -2887,6 +2887,11 @@ const CERTIFICATIONS = {
       { round: '2회', writtenApply: '2026-03-16 ~ 2026-03-20', writtenExam: '2026-04-04 ~ 2026-04-09', writtenResult: '2026-04-22', practicalApply: '2026-04-27 ~ 2026-04-30', practicalExam: '2026-05-30 ~ 2026-06-14', practicalResult: '2026-07-03' },
       { round: '3회', writtenApply: '2026-06-08 ~ 2026-06-11', writtenExam: '2026-06-27 ~ 2026-07-02', writtenResult: '2026-07-15', practicalApply: '2026-07-27 ~ 2026-07-30', practicalExam: '2026-08-29 ~ 2026-09-16', practicalResult: '2026-10-08' },
       { round: '4회', writtenApply: '2026-08-24 ~ 2026-08-27', writtenExam: '2026-09-16 ~ 2026-09-21', writtenResult: '2026-10-07', practicalApply: '2026-10-12 ~ 2026-10-15', practicalExam: '2026-11-14 ~ 2026-12-02', practicalResult: '2026-12-18' },
+      // 2027년도 — 큐넷 시행계획 공고(2026-11-27)
+      { round: '1회', writtenApply: '2027-01-05 ~ 2027-01-08', writtenExam: '2027-01-19 ~ 2027-01-23', writtenResult: '2027-01-29', practicalApply: '2027-02-02 ~ 2027-02-05', practicalExam: '2027-03-13 ~ 2027-03-31', practicalResult: '2027-04-16' },
+      { round: '2회', writtenApply: '2027-03-15 ~ 2027-03-19', writtenExam: '2027-04-03 ~ 2027-04-08', writtenResult: '2027-04-21', practicalApply: '2027-04-26 ~ 2027-04-29', practicalExam: '2027-05-29 ~ 2027-06-13', practicalResult: '2027-07-02' },
+      { round: '3회', writtenApply: '2027-06-07 ~ 2027-06-10', writtenExam: '2027-06-26 ~ 2027-06-30', writtenResult: '2027-07-07', practicalApply: '2027-07-26 ~ 2027-07-29', practicalExam: '2027-08-28 ~ 2027-09-17', practicalResult: '2027-09-30' },
+      { round: '4회', writtenApply: '2027-08-23 ~ 2027-08-26', writtenExam: '2027-09-21 ~ 2027-09-25', writtenResult: '2027-09-30', practicalApply: '2027-10-05 ~ 2027-10-08', practicalExam: '2027-11-27 ~ 2027-12-15', practicalResult: '2027-12-31' },
     ],
     milestones: [
       { label: '1회 필기', date: '2026-01-20' },
@@ -2923,6 +2928,9 @@ const CERTIFICATIONS = {
       // Q-Net 종목별 시험일정(jmCd 1998) 2026년 정기 기사 — 2회는 시행하지 않음
       { round: '1회', writtenApply: '2026-01-12 ~ 2026-01-15', writtenExam: '2026-01-30 ~ 2026-03-03', writtenResult: '2026-03-11', practicalApply: '2026-03-23 ~ 2026-03-26', practicalExam: '2026-04-18 ~ 2026-05-06', practicalResult: '2026-06-12' },
       { round: '3회', writtenApply: '2026-07-20 ~ 2026-07-23', writtenExam: '2026-08-07 ~ 2026-09-01', writtenResult: '2026-09-09', practicalApply: '2026-09-21 ~ 2026-09-28', practicalExam: '2026-10-24 ~ 2026-11-13', practicalResult: '2026-12-18' },
+      // 2027년도 — 큐넷 시행계획 공고(2026-11-27)
+      { round: '1회', writtenApply: '2027-01-18 ~ 2027-01-21', writtenExam: '2027-02-12 ~ 2027-03-02', writtenResult: '2027-03-10', practicalApply: '2027-03-22 ~ 2027-03-25', practicalExam: '2027-04-17 ~ 2027-05-04', practicalResult: '2027-06-11' },
+      { round: '3회', writtenApply: '2027-07-20 ~ 2027-07-23', writtenExam: '2027-08-13 ~ 2027-09-01', writtenResult: '2027-09-08', practicalApply: '2027-09-21 ~ 2027-09-24', practicalExam: '2027-10-30 ~ 2027-11-19', practicalResult: '2027-12-31' },
     ],
     milestones: [
       { label: '1회 필기', date: '2026-01-30' },
@@ -10246,12 +10254,18 @@ const CERTIFICATIONS = {
       { round: '1회', writtenExam: '2026-01-25 ~ 2026-01-26', writtenResult: '2026-02-19', practicalExam: '2026-03-29 ~ 2026-04-11', practicalResult: '2026-04-24' },
       { round: '2회', writtenExam: '2026-05-10 ~ 2026-05-11', writtenResult: '2026-06-04', practicalExam: '2026-07-05 ~ 2026-07-18', practicalResult: '2026-08-07' },
       { round: '3회', writtenExam: '2026-08-09 ~ 2026-08-10', writtenResult: '2026-09-03', practicalExam: '2026-10-11 ~ 2026-10-24', practicalResult: '2026-11-13' },
+      // 2027년도 — 큐넷 시행계획 공고(2026-11-27)
+      { round: '1회', writtenApply: '2027-01-05 ~ 2027-01-08', writtenExam: '2027-01-30', writtenResult: '2027-03-17', practicalApply: '2027-03-08 ~ 2027-03-11 / 2027-03-29 ~ 2027-04-01', practicalExam: '2027-05-01 ~ 2027-05-14', practicalResult: '2027-05-28' }, // 제141회
+      { round: '2회', writtenApply: '2027-04-05 ~ 2027-04-08', writtenExam: '2027-05-22', writtenResult: '2027-06-30', practicalApply: '2027-06-21 ~ 2027-06-24 / 2027-07-05 ~ 2027-07-08', practicalExam: '2027-08-07 ~ 2027-08-20', practicalResult: '2027-09-03' }, // 제142회
+      { round: '3회', writtenApply: '2027-07-12 ~ 2027-07-15', writtenExam: '2027-08-21', writtenResult: '2027-10-20', practicalApply: '2027-09-20 ~ 2027-09-23 / 2027-11-01 ~ 2027-11-04', practicalExam: '2027-12-04 ~ 2027-12-17', practicalResult: '2027-12-31' }, // 제143회
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-25' },
-      { label: '1회 면접', date: '2026-03-29' },
-      { label: '2회 필기', date: '2026-05-10' },
-      { label: '2회 면접', date: '2026-07-05' },
+      { label: '1회 필기', date: '2027-01-30' },
+      { label: '1회 면접', date: '2027-05-01' },
+      { label: '2회 필기', date: '2027-05-22' },
+      { label: '2회 면접', date: '2027-08-07' },
+      { label: '3회 필기', date: '2027-08-21' },
+      { label: '3회 면접', date: '2027-12-04' },
     ],
     subjects: [
       { name: '건설 안전관리', desc: '건설업 안전보건관리비, 안전관리 조직, 재해 사례 분석' },
@@ -10295,12 +10309,18 @@ const CERTIFICATIONS = {
       { round: '1회', writtenExam: '2026-01-25 ~ 2026-01-26', writtenResult: '2026-02-19', practicalExam: '2026-03-29 ~ 2026-04-11', practicalResult: '2026-04-24' },
       { round: '2회', writtenExam: '2026-05-10 ~ 2026-05-11', writtenResult: '2026-06-04', practicalExam: '2026-07-05 ~ 2026-07-18', practicalResult: '2026-08-07' },
       { round: '3회', writtenExam: '2026-08-09 ~ 2026-08-10', writtenResult: '2026-09-03', practicalExam: '2026-10-11 ~ 2026-10-24', practicalResult: '2026-11-13' },
+      // 2027년도 — 큐넷 시행계획 공고(2026-11-27)
+      { round: '1회', writtenApply: '2027-01-05 ~ 2027-01-08', writtenExam: '2027-01-30', writtenResult: '2027-03-17', practicalApply: '2027-03-08 ~ 2027-03-11 / 2027-03-29 ~ 2027-04-01', practicalExam: '2027-05-01 ~ 2027-05-14', practicalResult: '2027-05-28' }, // 제141회
+      { round: '2회', writtenApply: '2027-04-05 ~ 2027-04-08', writtenExam: '2027-05-22', writtenResult: '2027-06-30', practicalApply: '2027-06-21 ~ 2027-06-24 / 2027-07-05 ~ 2027-07-08', practicalExam: '2027-08-07 ~ 2027-08-20', practicalResult: '2027-09-03' }, // 제142회
+      { round: '3회', writtenApply: '2027-07-12 ~ 2027-07-15', writtenExam: '2027-08-21', writtenResult: '2027-10-20', practicalApply: '2027-09-20 ~ 2027-09-23 / 2027-11-01 ~ 2027-11-04', practicalExam: '2027-12-04 ~ 2027-12-17', practicalResult: '2027-12-31' }, // 제143회
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-25' },
-      { label: '1회 면접', date: '2026-03-29' },
-      { label: '2회 필기', date: '2026-05-10' },
-      { label: '2회 면접', date: '2026-07-05' },
+      { label: '1회 필기', date: '2027-01-30' },
+      { label: '1회 면접', date: '2027-05-01' },
+      { label: '2회 필기', date: '2027-05-22' },
+      { label: '2회 면접', date: '2027-08-07' },
+      { label: '3회 필기', date: '2027-08-21' },
+      { label: '3회 면접', date: '2027-12-04' },
     ],
     subjects: [
       { name: '소방 원론', desc: '연소 이론, 화재 분류, 폭발 메커니즘, 소화 원리' },
@@ -10344,12 +10364,18 @@ const CERTIFICATIONS = {
       { round: '1회', writtenExam: '2026-01-25 ~ 2026-01-26', writtenResult: '2026-02-19', practicalExam: '2026-03-29 ~ 2026-04-11', practicalResult: '2026-04-24' },
       { round: '2회', writtenExam: '2026-05-10 ~ 2026-05-11', writtenResult: '2026-06-04', practicalExam: '2026-07-05 ~ 2026-07-18', practicalResult: '2026-08-07' },
       { round: '3회', writtenExam: '2026-08-09 ~ 2026-08-10', writtenResult: '2026-09-03', practicalExam: '2026-10-11 ~ 2026-10-24', practicalResult: '2026-11-13' },
+      // 2027년도 — 큐넷 시행계획 공고(2026-11-27)
+      { round: '1회', writtenApply: '2027-01-05 ~ 2027-01-08', writtenExam: '2027-01-30', writtenResult: '2027-03-17', practicalApply: '2027-03-08 ~ 2027-03-11 / 2027-03-29 ~ 2027-04-01', practicalExam: '2027-05-01 ~ 2027-05-14', practicalResult: '2027-05-28' }, // 제141회
+      { round: '2회', writtenApply: '2027-04-05 ~ 2027-04-08', writtenExam: '2027-05-22', writtenResult: '2027-06-30', practicalApply: '2027-06-21 ~ 2027-06-24 / 2027-07-05 ~ 2027-07-08', practicalExam: '2027-08-07 ~ 2027-08-20', practicalResult: '2027-09-03' }, // 제142회
+      { round: '3회', writtenApply: '2027-07-12 ~ 2027-07-15', writtenExam: '2027-08-21', writtenResult: '2027-10-20', practicalApply: '2027-09-20 ~ 2027-09-23 / 2027-11-01 ~ 2027-11-04', practicalExam: '2027-12-04 ~ 2027-12-17', practicalResult: '2027-12-31' }, // 제143회
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-25' },
-      { label: '1회 면접', date: '2026-03-29' },
-      { label: '2회 필기', date: '2026-05-10' },
-      { label: '2회 면접', date: '2026-07-05' },
+      { label: '1회 필기', date: '2027-01-30' },
+      { label: '1회 면접', date: '2027-05-01' },
+      { label: '2회 필기', date: '2027-05-22' },
+      { label: '2회 면접', date: '2027-08-07' },
+      { label: '3회 필기', date: '2027-08-21' },
+      { label: '3회 면접', date: '2027-12-04' },
     ],
     subjects: [
       { name: '발전 공학', desc: '화력·원자력·수력·신재생 발전 원리 및 효율 분석' },
@@ -10393,12 +10419,15 @@ const CERTIFICATIONS = {
       { round: '1회', writtenExam: '2026-01-25 ~ 2026-01-26', writtenResult: '2026-02-19', practicalExam: '2026-03-29 ~ 2026-04-11', practicalResult: '2026-04-24' },
       { round: '2회', writtenExam: '2026-05-10 ~ 2026-05-11', writtenResult: '2026-06-04', practicalExam: '2026-07-05 ~ 2026-07-18', practicalResult: '2026-08-07' },
       { round: '3회', writtenExam: '2026-08-09 ~ 2026-08-10', writtenResult: '2026-09-03', practicalExam: '2026-10-11 ~ 2026-10-24', practicalResult: '2026-11-13' },
+      // 2027년도 — 큐넷 시행계획 공고(2026-11-27)
+      { round: '1회', writtenApply: '2027-01-05 ~ 2027-01-08', writtenExam: '2027-01-30', writtenResult: '2027-03-17', practicalApply: '2027-03-08 ~ 2027-03-11 / 2027-03-29 ~ 2027-04-01', practicalExam: '2027-05-01 ~ 2027-05-14', practicalResult: '2027-05-28' }, // 제141회
+      { round: '3회', writtenApply: '2027-07-12 ~ 2027-07-15', writtenExam: '2027-08-21', writtenResult: '2027-10-20', practicalApply: '2027-09-20 ~ 2027-09-23 / 2027-11-01 ~ 2027-11-04', practicalExam: '2027-12-04 ~ 2027-12-17', practicalResult: '2027-12-31' }, // 제143회
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-25' },
-      { label: '1회 면접', date: '2026-03-29' },
-      { label: '2회 필기', date: '2026-05-10' },
-      { label: '2회 면접', date: '2026-07-05' },
+      { label: '1회 필기', date: '2027-01-30' },
+      { label: '1회 면접', date: '2027-05-01' },
+      { label: '3회 필기', date: '2027-08-21' },
+      { label: '3회 면접', date: '2027-12-04' },
     ],
     subjects: [
       { name: '전동기 응용', desc: '유도 전동기, 동기 전동기, BLDC 등 구동 원리 및 제어' },
@@ -10442,12 +10471,12 @@ const CERTIFICATIONS = {
       { round: '1회', writtenExam: '2026-01-25 ~ 2026-01-26', writtenResult: '2026-02-19', practicalExam: '2026-03-29 ~ 2026-04-11', practicalResult: '2026-04-24' },
       { round: '2회', writtenExam: '2026-05-10 ~ 2026-05-11', writtenResult: '2026-06-04', practicalExam: '2026-07-05 ~ 2026-07-18', practicalResult: '2026-08-07' },
       { round: '3회', writtenExam: '2026-08-09 ~ 2026-08-10', writtenResult: '2026-09-03', practicalExam: '2026-10-11 ~ 2026-10-24', practicalResult: '2026-11-13' },
+      // 2027년도 — 큐넷 시행계획 공고(2026-11-27)
+      { round: '2회', writtenApply: '2027-04-05 ~ 2027-04-08', writtenExam: '2027-05-22', writtenResult: '2027-06-30', practicalApply: '2027-06-21 ~ 2027-06-24 / 2027-07-05 ~ 2027-07-08', practicalExam: '2027-08-07 ~ 2027-08-20', practicalResult: '2027-09-03' }, // 제142회
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-25' },
-      { label: '1회 면접', date: '2026-03-29' },
-      { label: '2회 필기', date: '2026-05-10' },
-      { label: '2회 면접', date: '2026-07-05' },
+      { label: '2회 필기', date: '2027-05-22' },
+      { label: '2회 면접', date: '2027-08-07' },
     ],
     subjects: [
       { name: '재료 역학', desc: '응력·변형률, 보의 굽힘, 비틀림, 좌굴 이론 및 설계 적용' },
@@ -10491,12 +10520,12 @@ const CERTIFICATIONS = {
       { round: '1회', writtenExam: '2026-01-25 ~ 2026-01-26', writtenResult: '2026-02-19', practicalExam: '2026-03-29 ~ 2026-04-11', practicalResult: '2026-04-24' },
       { round: '2회', writtenExam: '2026-05-10 ~ 2026-05-11', writtenResult: '2026-06-04', practicalExam: '2026-07-05 ~ 2026-07-18', practicalResult: '2026-08-07' },
       { round: '3회', writtenExam: '2026-08-09 ~ 2026-08-10', writtenResult: '2026-09-03', practicalExam: '2026-10-11 ~ 2026-10-24', practicalResult: '2026-11-13' },
+      // 2027년도 — 큐넷 시행계획 공고(2026-11-27)
+      { round: '2회', writtenApply: '2027-04-05 ~ 2027-04-08', writtenExam: '2027-05-22', writtenResult: '2027-06-30', practicalApply: '2027-06-21 ~ 2027-06-24 / 2027-07-05 ~ 2027-07-08', practicalExam: '2027-08-07 ~ 2027-08-20', practicalResult: '2027-09-03' }, // 제142회
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-25' },
-      { label: '1회 면접', date: '2026-03-29' },
-      { label: '2회 필기', date: '2026-05-10' },
-      { label: '2회 면접', date: '2026-07-05' },
+      { label: '2회 필기', date: '2027-05-22' },
+      { label: '2회 면접', date: '2027-08-07' },
     ],
     subjects: [
       { name: '화공 열역학', desc: '상평형, 반응 평형, 엔탈피·엔트로피 계산 및 공정 적용' },
@@ -10540,12 +10569,12 @@ const CERTIFICATIONS = {
       { round: '1회', writtenExam: '2026-01-25 ~ 2026-01-26', writtenResult: '2026-02-19', practicalExam: '2026-03-29 ~ 2026-04-11', practicalResult: '2026-04-24' },
       { round: '2회', writtenExam: '2026-05-10 ~ 2026-05-11', writtenResult: '2026-06-04', practicalExam: '2026-07-05 ~ 2026-07-18', practicalResult: '2026-08-07' },
       { round: '3회', writtenExam: '2026-08-09 ~ 2026-08-10', writtenResult: '2026-09-03', practicalExam: '2026-10-11 ~ 2026-10-24', practicalResult: '2026-11-13' },
+      // 2027년도 — 큐넷 시행계획 공고(2026-11-27)
+      { round: '1회', writtenApply: '2027-01-05 ~ 2027-01-08', writtenExam: '2027-01-30', writtenResult: '2027-03-17', practicalApply: '2027-03-08 ~ 2027-03-11 / 2027-03-29 ~ 2027-04-01', practicalExam: '2027-05-01 ~ 2027-05-14', practicalResult: '2027-05-28' }, // 제141회
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-25' },
-      { label: '1회 면접', date: '2026-03-29' },
-      { label: '2회 필기', date: '2026-05-10' },
-      { label: '2회 면접', date: '2026-07-05' },
+      { label: '1회 필기', date: '2027-01-30' },
+      { label: '1회 면접', date: '2027-05-01' },
     ],
     subjects: [
       { name: '가스 특성 및 연소', desc: '가연성·독성 가스 특성, 연소 범위, 폭발 메커니즘' },
@@ -10589,12 +10618,18 @@ const CERTIFICATIONS = {
       { round: '1회', writtenExam: '2026-01-25 ~ 2026-01-26', writtenResult: '2026-02-19', practicalExam: '2026-03-29 ~ 2026-04-11', practicalResult: '2026-04-24' },
       { round: '2회', writtenExam: '2026-05-10 ~ 2026-05-11', writtenResult: '2026-06-04', practicalExam: '2026-07-05 ~ 2026-07-18', practicalResult: '2026-08-07' },
       { round: '3회', writtenExam: '2026-08-09 ~ 2026-08-10', writtenResult: '2026-09-03', practicalExam: '2026-10-11 ~ 2026-10-24', practicalResult: '2026-11-13' },
+      // 2027년도 — 큐넷 시행계획 공고(2026-11-27)
+      { round: '1회', writtenApply: '2027-01-05 ~ 2027-01-08', writtenExam: '2027-01-30', writtenResult: '2027-03-17', practicalApply: '2027-03-08 ~ 2027-03-11 / 2027-03-29 ~ 2027-04-01', practicalExam: '2027-05-01 ~ 2027-05-14', practicalResult: '2027-05-28' }, // 제141회
+      { round: '2회', writtenApply: '2027-04-05 ~ 2027-04-08', writtenExam: '2027-05-22', writtenResult: '2027-06-30', practicalApply: '2027-06-21 ~ 2027-06-24 / 2027-07-05 ~ 2027-07-08', practicalExam: '2027-08-07 ~ 2027-08-20', practicalResult: '2027-09-03' }, // 제142회
+      { round: '3회', writtenApply: '2027-07-12 ~ 2027-07-15', writtenExam: '2027-08-21', writtenResult: '2027-10-20', practicalApply: '2027-09-20 ~ 2027-09-23 / 2027-11-01 ~ 2027-11-04', practicalExam: '2027-12-04 ~ 2027-12-17', practicalResult: '2027-12-31' }, // 제143회
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-25' },
-      { label: '1회 면접', date: '2026-03-29' },
-      { label: '2회 필기', date: '2026-05-10' },
-      { label: '2회 면접', date: '2026-07-05' },
+      { label: '1회 필기', date: '2027-01-30' },
+      { label: '1회 면접', date: '2027-05-01' },
+      { label: '2회 필기', date: '2027-05-22' },
+      { label: '2회 면접', date: '2027-08-07' },
+      { label: '3회 필기', date: '2027-08-21' },
+      { label: '3회 면접', date: '2027-12-04' },
     ],
     subjects: [
       { name: '정보시스템 기획 및 전략', desc: '정보화 전략 계획(ISP), EA, 디지털 전환 방법론' },
@@ -10638,12 +10673,15 @@ const CERTIFICATIONS = {
       { round: '1회', writtenExam: '2026-01-25 ~ 2026-01-26', writtenResult: '2026-02-19', practicalExam: '2026-03-29 ~ 2026-04-11', practicalResult: '2026-04-24' },
       { round: '2회', writtenExam: '2026-05-10 ~ 2026-05-11', writtenResult: '2026-06-04', practicalExam: '2026-07-05 ~ 2026-07-18', practicalResult: '2026-08-07' },
       { round: '3회', writtenExam: '2026-08-09 ~ 2026-08-10', writtenResult: '2026-09-03', practicalExam: '2026-10-11 ~ 2026-10-24', practicalResult: '2026-11-13' },
+      // 2027년도 — 큐넷 시행계획 공고(2026-11-27)
+      { round: '1회', writtenApply: '2027-01-05 ~ 2027-01-08', writtenExam: '2027-01-30', writtenResult: '2027-03-17', practicalApply: '2027-03-08 ~ 2027-03-11 / 2027-03-29 ~ 2027-04-01', practicalExam: '2027-05-01 ~ 2027-05-14', practicalResult: '2027-05-28' }, // 제141회
+      { round: '3회', writtenApply: '2027-07-12 ~ 2027-07-15', writtenExam: '2027-08-21', writtenResult: '2027-10-20', practicalApply: '2027-09-20 ~ 2027-09-23 / 2027-11-01 ~ 2027-11-04', practicalExam: '2027-12-04 ~ 2027-12-17', practicalResult: '2027-12-31' }, // 제143회
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-25' },
-      { label: '1회 면접', date: '2026-03-29' },
-      { label: '2회 필기', date: '2026-05-10' },
-      { label: '2회 면접', date: '2026-07-05' },
+      { label: '1회 필기', date: '2027-01-30' },
+      { label: '1회 면접', date: '2027-05-01' },
+      { label: '3회 필기', date: '2027-08-21' },
+      { label: '3회 면접', date: '2027-12-04' },
     ],
     subjects: [
       { name: '컴퓨터 구조', desc: '프로세서 설계, 메모리 계층 구조, 병렬 처리, RISC·CISC' },
@@ -10686,12 +10724,18 @@ const CERTIFICATIONS = {
       { round: '1회', writtenExam: '2026-01-25 ~ 2026-01-26', writtenResult: '2026-02-19', practicalExam: '2026-03-29 ~ 2026-04-11', practicalResult: '2026-04-24' },
       { round: '2회', writtenExam: '2026-05-10 ~ 2026-05-11', writtenResult: '2026-06-04', practicalExam: '2026-07-05 ~ 2026-07-18', practicalResult: '2026-08-07' },
       { round: '3회', writtenExam: '2026-08-09 ~ 2026-08-10', writtenResult: '2026-09-03', practicalExam: '2026-10-11 ~ 2026-10-24', practicalResult: '2026-11-13' },
+      // 2027년도 — 큐넷 시행계획 공고(2026-11-27)
+      { round: '1회', writtenApply: '2027-01-05 ~ 2027-01-08', writtenExam: '2027-01-30', writtenResult: '2027-03-17', practicalApply: '2027-03-08 ~ 2027-03-11 / 2027-03-29 ~ 2027-04-01', practicalExam: '2027-05-01 ~ 2027-05-14', practicalResult: '2027-05-28' }, // 제141회
+      { round: '2회', writtenApply: '2027-04-05 ~ 2027-04-08', writtenExam: '2027-05-22', writtenResult: '2027-06-30', practicalApply: '2027-06-21 ~ 2027-06-24 / 2027-07-05 ~ 2027-07-08', practicalExam: '2027-08-07 ~ 2027-08-20', practicalResult: '2027-09-03' }, // 제142회
+      { round: '3회', writtenApply: '2027-07-12 ~ 2027-07-15', writtenExam: '2027-08-21', writtenResult: '2027-10-20', practicalApply: '2027-09-20 ~ 2027-09-23 / 2027-11-01 ~ 2027-11-04', practicalExam: '2027-12-04 ~ 2027-12-17', practicalResult: '2027-12-31' }, // 제143회
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-25' },
-      { label: '1회 면접', date: '2026-03-29' },
-      { label: '2회 필기', date: '2026-05-10' },
-      { label: '2회 면접', date: '2026-07-05' },
+      { label: '1회 필기', date: '2027-01-30' },
+      { label: '1회 면접', date: '2027-05-01' },
+      { label: '2회 필기', date: '2027-05-22' },
+      { label: '2회 면접', date: '2027-08-07' },
+      { label: '3회 필기', date: '2027-08-21' },
+      { label: '3회 면접', date: '2027-12-04' },
     ],
     subjects: [
       { name: '토질 및 기초', desc: '토질 역학, 지반 조사, 기초 설계(직접·말뚝 기초), 사면 안정' },

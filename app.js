@@ -121,7 +121,7 @@ function parseExamItems(items) {
 
 
 // ============================================
-// 1-B. 2026년 Q-Net 공식 시험 일정 일괄 적용
+// 1-B. Q-Net 공식 시험 일정 일괄 적용 (2026년 + 2027년, 큐넷 공고 제2026-195호 2026-11-27)
 // ============================================
 (function applyOfficialSchedules() {
   const SCHEDULES = {
@@ -130,16 +130,20 @@ function parseExamItems(items) {
         { round: '1회', writtenApply: '2026-01-12 ~ 2026-01-15', writtenExam: '2026-01-30 ~ 2026-03-03', writtenResult: '2026-03-11', practicalApply: '2026-03-23 ~ 2026-03-26', practicalExam: '2026-04-18 ~ 2026-05-06', practicalResult: '2026-06-05 / 2026-06-12' },
         { round: '2회', writtenApply: '2026-04-20 ~ 2026-04-23', writtenExam: '2026-05-09 ~ 2026-05-29', writtenResult: '2026-06-10', practicalApply: '2026-06-22 ~ 2026-06-25', practicalExam: '2026-07-18 ~ 2026-08-05', practicalResult: '2026-09-04 / 2026-09-11' },
         { round: '3회', writtenApply: '2026-07-20 ~ 2026-07-23', writtenExam: '2026-08-07 ~ 2026-09-01', writtenResult: '2026-09-09', practicalApply: '2026-09-21 ~ 2026-09-28', practicalExam: '2026-10-24 ~ 2026-11-13', practicalResult: '2026-12-11 / 2026-12-18' },
+        // 2027년도 — 큐넷 2027년도 국가기술자격 시행계획 공고(2026-11-27)
+        { round: '1회', writtenApply: '2027-01-18 ~ 2027-01-21', writtenExam: '2027-02-12 ~ 2027-03-02', writtenResult: '2027-03-10', practicalApply: '2027-03-22 ~ 2027-03-25', practicalExam: '2027-04-17 ~ 2027-05-04', practicalResult: '2027-06-04 / 2027-06-11' },
+        { round: '2회', writtenApply: '2027-04-12 ~ 2027-04-15', writtenExam: '2027-05-07 ~ 2027-05-26', writtenResult: '2027-06-02', practicalApply: '2027-06-15 ~ 2027-06-18', practicalExam: '2027-07-10 ~ 2027-07-28', practicalResult: '2027-09-03 / 2027-09-10' },
+        { round: '3회', writtenApply: '2027-07-20 ~ 2027-07-23', writtenExam: '2027-08-13 ~ 2027-09-01', writtenResult: '2027-09-08', practicalApply: '2027-09-21 ~ 2027-09-24', practicalExam: '2027-10-30 ~ 2027-11-19', practicalResult: '2027-12-24 / 2027-12-31' },
       ],
       milestones: [
-        { label: '1회 필기 원서접수', date: '2026-01-12' },
-        { label: '1회 필기 시험', date: '2026-01-30' },
-        { label: '1회 실기 시험', date: '2026-04-18' },
-        { label: '2회 필기 원서접수', date: '2026-04-20' },
-        { label: '2회 필기 시험', date: '2026-05-09' },
-        { label: '2회 실기 시험', date: '2026-07-18' },
-        { label: '3회 필기 원서접수', date: '2026-07-20' },
-        { label: '3회 실기 시험', date: '2026-10-24' },
+        { label: '1회 필기 원서접수', date: '2027-01-18' },
+        { label: '1회 필기 시험', date: '2027-02-12' },
+        { label: '1회 실기 시험', date: '2027-04-17' },
+        { label: '2회 필기 원서접수', date: '2027-04-12' },
+        { label: '2회 필기 시험', date: '2027-05-07' },
+        { label: '2회 실기 시험', date: '2027-07-10' },
+        { label: '3회 필기 원서접수', date: '2027-07-20' },
+        { label: '3회 실기 시험', date: '2027-10-30' },
       ],
     },
     기능사: {
@@ -148,30 +152,38 @@ function parseExamItems(items) {
         { round: '2회', writtenApply: '2026-03-16 ~ 2026-03-20', writtenExam: '2026-04-04 ~ 2026-04-09', writtenResult: '2026-04-22', practicalApply: '2026-04-27 ~ 2026-04-30', practicalExam: '2026-05-30 ~ 2026-06-14', practicalResult: '2026-06-26 / 2026-07-03' },
         { round: '3회', writtenApply: '2026-06-08 ~ 2026-06-11', writtenExam: '2026-06-27 ~ 2026-07-02', writtenResult: '2026-07-15', practicalApply: '2026-07-27 ~ 2026-07-30', practicalExam: '2026-08-29 ~ 2026-09-16', practicalResult: '2026-10-02 / 2026-10-08' },
         { round: '4회', writtenApply: '2026-08-24 ~ 2026-08-27', writtenExam: '2026-09-16 ~ 2026-09-21', writtenResult: '2026-10-07', practicalApply: '2026-10-12 ~ 2026-10-15', practicalExam: '2026-11-14 ~ 2026-12-02', practicalResult: '2026-12-11 / 2026-12-18' },
+        // 2027년도 (2회 원서접수는 3/18 제외, 산업수요 맞춤형 회차는 제외)
+        { round: '1회', writtenApply: '2027-01-05 ~ 2027-01-08', writtenExam: '2027-01-19 ~ 2027-01-23', writtenResult: '2027-01-29', practicalApply: '2027-02-02 ~ 2027-02-05', practicalExam: '2027-03-13 ~ 2027-03-31', practicalResult: '2027-04-09 / 2027-04-16' },
+        { round: '2회', writtenApply: '2027-03-15 ~ 2027-03-19', writtenExam: '2027-04-03 ~ 2027-04-08', writtenResult: '2027-04-21', practicalApply: '2027-04-26 ~ 2027-04-29', practicalExam: '2027-05-29 ~ 2027-06-13', practicalResult: '2027-06-25 / 2027-07-02' },
+        { round: '3회', writtenApply: '2027-06-07 ~ 2027-06-10', writtenExam: '2027-06-26 ~ 2027-06-30', writtenResult: '2027-07-07', practicalApply: '2027-07-26 ~ 2027-07-29', practicalExam: '2027-08-28 ~ 2027-09-17', practicalResult: '2027-09-24 / 2027-09-30' },
+        { round: '4회', writtenApply: '2027-08-23 ~ 2027-08-26', writtenExam: '2027-09-21 ~ 2027-09-25', writtenResult: '2027-09-30', practicalApply: '2027-10-05 ~ 2027-10-08', practicalExam: '2027-11-27 ~ 2027-12-15', practicalResult: '2027-12-24 / 2027-12-31' },
       ],
       milestones: [
-        { label: '1회 필기 원서접수', date: '2026-01-06' },
-        { label: '1회 필기 시험', date: '2026-01-20' },
-        { label: '1회 실기 시험', date: '2026-03-14' },
-        { label: '2회 필기 원서접수', date: '2026-03-16' },
-        { label: '2회 실기 시험', date: '2026-05-30' },
-        { label: '3회 필기 원서접수', date: '2026-06-08' },
-        { label: '3회 실기 시험', date: '2026-08-29' },
-        { label: '4회 필기 원서접수', date: '2026-08-24' },
+        { label: '1회 필기 원서접수', date: '2027-01-05' },
+        { label: '1회 필기 시험', date: '2027-01-19' },
+        { label: '1회 실기 시험', date: '2027-03-13' },
+        { label: '2회 필기 원서접수', date: '2027-03-15' },
+        { label: '2회 실기 시험', date: '2027-05-29' },
+        { label: '3회 필기 원서접수', date: '2027-06-07' },
+        { label: '3회 실기 시험', date: '2027-08-28' },
+        { label: '4회 필기 원서접수', date: '2027-08-23' },
       ],
     },
     기능장: {
       schedules: [
         { round: '79회', writtenApply: '2026-01-06 ~ 2026-01-09', writtenExam: '2026-01-24', writtenResult: '2026-01-30', practicalApply: '2026-02-02 ~ 2026-02-05', practicalExam: '2026-03-14 ~ 2026-04-01', practicalResult: '2026-04-10 / 2026-04-17' },
         { round: '80회', writtenApply: '2026-06-08 ~ 2026-06-11', writtenExam: '2026-06-27', writtenResult: '2026-07-15', practicalApply: '2026-07-27 ~ 2026-07-30', practicalExam: '2026-08-29 ~ 2026-09-16', practicalResult: '2026-10-02 / 2026-10-08' },
+        // 2027년도
+        { round: '81회', writtenApply: '2027-01-05 ~ 2027-01-08', writtenExam: '2027-01-23', writtenResult: '2027-01-29', practicalApply: '2027-02-02 ~ 2027-02-05', practicalExam: '2027-03-13 ~ 2027-03-31', practicalResult: '2027-04-09 / 2027-04-16' },
+        { round: '82회', writtenApply: '2027-06-07 ~ 2027-06-10', writtenExam: '2027-06-26', writtenResult: '2027-07-07', practicalApply: '2027-07-26 ~ 2027-07-29', practicalExam: '2027-08-28 ~ 2027-09-17', practicalResult: '2027-09-24 / 2027-09-30' },
       ],
       milestones: [
-        { label: '79회 필기 원서접수', date: '2026-01-06' },
-        { label: '79회 필기 시험', date: '2026-01-24' },
-        { label: '79회 실기 시험', date: '2026-03-14' },
-        { label: '80회 필기 원서접수', date: '2026-06-08' },
-        { label: '80회 필기 시험', date: '2026-06-27' },
-        { label: '80회 실기 시험', date: '2026-08-29' },
+        { label: '81회 필기 원서접수', date: '2027-01-05' },
+        { label: '81회 필기 시험', date: '2027-01-23' },
+        { label: '81회 실기 시험', date: '2027-03-13' },
+        { label: '82회 필기 원서접수', date: '2027-06-07' },
+        { label: '82회 필기 시험', date: '2027-06-26' },
+        { label: '82회 실기 시험', date: '2027-08-28' },
       ],
     },
   };
@@ -195,6 +207,32 @@ function parseExamItems(items) {
   });
 })();
 
+// 해가 바뀌는 시기에는 지난해 회차와 새해 회차가 함께 들어 있다.
+// 지난해 회차는 아직 끝나지 않은 것(합격 발표 전)만 남기고, 회차명 앞에 연도를 붙인다(예: '2026년 3회').
+function roundYear(s) {
+  const m = String(s.writtenApply || s.writtenExam || '').match(/(20\d\d)-\d\d-\d\d/);
+  return m ? Number(m[1]) : null;
+}
+function todayISO() {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+function tidyScheduleYears(list) {
+  if (!Array.isArray(list) || !list.length) return list;
+  const years = list.map(roundYear).filter(Boolean);
+  if (!years.length) return list;
+  const latest = Math.max(...years);
+  const today = todayISO();
+  const lastDate = s => Object.values(s).flatMap(v => String(v).match(/20\d\d-\d\d-\d\d/g) || []).sort().pop() || '';
+  return list
+    .filter(s => { const y = roundYear(s); return !y || y === latest || lastDate(s) >= today; })
+    .map(s => {
+      const y = roundYear(s);
+      return (y && y < latest && !/^20\d\d년/.test(s.round)) ? { ...s, round: `${y}년 ${s.round}` } : s;
+    });
+}
+Object.values(CERTIFICATIONS).forEach(cert => { cert.schedules = tidyScheduleYears(cert.schedules); });
+
 // ============================================
 // 2. 앱 상태 관리
 // ============================================
@@ -213,6 +251,12 @@ function getCert() { return CERTIFICATIONS[STATE.currentCert]; }
 
 let _monthlyExamCache = null;
 
+// 월 탭은 이번 달부터 12개월을 보여준다 — 이번 달 이전의 달은 다음 해 일정
+function monthYear(m) {
+  const now = new Date();
+  return m >= now.getMonth() + 1 ? now.getFullYear() : now.getFullYear() + 1;
+}
+
 function fetchAllMonthlyExams() {
   if (_monthlyExamCache) return _monthlyExamCache;
 
@@ -222,10 +266,11 @@ function fetchAllMonthlyExams() {
   const parseExamRange = str => {
     if (!str) return null;
     const range = str.match(/(\d{4})-(\d{2})-(\d{2})\s*~\s*\d{4}-(\d{2})-(\d{2})/);
-    if (range) return { month: parseInt(range[2]), display: `${range[2]}/${range[3]} ~ ${range[4]}/${range[5]}` };
-    const single = str.match(/(\d{4})-(\d{2})-(\d{2})/);
-    if (single) return { month: parseInt(single[2]), display: `${single[2]}/${single[3]}` };
-    return null;
+    const r = range ? { year: +range[1], month: parseInt(range[2]), start: `${range[1]}-${range[2]}-${range[3]}`, display: `${range[2]}/${range[3]} ~ ${range[4]}/${range[5]}` } : null;
+    const single = !r && str.match(/(\d{4})-(\d{2})-(\d{2})/);
+    const res = r || (single ? { year: +single[1], month: parseInt(single[2]), start: single[0], display: `${single[2]}/${single[3]}` } : null);
+    // 그 달 탭이 가리키는 연도의 시험만 넣는다
+    return res && res.year === monthYear(res.month) ? res : null;
   };
 
   const hasValidDate = str => !!(str && str !== '-' && str !== '—' && /\d{4}-\d{2}-\d{2}/.test(str));
@@ -238,14 +283,14 @@ function fetchAllMonthlyExams() {
 
       if (written) {
         if (hasPractical) {
-          monthData[written.month].written.push({ certName, round: s.round, dateRange: written.display });
+          monthData[written.month].written.push({ certName, round: s.round, dateRange: written.display, startDate: written.start });
         } else {
-          monthData[written.month].single.push({ certName, round: s.round, dateRange: written.display });
+          monthData[written.month].single.push({ certName, round: s.round, dateRange: written.display, startDate: written.start });
         }
       }
 
       const practical = parseExamRange(s.practicalExam);
-      if (practical) monthData[practical.month].practical.push({ certName, round: s.round, dateRange: practical.display });
+      if (practical) monthData[practical.month].practical.push({ certName, round: s.round, dateRange: practical.display, startDate: practical.start });
     });
   });
 
@@ -272,8 +317,13 @@ function initMonthlySection() {
   let selectedMonth = _selectedMonth;
 
   tabsEl.innerHTML = months.map((m, i) => `
-    <button class="month-tab-btn${i + 1 === currentMonth ? ' active' : ''}" data-month="${i + 1}">${m}</button>
+    <button class="month-tab-btn${i + 1 === currentMonth ? ' active' : ''}" data-month="${i + 1}" title="${monthYear(i + 1)}년 ${m}">${m}</button>
   `).join('');
+  const yearBadge = document.getElementById('monthly-year-badge');
+  if (yearBadge) {
+    const endM = currentMonth === 1 ? 12 : currentMonth - 1;
+    yearBadge.textContent = `${monthYear(currentMonth)}년 ${currentMonth}월 ~ ${monthYear(endM)}년 ${endM}월 일정`;
+  }
 
   tabsEl.addEventListener('click', e => {
     const btn = e.target.closest('.month-tab-btn');
@@ -290,7 +340,7 @@ function initMonthlySection() {
     const { written, practical, single } = data[month];
 
     if (!written.length && !practical.length && !single.length) {
-      resultEl.innerHTML = `<p class="monthly-empty"><i class="fa-solid fa-circle-info"></i> ${month}월에 예정된 시험이 없습니다.</p>`;
+      resultEl.innerHTML = `<p class="monthly-empty"><i class="fa-solid fa-circle-info"></i> ${monthYear(month)}년 ${month}월에 예정된 시험이 없습니다.</p>`;
       return;
     }
 
@@ -719,10 +769,13 @@ function switchCertification(certName) {
   const cert = getCert();
   // ownSchedule 종목(수시검정 신설 등)은 종목 페이지에서 확인한 정적 일정을 그대로 쓴다
   if (cert && !cert.ownSchedule) {
-    fetchExamSchedule(cert.name).then(schedules => {
+    // 등록된 일정 중 가장 늦은 연도로 조회하고, 그 연도 회차만 API 결과로 바꾼다(다른 연도 회차는 유지)
+    const apiYear = scheduleYear(cert);
+    fetchExamSchedule(cert.name, apiYear).then(schedules => {
       if (!schedules || !schedules.length) return;
       // CERTIFICATIONS 데이터 갱신
-      CERTIFICATIONS[cert.name].schedules = schedules;
+      const others = (CERTIFICATIONS[cert.name].schedules || []).filter(s => roundYear(s) !== apiYear);
+      CERTIFICATIONS[cert.name].schedules = tidyScheduleYears([...others, ...schedules]);
       // UI 재렌더링
       renderScheduleCards(CERTIFICATIONS[cert.name]);
       renderDdays(CERTIFICATIONS[cert.name]);
@@ -896,9 +949,9 @@ function getScheduleStatus(s) {
   return 'upcoming';
 }
 
-// 다음 해 시험일정 공고 전 안내 — 2026년도 국가기술자격 시행계획은 2025-11-28 큐넷 공고였음.
-// 2027년도 일정이 확정되면 certs_data.js의 schedules에 추가하면 이 안내는 자동으로 사라짐.
-const NEXT_SCHEDULE_YEAR = 2027;
+// 다음 해 시험일정 공고 전 안내 — 2027년도 국가기술자격 시행계획은 2026-11-27 큐넷 공고(제2026-195호)였음.
+// 2028년도 일정이 확정되면 schedules에 추가하면 이 안내는 자동으로 사라짐.
+const NEXT_SCHEDULE_YEAR = 2028;
 
 function isQnetCert(cert) {
   if (typeof JM_CODES !== 'undefined' && JM_CODES[cert.name]) return true;
@@ -4364,7 +4417,7 @@ window.exportMonthlyICS = function() {
   const all = [...written, ...practical, ...single];
 
   if (!all.length) {
-    alert(`${month}월에 예정된 시험이 없습니다.`);
+    alert(`${monthYear(month)}년 ${month}월에 예정된 시험이 없습니다.`);
     return;
   }
 
@@ -4377,7 +4430,7 @@ window.exportMonthlyICS = function() {
   ];
 
   all.forEach(item => {
-    const dt = toICSDate(item.dateRange.split('~')[0].trim());
+    const dt = toICSDate(item.startDate || item.dateRange.split('~')[0].trim());
     if (!dt) return;
     const uid = `${dt}-monthly-${Math.random().toString(36).slice(2)}@cert-dashboard`;
     const typeLabel = written.includes(item) ? '[필기]' : practical.includes(item) ? '[실기]' : '[시험]';
@@ -4398,7 +4451,7 @@ window.exportMonthlyICS = function() {
   const url  = URL.createObjectURL(blob);
   const a    = document.createElement('a');
   a.href     = url;
-  a.download = `2026년_${month}월_시험일정_전체.ics`;
+  a.download = `${monthYear(month)}년_${month}월_시험일정_전체.ics`;
   document.body.appendChild(a);
   a.click();
   document.body.removeChild(a);
