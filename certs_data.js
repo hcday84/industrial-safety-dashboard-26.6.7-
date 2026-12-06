@@ -5569,16 +5569,12 @@ const CERTIFICATIONS = {
       { year: 2023, written: 44, practical: 50 },
       { year: 2024, written: 42, practical: 48 },
     ],
+    ownSchedule: true, // 표준 회차 일괄 적용(app.js applyOfficialSchedules) 제외 — 2027년 시행 종목 아님
     schedules: [
-      { round: '1회', writtenExam: '2026-01-19 ~ 2026-01-22', writtenResult: '2026-02-12', practicalExam: '2026-03-23 ~ 2026-04-05', practicalResult: '2026-04-18' },
-      { round: '2회', writtenExam: '2026-04-13 ~ 2026-04-16', writtenResult: '2026-05-07', practicalExam: '2026-06-28 ~ 2026-07-12', practicalResult: '2026-07-24' },
-      { round: '3회', writtenExam: '2026-07-27 ~ 2026-07-30', writtenResult: '2026-08-20', practicalExam: '2026-10-04 ~ 2026-10-17', practicalResult: '2026-11-06' },
+      // 큐넷 2027년도 시행계획(공고 제2026-195호)의 종목별 시행회 표에 없는 종목 — 공통 회차 대신 안내 카드
+      { round: '2027년 시행 안 함', year: 2027, notice: true, writtenApply: '2027년 큐넷 시행계획에 없는 종목 — 금속재료기사(2027년 2·3회) 참고', writtenExam: '-', writtenResult: '-', practicalApply: '-', practicalExam: '-', practicalResult: '-' },
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-19' },
-      { label: '1회 실기', date: '2026-03-23' },
-      { label: '2회 필기', date: '2026-04-13' },
-      { label: '2회 실기', date: '2026-06-28' },
     ],
     subjects: [
       { name: '금속재료학', desc: '금속 결정구조, 상태도, 열처리 및 기계적 성질' },
@@ -5818,16 +5814,12 @@ const CERTIFICATIONS = {
       { year: 2023, written: 47, practical: 52 },
       { year: 2024, written: 45, practical: 50 },
     ],
+    ownSchedule: true, // 표준 회차 일괄 적용(app.js applyOfficialSchedules) 제외 — 2027년 시행 종목 아님
     schedules: [
-      { round: '1회', writtenExam: '2026-01-19 ~ 2026-01-22', writtenResult: '2026-02-12', practicalExam: '2026-03-23 ~ 2026-04-05', practicalResult: '2026-04-18' },
-      { round: '2회', writtenExam: '2026-04-13 ~ 2026-04-16', writtenResult: '2026-05-07', practicalExam: '2026-06-28 ~ 2026-07-12', practicalResult: '2026-07-24' },
-      { round: '3회', writtenExam: '2026-07-27 ~ 2026-07-30', writtenResult: '2026-08-20', practicalExam: '2026-10-04 ~ 2026-10-17', practicalResult: '2026-11-06' },
+      // 큐넷 2027년도 시행계획(공고 제2026-195호)의 종목별 시행회 표에 없는 종목 — 공통 회차 대신 안내 카드
+      { round: '2027년 시행 안 함', year: 2027, notice: true, writtenApply: '2027년 큐넷 시행계획에 없는 종목 — 자동차정비기사(2027년 1~3회) 참고', writtenExam: '-', writtenResult: '-', practicalApply: '-', practicalExam: '-', practicalResult: '-' },
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-19' },
-      { label: '1회 실기', date: '2026-03-23' },
-      { label: '2회 필기', date: '2026-04-13' },
-      { label: '2회 실기', date: '2026-06-28' },
     ],
     subjects: [
       { name: '자동차 엔진', desc: '내연기관 구조·작동 원리, 연료 시스템, 배출가스 제어' },
@@ -7946,16 +7938,12 @@ const CERTIFICATIONS = {
       { year: 2024, written: 21.8, practical: 67.5 },
       { year: 2025, written: 22.8, practical: 67.3 },
     ],
+    ownSchedule: true, // 표준 회차 일괄 적용(app.js applyOfficialSchedules) 제외 — 2027년 시행 종목 아님
     schedules: [
-      { round: '1회', writtenExam: '2026-01-19 ~ 2026-01-22', writtenResult: '2026-02-12', practicalExam: '2026-03-23 ~ 2026-04-05', practicalResult: '2026-04-18' },
-      { round: '2회', writtenExam: '2026-04-13 ~ 2026-04-16', writtenResult: '2026-05-07', practicalExam: '2026-06-28 ~ 2026-07-12', practicalResult: '2026-07-24' },
-      { round: '3회', writtenExam: '2026-07-27 ~ 2026-07-30', writtenResult: '2026-08-20', practicalExam: '2026-10-04 ~ 2026-10-17', practicalResult: '2026-11-06' },
+      // 큐넷 2027년도 시행계획(공고 제2026-195호)의 종목별 시행회 표에 없는 종목 — 공통 회차 대신 안내 카드
+      { round: '2027년 시행 안 함', year: 2027, notice: true, writtenApply: '2027년 큐넷 시행계획에 없는 종목 — 컴퓨터응용선반기능사(2027년 1~4회)로 응시', writtenExam: '-', writtenResult: '-', practicalApply: '-', practicalExam: '-', practicalResult: '-' },
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-19' },
-      { label: '1회 실기', date: '2026-03-23' },
-      { label: '2회 필기', date: '2026-04-13' },
-      { label: '2회 실기', date: '2026-06-28' },
     ],
     subjects: [
       { name: '기계 가공법', desc: '선반 각부 명칭·기능, 절삭 공구 종류, 절삭 속도·이송·깊이 설정' },
@@ -7994,16 +7982,12 @@ const CERTIFICATIONS = {
       { year: 2024, written: 22.1, practical: 64.7 },
       { year: 2025, written: 23.0, practical: 63.7 },
     ],
+    ownSchedule: true, // 표준 회차 일괄 적용(app.js applyOfficialSchedules) 제외 — 2027년 시행 종목 아님
     schedules: [
-      { round: '1회', writtenExam: '2026-01-19 ~ 2026-01-22', writtenResult: '2026-02-12', practicalExam: '2026-03-23 ~ 2026-04-05', practicalResult: '2026-04-18' },
-      { round: '2회', writtenExam: '2026-04-13 ~ 2026-04-16', writtenResult: '2026-05-07', practicalExam: '2026-06-28 ~ 2026-07-12', practicalResult: '2026-07-24' },
-      { round: '3회', writtenExam: '2026-07-27 ~ 2026-07-30', writtenResult: '2026-08-20', practicalExam: '2026-10-04 ~ 2026-10-17', practicalResult: '2026-11-06' },
+      // 큐넷 2027년도 시행계획(공고 제2026-195호)의 종목별 시행회 표에 없는 종목 — 공통 회차 대신 안내 카드
+      { round: '2027년 시행 안 함', year: 2027, notice: true, writtenApply: '2027년 큐넷 시행계획에 없는 종목 — 컴퓨터응용밀링기능사(2027년 1~4회)로 응시', writtenExam: '-', writtenResult: '-', practicalApply: '-', practicalExam: '-', practicalResult: '-' },
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-19' },
-      { label: '1회 실기', date: '2026-03-23' },
-      { label: '2회 필기', date: '2026-04-13' },
-      { label: '2회 실기', date: '2026-06-28' },
     ],
     subjects: [
       { name: '기계 가공법', desc: '밀링 머신 구조·기능, 커터 종류 및 선택, 절삭 조건 설정 방법' },
@@ -8091,16 +8075,12 @@ const CERTIFICATIONS = {
       { year: 2023, written: 48, practical: 53 },
       { year: 2024, written: 50, practical: 55 },
     ],
+    ownSchedule: true, // 표준 회차 일괄 적용(app.js applyOfficialSchedules) 제외 — 2027년 시행 종목 아님
     schedules: [
-      { round: '1회', writtenExam: '2026-01-19 ~ 2026-01-22', writtenResult: '2026-02-12', practicalExam: '2026-03-23 ~ 2026-04-05', practicalResult: '2026-04-18' },
-      { round: '2회', writtenExam: '2026-04-13 ~ 2026-04-16', writtenResult: '2026-05-07', practicalExam: '2026-06-28 ~ 2026-07-12', practicalResult: '2026-07-24' },
-      { round: '3회', writtenExam: '2026-07-27 ~ 2026-07-30', writtenResult: '2026-08-20', practicalExam: '2026-10-04 ~ 2026-10-17', practicalResult: '2026-11-06' },
+      // 큐넷 2027년도 시행계획(공고 제2026-195호)의 종목별 시행회 표에 없는 종목 — 공통 회차 대신 안내 카드
+      { round: '2027년 시행 안 함', year: 2027, notice: true, writtenApply: '2027년 큐넷 시행계획에 없는 종목 — 설비보전산업기사(2027년 1~3회) 참고', writtenExam: '-', writtenResult: '-', practicalApply: '-', practicalExam: '-', practicalResult: '-' },
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-19' },
-      { label: '1회 실기', date: '2026-03-23' },
-      { label: '2회 필기', date: '2026-04-13' },
-      { label: '2회 실기', date: '2026-06-28' },
     ],
     subjects: [
       { name: '기계정비 일반', desc: '기계요소, 체결부품, 동력전달 장치의 구조 및 정비 원리' },
@@ -10183,16 +10163,12 @@ const CERTIFICATIONS = {
       { year: 2023, written: 44, practical: 49 },
       { year: 2024, written: 46, practical: 51 },
     ],
+    ownSchedule: true, // 표준 회차 일괄 적용(app.js applyOfficialSchedules) 제외 — 2027년 시행 종목 아님
     schedules: [
-      { round: '1회', writtenExam: '2026-01-19 ~ 2026-01-22', writtenResult: '2026-02-12', practicalExam: '2026-03-23 ~ 2026-04-05', practicalResult: '2026-04-18' },
-      { round: '2회', writtenExam: '2026-04-13 ~ 2026-04-16', writtenResult: '2026-05-07', practicalExam: '2026-06-28 ~ 2026-07-12', practicalResult: '2026-07-24' },
-      { round: '3회', writtenExam: '2026-07-27 ~ 2026-07-30', writtenResult: '2026-08-20', practicalExam: '2026-10-04 ~ 2026-10-17', practicalResult: '2026-11-06' },
+      // 큐넷 2027년도 시행계획(공고 제2026-195호)의 종목별 시행회 표에 없는 종목 — 공통 회차 대신 안내 카드
+      { round: '2027년 시행 안 함', year: 2027, notice: true, writtenApply: '2027년 큐넷 시행계획에 없는 종목 — 시설원예기사(2027년 1회) 참고', writtenExam: '-', writtenResult: '-', practicalApply: '-', practicalExam: '-', practicalResult: '-' },
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-19' },
-      { label: '1회 실기', date: '2026-03-23' },
-      { label: '2회 필기', date: '2026-04-13' },
-      { label: '2회 실기', date: '2026-06-28' },
     ],
     subjects: [
       { name: '채소학', desc: '주요 채소 작물의 재배 특성, 생육 환경 조절, 수확 후 품질 관리' },

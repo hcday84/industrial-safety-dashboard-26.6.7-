@@ -1074,7 +1074,9 @@ function renderScheduleCards(cert) {
     const cardClass  = isDone ? '' : 'active-round';
 
     let statusTag = '';
-    if (isDone) {
+    if (s.notice) {
+      statusTag = '<span class="status-tag status-closed">시행 안 함</span>';
+    } else if (isDone) {
       statusTag = '<span class="status-tag status-closed">최종합격발표 완료</span>';
     } else if (status === 'result-pending') {
       statusTag = '<span class="status-tag status-result">합격발표 대기</span>';
@@ -1152,6 +1154,9 @@ function renderDdays(cert) {
 
   const schedules = cert.schedules;
 
+  // 2027년 시행 안 함 종목(certs_data.js의 notice 카드)은 '공고 대기' 대신 안내 문구
+  const noticeCard = (schedules || []).find(x => x.notice);
+
   // 상시 CBT 여부 확인 헬퍼
   function isAlways(str) {
     return str && /상시/.test(str);
@@ -1185,9 +1190,9 @@ function renderDdays(cert) {
       writtenValEl.className   = ddayClass(nextWritten.diff);
       writtenLblEl.textContent = `${nextWritten.s.round} 필기 (${nextWritten.s.writtenExam})`;
     } else {
-      writtenValEl.textContent = '공고 대기';
+      writtenValEl.textContent = noticeCard ? '시행 안 함' : '공고 대기';
       writtenValEl.className   = 'stat-value text-muted';
-      writtenLblEl.textContent = `${scheduleYear(cert)}년 필기 일정 종료 · ${nextScheduleNotice(cert)}`;
+      writtenLblEl.textContent = noticeCard ? noticeCard.writtenApply : `${scheduleYear(cert)}년 필기 일정 종료 · ${nextScheduleNotice(cert)}`;
     }
   }
 
@@ -1203,9 +1208,9 @@ function renderDdays(cert) {
       practicalValEl.className   = ddayClass(nextPractical.diff);
       practicalLblEl.textContent = `${nextPractical.s.round} 실기 (${nextPractical.s.practicalExam})`;
     } else {
-      practicalValEl.textContent = '공고 대기';
+      practicalValEl.textContent = noticeCard ? '시행 안 함' : '공고 대기';
       practicalValEl.className   = 'stat-value text-muted';
-      practicalLblEl.textContent = `${scheduleYear(cert)}년 실기 일정 종료 · ${nextScheduleNotice(cert)}`;
+      practicalLblEl.textContent = noticeCard ? noticeCard.writtenApply : `${scheduleYear(cert)}년 실기 일정 종료 · ${nextScheduleNotice(cert)}`;
     }
   }
 
@@ -1234,9 +1239,9 @@ function renderDdays(cert) {
       applyValEl.className   = ddayClass(nextApply.diff);
       applyLblEl.textContent = `${nextApply.s.round} ${nextApply.type} 원서접수 (${nextApply.dateStr})`;
     } else {
-      applyValEl.textContent = '공고 대기';
+      applyValEl.textContent = noticeCard ? '시행 안 함' : '공고 대기';
       applyValEl.className   = 'stat-value text-muted';
-      applyLblEl.textContent = `${scheduleYear(cert)}년 접수 일정 종료 · ${nextScheduleNotice(cert)}`;
+      applyLblEl.textContent = noticeCard ? noticeCard.writtenApply : `${scheduleYear(cert)}년 접수 일정 종료 · ${nextScheduleNotice(cert)}`;
     }
   }
 
