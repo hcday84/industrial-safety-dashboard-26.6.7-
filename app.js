@@ -261,9 +261,10 @@ function parseExamItems(items) {
         cert.schedules  = only2027(SCHEDULES.기능사.schedules, allowed, s => s.round[0]);
         cert.milestones = only2027(SCHEDULES.기능사.milestones, allowed, m => m.label[0]);
       }
-    } else if (n.endsWith('기사') || n.endsWith('산업기사')) {
-      const isInd = n.endsWith('산업기사');
-      const r = ROUNDS_2027[(isInd ? n.slice(0, -4) : n.slice(0, -2)).replace(/s/g, '')];
+    } else if (/기사(\(|$)/.test(n)) {
+      // '소방설비기사(기계분야)'처럼 괄호로 끝나는 이름도 포함 — 표 키는 '소방설비(기계분야)'
+      const isInd = n.includes('산업기사');
+      const r = ROUNDS_2027[key.replace(isInd ? '산업기사' : '기사', '')];
       const allowed = r ? r[isInd ? 1 : 0] : null;
       cert.schedules  = only2027(SCHEDULES.기사산업기사.schedules, allowed, s => s.round[0]);
       cert.milestones = only2027(SCHEDULES.기사산업기사.milestones, allowed, m => m.label[0]);
