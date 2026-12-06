@@ -1032,7 +1032,7 @@ function nextScheduleNotice(cert) {
 
 // 등록된 일정 중 가장 늦은 연도 (없으면 2026)
 function scheduleYear(cert) {
-  const years = (cert.schedules || []).flatMap(s => Object.values(s))
+  const years = (cert.schedules || []).flatMap(s => s.year ? [String(s.year) + '-01-01'] : Object.values(s))
     .flatMap(v => String(v).match(/20\d\d(?=-\d\d-\d\d)/g) || []).map(Number);
   return years.length ? Math.max(...years) : 2026;
 }

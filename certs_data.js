@@ -2754,6 +2754,8 @@ const CERTIFICATIONS = {
     ownSchedule: true, // 표준 회차 일괄 적용(app.js applyOfficialSchedules) 제외
     schedules: [
       { round: '수시 2회', writtenApply: '2026-11-02 ~ 2026-11-05', writtenExam: '2026-11-21', writtenResult: '2026-12-02', practicalApply: '—', practicalExam: '—', finalResult: '—' },
+      // 2027년도 정기 3회 — 큐넷 2027년도 시행계획 공고(2026-11-27) 종목별 시행회
+      { round: '3회', writtenApply: '2027-06-07 ~ 2027-06-10', writtenExam: '2027-06-26 ~ 2027-06-30', writtenResult: '2027-07-07', practicalApply: '2027-07-26 ~ 2027-07-29', practicalExam: '2027-08-28 ~ 2027-09-17', practicalResult: '2027-09-24 / 2027-09-30' },
     ],
     milestones: [
       { label: '필기 원서접수', date: '2026-11-02' },
@@ -2784,6 +2786,8 @@ const CERTIFICATIONS = {
     ownSchedule: true, // 표준 회차 일괄 적용(app.js applyOfficialSchedules) 제외
     schedules: [
       { round: '수시 2회', writtenApply: '2026-11-02 ~ 2026-11-05', writtenExam: '2026-11-21', writtenResult: '2026-12-02', practicalApply: '—', practicalExam: '—', finalResult: '—' },
+      // 2027년도 정기 3회 — 큐넷 2027년도 시행계획 공고(2026-11-27) 종목별 시행회
+      { round: '3회', writtenApply: '2027-07-20 ~ 2027-07-23', writtenExam: '2027-08-13 ~ 2027-09-01', writtenResult: '2027-09-08', practicalApply: '2027-09-21 ~ 2027-09-24', practicalExam: '2027-10-30 ~ 2027-11-19', practicalResult: '2027-12-24 / 2027-12-31' },
     ],
     milestones: [
       { label: '필기 원서접수', date: '2026-11-02' },
@@ -2815,6 +2819,8 @@ const CERTIFICATIONS = {
     ownSchedule: true, // 표준 회차 일괄 적용(app.js applyOfficialSchedules) 제외
     schedules: [
       { round: '수시 2회', writtenApply: '2026-11-02 ~ 2026-11-05', writtenExam: '2026-11-21', writtenResult: '2026-12-02', practicalApply: '—', practicalExam: '—', finalResult: '—' },
+      // 2027년도 정기 4회 — 큐넷 2027년도 시행계획 공고(2026-11-27) 종목별 시행회
+      { round: '4회', writtenApply: '2027-08-23 ~ 2027-08-26', writtenExam: '2027-09-21 ~ 2027-09-25', writtenResult: '2027-09-30', practicalApply: '2027-10-05 ~ 2027-10-08', practicalExam: '2027-11-27 ~ 2027-12-15', practicalResult: '2027-12-24 / 2027-12-31' },
     ],
     milestones: [
       { label: '필기 원서접수', date: '2026-11-02' },
@@ -2843,6 +2849,8 @@ const CERTIFICATIONS = {
     ownSchedule: true, // 표준 회차 일괄 적용(app.js applyOfficialSchedules) 제외
     schedules: [
       { round: '수시 2회', writtenApply: '2026-11-02 ~ 2026-11-05', writtenExam: '2026-11-21', writtenResult: '2026-12-02', practicalApply: '—', practicalExam: '—', finalResult: '—' },
+      // 2027년도 정기 3회 — 큐넷 2027년도 시행계획 공고(2026-11-27) 종목별 시행회
+      { round: '3회', writtenApply: '2027-06-07 ~ 2027-06-10', writtenExam: '2027-06-26 ~ 2027-06-30', writtenResult: '2027-07-07', practicalApply: '2027-07-26 ~ 2027-07-29', practicalExam: '2027-08-28 ~ 2027-09-17', practicalResult: '2027-09-24 / 2027-09-30' },
     ],
     milestones: [
       { label: '필기 원서접수', date: '2026-11-02' },
