@@ -10,6 +10,7 @@
 //   - tags(베스트·추천)는 그대로 유지한다 — 목요일 refresh-rankings.js가 판매량·평점으로 다시 매긴다.
 //   - 표지가 교보 플레이스홀더(34,150바이트)면 imageUrl은 null.
 //   - 같은 책이 여러 자격증에 등록돼 있으면 그 줄을 모두 바꾼다.
+//   - 같은 자격증 목록에 새 판이 이미 있으면 옛 판 줄은 바꾸지 않고 지운다(중복 방지).
 const fs = require('fs');
 const path = require('path');
 
@@ -18,6 +19,7 @@ const BOOKS_FILE = path.join(ROOT, 'books_data.js');
 const DRY_RUN = process.argv.includes('--dry-run');
 const CONCURRENCY = 6;
 const PLACEHOLDER_BYTES = 34150;
+const SUCC_MARK = ' //__SUCC__'; // 이번에 교체한 줄 표시(저장 전에 지운다)
 
 const dec = s => s.replace(/&amp;/g, '&').replace(/&#40;/g, '(').replace(/&#41;/g, ')').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ');
 const norm = s => s.replace(/20\d\d년?(판)?/g, '').replace(/[\s·・ㆍ,.\-()[\]&+/!:~'"]/g, '');
@@ -123,9 +125,38 @@ async function pool(items, fn) {
         `pageUrl: 'https://product.kyobobook.co.kr/detail/${succ.pid}'`,
       ];
       hit++;
-      return `    { ${parts.join(', ')} },`;
+      return `    { ${parts.join(', ')} },${SUCC_MARK}`;
     }).join('\n');
     if (hit) { out = next; replaced += hit; } else notFound.push(e);
+  }
+
+  // 같은 자격증 목록에 새 판이 이미 있으면, 교체한 옛 판 줄은 지운다(중복 방지 — 월간 점검 규칙)
+  const removed = [];
+  {
+    const lineIsbn = l => l.includes('title:') ? (l.match(/isbn: '(\d{13})'/) || l.match(/pdt\/(97[89]\d{10})\.jpg/) || [])[1] : null;
+    const certOf = l => (l.match(/^  (['"])(.+?)\1: \[/) || [])[2];
+    const lines = out.split('\n');
+    // 1차: 자격증 블록마다 교체하지 않은 줄의 ISBN
+    const kept = new Map();
+    let cert = '';
+    for (const l of lines) {
+      if (certOf(l)) { cert = certOf(l); kept.set(cert, new Set()); continue; }
+      const isbn = lineIsbn(l);
+      if (isbn && !l.endsWith(SUCC_MARK)) kept.get(cert).add(isbn);
+    }
+    // 2차: 교체한 줄의 새 ISBN이 그 블록에 이미 있으면(또는 같은 블록에서 두 번째로 나오면) 그 줄을 지운다
+    let seen = new Set();
+    out = lines.filter(l => {
+      if (certOf(l)) { cert = certOf(l); seen = new Set(); return true; }
+      if (!l.endsWith(SUCC_MARK)) return true;
+      const isbn = lineIsbn(l);
+      if (kept.get(cert).has(isbn) || seen.has(isbn)) {
+        removed.push({ cert, title: (l.match(/title: '((?:[^'\\]|\\.)*)'/) || [])[1] });
+        return false;
+      }
+      seen.add(isbn);
+      return true;
+    }).join('\n').split(SUCC_MARK).join('');
   }
 
   if (out !== src && !DRY_RUN) {
@@ -136,10 +167,11 @@ async function pool(items, fn) {
   const today = new Date().toISOString().slice(0, 10);
   const md = [
     `# 후속판 교체 (${today})${DRY_RUN ? ' — dry-run' : ''}`, '',
-    `- 후속판 ${successors.length}건 · 줄 교체 ${replaced}(찾지 못한 줄 ${notFound.length}) · 표지 없음 ${successors.filter(e => e.placeholder).length} · 조회 실패 ${failed.length}`,
+    `- 후속판 ${successors.length}건 · 줄 교체 ${replaced - removed.length} · 옛 판 줄 삭제 ${removed.length}(찾지 못한 줄 ${notFound.length}) · 표지 없음 ${successors.filter(e => e.placeholder).length} · 조회 실패 ${failed.length}`,
     '', '전자책은 다음에 `node scripts/check-books.js --ebooks-only --apply-ebooks`로 다시 대조한다.', '',
     `## 교체 (${successors.length})`, '', '| 자격증 | 옛 판 | 새 판 | 표지 |', '|---|---|---|---|',
     ...successors.map(e => `| ${e.certs.join(', ')} | ${e.book.title} (${e.isbn}) | ${e.succ.title} (${e.succ.isbn}) | ${e.placeholder ? '없음' : '있음'} |`), '',
+    ...(removed.length ? [`## 새 판이 이미 있어 옛 판 줄 삭제 (${removed.length})`, '', ...removed.map(r => `- ${r.cert}: ${r.title}`), ''] : []),
     ...(notFound.length ? [`## 줄을 찾지 못함 (${notFound.length})`, '', ...notFound.map(e => `- ${e.book.title} (${e.isbn})`), ''] : []),
     ...(failed.length ? [`## 조회 실패 (${failed.length})`, '', ...failed.map(e => `- ${e.book.title} (${e.isbn})`), ''] : []),
   ].join('\n');
