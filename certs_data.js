@@ -1125,16 +1125,21 @@ const CERTIFICATIONS = {
       { year: 2024, written: 37.6, practical: 22.0 },
       { year: 2025, written: 38.2, practical: 23.6 },
     ],
+    ownSchedule: true, // 표준 회차 일괄 적용(app.js applyOfficialSchedules) 제외 — 큐넷이 시행하지 않는 종목
+    scheduleSource: { url: 'https://www.cq.or.kr/qh_quagm03_001.do', asOf: '2026-12-06' },
     schedules: [
-      { round: '1회', writtenExam: '2026-01-26 ~ 2026-01-29', writtenResult: '2026-02-19', practicalExam: '2026-03-14 ~ 2026-03-27', practicalResult: '2026-04-17' },
-      { round: '2회', writtenExam: '2026-04-06 ~ 2026-04-09', writtenResult: '2026-04-29', practicalExam: '2026-06-07 ~ 2026-06-20', practicalResult: '2026-07-10' },
-      { round: '3회', writtenExam: '2026-07-13 ~ 2026-07-16', writtenResult: '2026-08-05', practicalExam: '2026-09-12 ~ 2026-09-25', practicalResult: '2026-10-16' },
+      // 한국방송통신전파진흥원(KCA) 2027년도 연간시험일정 — 큐넷 공통 회차 대신 이 일정을 쓴다
+      { round: '1회', writtenApply: '2027-01-25 ~ 2027-01-28', writtenExam: '2027-02-10 ~ 2027-03-05', writtenResult: '2027-03-12', practicalApply: '2027-03-15 ~ 2027-03-18', practicalExam: '2027-04-10 ~ 2027-04-25', practicalResult: '2027-05-07' },
+      { round: '2회', writtenApply: '2027-05-10 ~ 2027-05-14', writtenExam: '2027-05-24 ~ 2027-06-14', writtenResult: '2027-06-18', practicalApply: '2027-06-21 ~ 2027-06-24', practicalExam: '2027-07-24 ~ 2027-08-06', practicalResult: '2027-08-27' },
+      { round: '4회', writtenApply: '2027-08-30 ~ 2027-09-02', writtenExam: '2027-09-13 ~ 2027-10-08', writtenResult: '2027-10-15', practicalApply: '2027-10-18 ~ 2027-10-21', practicalExam: '2027-11-13 ~ 2027-11-28', practicalResult: '2027-12-10' },
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-26' },
-      { label: '1회 실기', date: '2026-03-14' },
-      { label: '2회 필기', date: '2026-04-06' },
-      { label: '2회 실기', date: '2026-06-07' },
+      { label: '1회 필기', date: '2027-02-10' },
+      { label: '1회 실기', date: '2027-04-10' },
+      { label: '2회 필기', date: '2027-05-24' },
+      { label: '2회 실기', date: '2027-07-24' },
+      { label: '4회 필기', date: '2027-09-13' },
+      { label: '4회 실기', date: '2027-11-13' },
     ],
     subjects: [
       { name: '시스템 보안', desc: '운영체제 보안, 악성코드 분석 및 취약점 대응' },
@@ -1173,16 +1178,18 @@ const CERTIFICATIONS = {
       { year: 2024, written: 47.0, practical: 55.5 },
       { year: 2025, written: 52.8, practical: 62.4 },
     ],
+    ownSchedule: true, // 표준 회차 일괄 적용(app.js applyOfficialSchedules) 제외 — 큐넷이 시행하지 않는 종목
+    scheduleSource: { url: 'https://www.dataq.or.kr/www/accept/schedule.do', asOf: '2026-12-06' },
     schedules: [
-      { round: '1회', writtenExam: '2026-01-26 ~ 2026-01-29', writtenResult: '2026-02-19', practicalExam: '2026-03-14 ~ 2026-03-27', practicalResult: '2026-04-17' },
-      { round: '2회', writtenExam: '2026-04-06 ~ 2026-04-09', writtenResult: '2026-04-29', practicalExam: '2026-06-07 ~ 2026-06-20', practicalResult: '2026-07-10' },
-      { round: '3회', writtenExam: '2026-07-13 ~ 2026-07-16', writtenResult: '2026-08-05', practicalExam: '2026-09-12 ~ 2026-09-25', practicalResult: '2026-10-16' },
+      // 한국데이터산업진흥원 데이터자격검정 2026년 일정(2027년 일정은 2026-12-06 현재 미공고) — 큐넷 공통 회차 대신 이 일정을 쓴다
+      { round: '제12회', writtenApply: '2026-03-03 ~ 2026-03-09', writtenExam: '2026-04-04', writtenResult: '2026-04-24', practicalApply: '2026-05-18 ~ 2026-05-22', practicalExam: '2026-06-20', practicalResult: '2026-07-10' },
+      { round: '제13회', writtenApply: '2026-08-03 ~ 2026-08-07', writtenExam: '2026-09-05', writtenResult: '2026-09-23', practicalApply: '2026-10-26 ~ 2026-10-30', practicalExam: '2026-11-28', practicalResult: '2026-12-18' },
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-26' },
-      { label: '1회 실기', date: '2026-03-14' },
-      { label: '2회 필기', date: '2026-04-06' },
-      { label: '2회 실기', date: '2026-06-07' },
+      { label: '제12회 필기', date: '2026-04-04' },
+      { label: '제12회 실기', date: '2026-06-20' },
+      { label: '제13회 필기', date: '2026-09-05' },
+      { label: '제13회 실기', date: '2026-11-28' },
     ],
     subjects: [
       { name: '빅데이터 분석 기획', desc: '데이터 분석 기획, 문제 정의 및 분석 절차' },
@@ -5658,16 +5665,21 @@ const CERTIFICATIONS = {
       { year: 2024, written: 34.0, practical: 33.8 },
       { year: 2025, written: 34.8, practical: 23.4 },
     ],
+    ownSchedule: true, // 표준 회차 일괄 적용(app.js applyOfficialSchedules) 제외 — 큐넷이 시행하지 않는 종목
+    scheduleSource: { url: 'https://www.cq.or.kr/qh_quagm03_001.do', asOf: '2026-12-06' },
     schedules: [
-      { round: '1회', writtenExam: '2026-01-19 ~ 2026-01-22', writtenResult: '2026-02-12', practicalExam: '2026-03-23 ~ 2026-04-05', practicalResult: '2026-04-18' },
-      { round: '2회', writtenExam: '2026-04-13 ~ 2026-04-16', writtenResult: '2026-05-07', practicalExam: '2026-06-28 ~ 2026-07-12', practicalResult: '2026-07-24' },
-      { round: '3회', writtenExam: '2026-07-27 ~ 2026-07-30', writtenResult: '2026-08-20', practicalExam: '2026-10-04 ~ 2026-10-17', practicalResult: '2026-11-06' },
+      // 한국방송통신전파진흥원(KCA) 2027년도 연간시험일정 — 큐넷 공통 회차 대신 이 일정을 쓴다
+      { round: '1회', writtenApply: '2027-01-25 ~ 2027-01-28', writtenExam: '2027-02-10 ~ 2027-03-05', writtenResult: '2027-03-12', practicalApply: '2027-03-15 ~ 2027-03-18', practicalExam: '2027-04-10 ~ 2027-04-25', practicalResult: '2027-05-07' },
+      { round: '2회', writtenApply: '2027-05-10 ~ 2027-05-14', writtenExam: '2027-05-24 ~ 2027-06-14', writtenResult: '2027-06-18', practicalApply: '2027-06-21 ~ 2027-06-24', practicalExam: '2027-07-24 ~ 2027-08-06', practicalResult: '2027-08-27' },
+      { round: '4회', writtenApply: '2027-08-30 ~ 2027-09-02', writtenExam: '2027-09-13 ~ 2027-10-08', writtenResult: '2027-10-15', practicalApply: '2027-10-18 ~ 2027-10-21', practicalExam: '2027-11-13 ~ 2027-11-28', practicalResult: '2027-12-10' },
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-19' },
-      { label: '1회 실기', date: '2026-03-23' },
-      { label: '2회 필기', date: '2026-04-13' },
-      { label: '2회 실기', date: '2026-06-28' },
+      { label: '1회 필기', date: '2027-02-10' },
+      { label: '1회 실기', date: '2027-04-10' },
+      { label: '2회 필기', date: '2027-05-24' },
+      { label: '2회 실기', date: '2027-07-24' },
+      { label: '4회 필기', date: '2027-09-13' },
+      { label: '4회 실기', date: '2027-11-13' },
     ],
     subjects: [
       { name: '디지털전자회로', desc: '논리 회로, 마이크로프로세서, 메모리 및 인터페이스' },
@@ -5754,16 +5766,21 @@ const CERTIFICATIONS = {
       { year: 2024, written: 25.5, practical: 74.5 },
       { year: 2025, written: 24.9, practical: 71.5 },
     ],
+    ownSchedule: true, // 표준 회차 일괄 적용(app.js applyOfficialSchedules) 제외 — 큐넷이 시행하지 않는 종목
+    scheduleSource: { url: 'https://www.cq.or.kr/qh_quagm03_001.do', asOf: '2026-12-06' },
     schedules: [
-      { round: '1회', writtenExam: '2026-01-19 ~ 2026-01-22', writtenResult: '2026-02-12', practicalExam: '2026-03-23 ~ 2026-04-05', practicalResult: '2026-04-18' },
-      { round: '2회', writtenExam: '2026-04-13 ~ 2026-04-16', writtenResult: '2026-05-07', practicalExam: '2026-06-28 ~ 2026-07-12', practicalResult: '2026-07-24' },
-      { round: '3회', writtenExam: '2026-07-27 ~ 2026-07-30', writtenResult: '2026-08-20', practicalExam: '2026-10-04 ~ 2026-10-17', practicalResult: '2026-11-06' },
+      // 한국방송통신전파진흥원(KCA) 2027년도 연간시험일정 — 큐넷 공통 회차 대신 이 일정을 쓴다
+      { round: '1회', writtenApply: '2027-01-25 ~ 2027-01-28', writtenExam: '2027-02-10 ~ 2027-03-05', writtenResult: '2027-03-12', practicalApply: '2027-03-15 ~ 2027-03-18', practicalExam: '2027-04-10 ~ 2027-04-25', practicalResult: '2027-05-07' },
+      { round: '2회', writtenApply: '2027-05-10 ~ 2027-05-14', writtenExam: '2027-05-24 ~ 2027-06-14', writtenResult: '2027-06-18', practicalApply: '2027-06-21 ~ 2027-06-24', practicalExam: '2027-07-24 ~ 2027-08-06', practicalResult: '2027-08-27' },
+      { round: '4회', writtenApply: '2027-08-30 ~ 2027-09-02', writtenExam: '2027-09-13 ~ 2027-10-08', writtenResult: '2027-10-15', practicalApply: '2027-10-18 ~ 2027-10-21', practicalExam: '2027-11-13 ~ 2027-11-28', practicalResult: '2027-12-10' },
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-19' },
-      { label: '1회 실기', date: '2026-03-23' },
-      { label: '2회 필기', date: '2026-04-13' },
-      { label: '2회 실기', date: '2026-06-28' },
+      { label: '1회 필기', date: '2027-02-10' },
+      { label: '1회 실기', date: '2027-04-10' },
+      { label: '2회 필기', date: '2027-05-24' },
+      { label: '2회 실기', date: '2027-07-24' },
+      { label: '4회 필기', date: '2027-09-13' },
+      { label: '4회 실기', date: '2027-11-13' },
     ],
     subjects: [
       { name: '무선공학개론', desc: '전자파 전파, 안테나 이론, 무선 전송 경로 특성' },
@@ -5995,16 +6012,21 @@ const CERTIFICATIONS = {
       { year: 2024, written: 27.1, practical: 30.1 },
       { year: 2025, written: 26.4, practical: 52.4 },
     ],
+    ownSchedule: true, // 표준 회차 일괄 적용(app.js applyOfficialSchedules) 제외 — 큐넷이 시행하지 않는 종목
+    scheduleSource: { url: 'https://www.cq.or.kr/qh_quagm03_001.do', asOf: '2026-12-06' },
     schedules: [
-      { round: '1회', writtenExam: '2026-01-19 ~ 2026-01-22', writtenResult: '2026-02-12', practicalExam: '2026-03-23 ~ 2026-04-05', practicalResult: '2026-04-18' },
-      { round: '2회', writtenExam: '2026-04-13 ~ 2026-04-16', writtenResult: '2026-05-07', practicalExam: '2026-06-28 ~ 2026-07-12', practicalResult: '2026-07-24' },
-      { round: '3회', writtenExam: '2026-07-27 ~ 2026-07-30', writtenResult: '2026-08-20', practicalExam: '2026-10-04 ~ 2026-10-17', practicalResult: '2026-11-06' },
+      // 한국방송통신전파진흥원(KCA) 2027년도 연간시험일정 — 큐넷 공통 회차 대신 이 일정을 쓴다
+      { round: '1회', writtenApply: '2027-01-25 ~ 2027-01-28', writtenExam: '2027-02-10 ~ 2027-03-05', writtenResult: '2027-03-12', practicalApply: '2027-03-15 ~ 2027-03-18', practicalExam: '2027-04-10 ~ 2027-04-25', practicalResult: '2027-05-07' },
+      { round: '2회', writtenApply: '2027-05-10 ~ 2027-05-14', writtenExam: '2027-05-24 ~ 2027-06-14', writtenResult: '2027-06-18', practicalApply: '2027-06-21 ~ 2027-06-24', practicalExam: '2027-07-24 ~ 2027-08-06', practicalResult: '2027-08-27' },
+      { round: '4회', writtenApply: '2027-08-30 ~ 2027-09-02', writtenExam: '2027-09-13 ~ 2027-10-08', writtenResult: '2027-10-15', practicalApply: '2027-10-18 ~ 2027-10-21', practicalExam: '2027-11-13 ~ 2027-11-28', practicalResult: '2027-12-10' },
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-19' },
-      { label: '1회 실기', date: '2026-03-23' },
-      { label: '2회 필기', date: '2026-04-13' },
-      { label: '2회 실기', date: '2026-06-28' },
+      { label: '1회 필기', date: '2027-02-10' },
+      { label: '1회 실기', date: '2027-04-10' },
+      { label: '2회 필기', date: '2027-05-24' },
+      { label: '2회 실기', date: '2027-07-24' },
+      { label: '4회 필기', date: '2027-09-13' },
+      { label: '4회 실기', date: '2027-11-13' },
     ],
     subjects: [
       { name: '정보통신개론', desc: '통신 기초 이론, 신호 변조 방식, 다중화 기술 개요' },
@@ -6721,16 +6743,15 @@ const CERTIFICATIONS = {
       { year: 2023, written: 55, practical: 62 },
       { year: 2024, written: 53, practical: 60 },
     ],
+    ownSchedule: true, // 표준 회차 일괄 적용(app.js applyOfficialSchedules) 제외 — 큐넷이 시행하지 않는 종목
+    scheduleSource: { url: 'https://www.cq.or.kr/qh_quagm03_001.do', asOf: '2026-12-06' },
     schedules: [
-      { round: '1회', writtenExam: '2026-01-19 ~ 2026-01-22', writtenResult: '2026-02-12', practicalExam: '2026-03-23 ~ 2026-04-05', practicalResult: '2026-04-18' },
-      { round: '2회', writtenExam: '2026-04-13 ~ 2026-04-16', writtenResult: '2026-05-07', practicalExam: '2026-06-28 ~ 2026-07-12', practicalResult: '2026-07-24' },
-      { round: '3회', writtenExam: '2026-07-27 ~ 2026-07-30', writtenResult: '2026-08-20', practicalExam: '2026-10-04 ~ 2026-10-17', practicalResult: '2026-11-06' },
+      // 한국방송통신전파진흥원(KCA) 2027년도 연간시험일정 — 큐넷 공통 회차 대신 이 일정을 쓴다 (일반 수험자는 1회만 — 2·4회 실기는 기능사 제외, 3회는 특성화고 전용)
+      { round: '1회', writtenApply: '2027-01-25 ~ 2027-01-28', writtenExam: '2027-02-10 ~ 2027-03-05', writtenResult: '2027-03-12', practicalApply: '2027-03-15 ~ 2027-03-18', practicalExam: '2027-04-10 ~ 2027-04-25', practicalResult: '2027-05-07' },
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-19' },
-      { label: '1회 실기', date: '2026-03-23' },
-      { label: '2회 필기', date: '2026-04-13' },
-      { label: '2회 실기', date: '2026-06-28' },
+      { label: '1회 필기', date: '2027-02-10' },
+      { label: '1회 실기', date: '2027-04-10' },
     ],
     subjects: [
       { name: '통신이론', desc: '아날로그·디지털 변조, 주파수 대역, 통신 신호 원리' },
@@ -8558,16 +8579,21 @@ const CERTIFICATIONS = {
       { year: 2024, written: 39.5, practical: 32.5 },
       { year: 2025, written: 40.4, practical: 30.4 },
     ],
+    ownSchedule: true, // 표준 회차 일괄 적용(app.js applyOfficialSchedules) 제외 — 큐넷이 시행하지 않는 종목
+    scheduleSource: { url: 'https://www.cq.or.kr/qh_quagm03_001.do', asOf: '2026-12-06' },
     schedules: [
-      { round: '1회', writtenExam: '2026-01-19 ~ 2026-01-22', writtenResult: '2026-02-12', practicalExam: '2026-03-23 ~ 2026-04-05', practicalResult: '2026-04-18' },
-      { round: '2회', writtenExam: '2026-04-13 ~ 2026-04-16', writtenResult: '2026-05-07', practicalExam: '2026-06-28 ~ 2026-07-12', practicalResult: '2026-07-24' },
-      { round: '3회', writtenExam: '2026-07-27 ~ 2026-07-30', writtenResult: '2026-08-20', practicalExam: '2026-10-04 ~ 2026-10-17', practicalResult: '2026-11-06' },
+      // 한국방송통신전파진흥원(KCA) 2027년도 연간시험일정 — 큐넷 공통 회차 대신 이 일정을 쓴다
+      { round: '1회', writtenApply: '2027-01-25 ~ 2027-01-28', writtenExam: '2027-02-10 ~ 2027-03-05', writtenResult: '2027-03-12', practicalApply: '2027-03-15 ~ 2027-03-18', practicalExam: '2027-04-10 ~ 2027-04-25', practicalResult: '2027-05-07' },
+      { round: '2회', writtenApply: '2027-05-10 ~ 2027-05-14', writtenExam: '2027-05-24 ~ 2027-06-14', writtenResult: '2027-06-18', practicalApply: '2027-06-21 ~ 2027-06-24', practicalExam: '2027-07-24 ~ 2027-08-06', practicalResult: '2027-08-27' },
+      { round: '4회', writtenApply: '2027-08-30 ~ 2027-09-02', writtenExam: '2027-09-13 ~ 2027-10-08', writtenResult: '2027-10-15', practicalApply: '2027-10-18 ~ 2027-10-21', practicalExam: '2027-11-13 ~ 2027-11-28', practicalResult: '2027-12-10' },
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-19' },
-      { label: '1회 실기', date: '2026-03-23' },
-      { label: '2회 필기', date: '2026-04-13' },
-      { label: '2회 실기', date: '2026-06-28' },
+      { label: '1회 필기', date: '2027-02-10' },
+      { label: '1회 실기', date: '2027-04-10' },
+      { label: '2회 필기', date: '2027-05-24' },
+      { label: '2회 실기', date: '2027-07-24' },
+      { label: '4회 필기', date: '2027-09-13' },
+      { label: '4회 실기', date: '2027-11-13' },
     ],
     subjects: [
       { name: '정보보안 일반', desc: '암호화, 인증, 접근 제어 등 보안 기초 이론' },
@@ -11492,22 +11518,21 @@ const CERTIFICATIONS = {
       { year: 2024, written: 9.0, practical: 65.5 },
       { year: 2025, written: 16.1, practical: 62.2 },
     ],
+    ownSchedule: true, // 표준 회차 일괄 적용(app.js applyOfficialSchedules) 제외 — 큐넷이 시행하지 않는 종목
+    scheduleSource: { url: 'https://www.cq.or.kr/qh_quagm03_001.do', asOf: '2026-12-06' },
     schedules: [
-      { round: '제1회', isCurrent: false, isDone: true,
-        writtenApply: '01.12 ~ 01.15', writtenExam: '01.30 ~ 03.03', writtenResult: '03.11',
-        practicalApply: '03.23 ~ 03.26', practicalExam: '04.18 ~ 05.06', finalResult: '06.05 / 06.12' },
-      { round: '제2회', isCurrent: true, isDone: false,
-        writtenApply: '04.20 ~ 04.23', writtenExam: '05.09 ~ 05.29', writtenResult: '06.10',
-        practicalApply: '06.22 ~ 06.25', practicalExam: '07.18 ~ 08.05', finalResult: '09.04 / 09.11' },
-      { round: '제3회', isCurrent: false, isDone: false,
-        writtenApply: '07.20 ~ 07.23', writtenExam: '08.07 ~ 09.01', writtenResult: '09.09',
-        practicalApply: '09.21 ~ 09.28', practicalExam: '10.24 ~ 11.13', finalResult: '12.11 / 12.18' },
+      // 한국방송통신전파진흥원(KCA) 2027년도 연간시험일정 — 큐넷 공통 회차 대신 이 일정을 쓴다
+      { round: '1회', writtenApply: '2027-01-25 ~ 2027-01-28', writtenExam: '2027-02-10 ~ 2027-03-05', writtenResult: '2027-03-12', practicalApply: '2027-03-15 ~ 2027-03-18', practicalExam: '2027-04-10 ~ 2027-04-25', practicalResult: '2027-05-07' },
+      { round: '2회', writtenApply: '2027-05-10 ~ 2027-05-14', writtenExam: '2027-05-24 ~ 2027-06-14', writtenResult: '2027-06-18', practicalApply: '2027-06-21 ~ 2027-06-24', practicalExam: '2027-07-24 ~ 2027-08-06', practicalResult: '2027-08-27' },
+      { round: '4회', writtenApply: '2027-08-30 ~ 2027-09-02', writtenExam: '2027-09-13 ~ 2027-10-08', writtenResult: '2027-10-15', practicalApply: '2027-10-18 ~ 2027-10-21', practicalExam: '2027-11-13 ~ 2027-11-28', practicalResult: '2027-12-10' },
     ],
     milestones: [
-      { label: '2회 필기 원서접수', date: '2026-04-20' },
-      { label: '2회 필기 시험', date: '2026-05-09' },
-      { label: '2회 실기 시험', date: '2026-07-18' },
-      { label: '3회 필기 원서접수', date: '2026-07-20' },
+      { label: '1회 필기', date: '2027-02-10' },
+      { label: '1회 실기', date: '2027-04-10' },
+      { label: '2회 필기', date: '2027-05-24' },
+      { label: '2회 실기', date: '2027-07-24' },
+      { label: '4회 필기', date: '2027-09-13' },
+      { label: '4회 실기', date: '2027-11-13' },
     ],
     subjects: [
       { title: '무선 통신 이론', tip: '변조 방식(AM·FM·PM·QAM), 신호 대 잡음비(SNR), 샤논 용량 정리를 수식과 함께 암기하세요.' },

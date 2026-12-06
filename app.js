@@ -1024,10 +1024,16 @@ function isQnetCert(cert) {
     /^(미용사|이용사|컴퓨터활용능력|워드프로세서)/.test(cert.name);
 }
 
+// 종목마다 다음에 기다리는 연도 — 등록된 일정의 다음 해(최대 NEXT_SCHEDULE_YEAR).
+// 큐넷 종목은 2027 일정이 있어 2028, 시행기관 공고가 늦은 종목은 2027이 된다.
+function nextYearOf(cert) {
+  return Math.min(NEXT_SCHEDULE_YEAR, scheduleYear(cert) + 1);
+}
+
 function nextScheduleNotice(cert) {
-  return isQnetCert(cert)
-    ? `${NEXT_SCHEDULE_YEAR}년 일정은 큐넷 시행계획 공고(매년 11월 말~12월 초) 후 반영됩니다.`
-    : `${NEXT_SCHEDULE_YEAR}년 일정은 시행기관 공고 후 반영됩니다.`;
+  return (isQnetCert(cert) && !cert.scheduleSource)
+    ? `${nextYearOf(cert)}년 일정은 큐넷 시행계획 공고(매년 11월 말~12월 초) 후 반영됩니다.`
+    : `${nextYearOf(cert)}년 일정은 시행기관 공고 후 반영됩니다.`;
 }
 
 // 등록된 일정 중 가장 늦은 연도 (없으면 2026)
@@ -1095,10 +1101,10 @@ function renderScheduleCards(cert) {
 
   // 올해 회차가 모두 끝났는데 다음 해 일정이 아직 없으면 공고 대기 카드 추가
   const allDone = cert.schedules.length > 0 && cert.schedules.every(s => getScheduleStatus(s) === 'done');
-  if (allDone && scheduleYear(cert) < NEXT_SCHEDULE_YEAR) {
+  if (allDone && scheduleYear(cert) < nextYearOf(cert)) {
     grid.insertAdjacentHTML('beforeend', `
       <div class="schedule-card active-round" id="schedule-card-next-year">
-        <div class="round-badge">${NEXT_SCHEDULE_YEAR}년</div>
+        <div class="round-badge">${nextYearOf(cert)}년</div>
         <ul class="schedule-details">
           <li><span class="detail-label">일정 상태</span><span class="detail-val">공고 대기</span></li>
           <li><span class="detail-label">안내</span><span class="detail-val">${nextScheduleNotice(cert)}</span></li>
