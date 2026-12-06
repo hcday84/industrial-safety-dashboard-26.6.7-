@@ -2719,12 +2719,14 @@ const CERTIFICATIONS = {
     schedules: [
       // Q-Net 종목별 시험일정(jmCd 9777) 2026년 수시 기사 1회
       { round: '수시 1회', writtenApply: '2026-09-14 ~ 2026-09-17', writtenExam: '2026-10-03', writtenResult: '2026-10-12', practicalApply: '2026-10-12 ~ 2026-10-15', practicalExam: '2026-11-14', practicalResult: '2026-12-18' },
+      // 2027년도 정기 3회 — 큐넷 2027년도 시행계획 공고(2026-11-27) 서비스분야 종목별 시행회(기사·산업기사·서비스 공통 3회 일정)
+      { round: '3회', writtenApply: '2027-07-20 ~ 2027-07-23', writtenExam: '2027-08-13 ~ 2027-09-01', writtenResult: '2027-09-08', practicalApply: '2027-09-21 ~ 2027-09-24', practicalExam: '2027-10-30 ~ 2027-11-19', practicalResult: '2027-12-24 / 2027-12-31' },
     ],
     milestones: [
-      { label: '필기 원서접수', date: '2026-09-14' },
-      { label: '필기 시험', date: '2026-10-03' },
-      { label: '실기 시험', date: '2026-11-14' },
-      { label: '최종 합격 발표', date: '2026-12-18' },
+      { label: '3회 필기 원서접수', date: '2027-07-20' },
+      { label: '3회 필기 시험', date: '2027-08-13' },
+      { label: '3회 실기 시험', date: '2027-10-30' },
+      { label: '3회 최종 합격 발표', date: '2027-12-24' },
     ],
     subjects: [
       { name: '공공조달과 법제도 이해', desc: '필기 30문항 — 국가계약법·지방계약법·조달사업법 등 공공조달 법령 체계와 기본 원칙' },
