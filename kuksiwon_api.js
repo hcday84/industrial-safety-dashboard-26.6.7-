@@ -1,10 +1,7 @@
 // 한국보건의료인국가시험원 시험일정 API 연동
-// 공공데이터포털 데이터셋 15061941
+// 공공데이터포털 데이터셋 15061941 — 서비스키는 api/kuksiwon-schedule.js(서버리스 프록시)에만 있다.
 
 const KUKSIWON_API = {
-  serviceKey: '688d62bca5f00144bd4be91139ca3297c2641d3c918f57e0a5e80ad59faece52',
-  baseUrl: 'https://api.odcloud.kr/api/15061941/v1/uddi:e98378a4-9c24-417e-9805-c81133dc3678',
-
   // API 직종명 → 대시보드 자격증 키 매핑
   JIKJONG_MAP: {
     '간호사':         '간호사',
