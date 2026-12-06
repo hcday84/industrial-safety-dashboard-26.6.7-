@@ -14,7 +14,8 @@
 //   - 이미 등록된 책의 다른 연도판이 아님(같은 출판사 + 연도 뺀 제목 동일) → 추가하지 않고 리포트에만
 //     남긴다. 후속판 교체는 scripts/check-books.js(매달 1일)가 담당.
 //   - 자격증당 주 최대 2권(판매 순위 높은 순)
-// 표지가 교보 플레이스홀더(34,150바이트)면 imageUrl은 null. hasEbook은 확인 전이라 넣지 않는다.
+// 표지가 교보 플레이스홀더(34,150바이트)면 imageUrl은 null. hasEbook은 여기서 넣지 않고, 등록 뒤에
+// `node scripts/check-books.js --ebooks-only --unknown-only --apply-ebooks`로 전자책을 확인해 true/false로 확정한다.
 const fs = require('fs');
 const path = require('path');
 

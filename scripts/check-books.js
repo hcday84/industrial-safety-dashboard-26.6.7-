@@ -6,13 +6,16 @@
 //   node scripts/check-books.js --apply-ebooks  → 전자책 배지·링크를 현재 종이책 판에 맞춘다
 //   node scripts/check-books.js --ebooks-only --apply-ebooks
 //                                               → 전자책 대조만 다시 한다(후속판 교체 뒤에 실행, 리포트 파일은 쓰지 않음)
+//   node scripts/check-books.js --ebooks-only --unknown-only --apply-ebooks
+//                                               → hasEbook이 없는 줄(주로 화요일 신간)만 전자책을 확인한다(몇 분)
 //
 // REAL_BOOKS의 모든 도서를 교보문고 검색(ISBN)으로 조회해 다음을 골라낸다.
 //   1) 품절·절판·검색 안 됨  2) 가격 변경  3) 제목 연도의 다음 해 판(같은 출판사·시리즈) 출간
-//   4) 전자책: 종이책 상세페이지에 나온 전자책 코드 중, 전자책 페이지가 다시 그 종이책(S코드)을
-//      가리키는 것만 그 판의 전자책으로 인정한다. 옛 판 전자책 링크는 교체하고, 그 판의 전자책이
-//      확인되지 않으면 hasEbook·ebookUrl을 지운다(모르면 넣지 않는다). hasEbook이 없거나 false인데
-//      그 판의 전자책이 확인되면 배지를 단다.
+//   4) 전자책: 종이책 상세페이지에 나온 전자책 코드와 제목 검색 전자책 후보 중, 전자책 페이지가 다시
+//      그 종이책(S코드)을 가리키는 것만 그 판의 전자책으로 인정한다.
+//      - 그 판의 전자책이 있으면 hasEbook: true + ebookUrl(옛 판 링크는 교체)
+//      - 모든 조회가 성공했는데 없으면 hasEbook: false로 확정(배지가 달려 있었으면 떼고, 미확인이었으면 확정)
+//      - 조회가 하나라도 실패하면 그 책은 건드리지 않는다(모르면 넣지 않는다)
 // 품절·절판 도서는 삭제하지 않고 saleStatus로 표시만 한다(2026-10-26 사용자 결정).
 // 후속판 교체는 사람이 리포트를 보고 결정한다(자동 교체하지 않음).
 const fs = require('fs');
@@ -24,6 +27,7 @@ const APPLY_PRICES = process.argv.includes('--apply-prices');
 const APPLY_STATUS = process.argv.includes('--apply-status');
 const APPLY_EBOOKS = process.argv.includes('--apply-ebooks');
 const EBOOKS_ONLY = process.argv.includes('--ebooks-only');
+const UNKNOWN_ONLY = process.argv.includes('--unknown-only');
 const EBOOK_PAGE = 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/';
 const CONCURRENCY = 6;
 // 검색결과 data-cdtn-code는 상품상태 코드라 010(일시품절)도 나온다
@@ -118,13 +122,15 @@ async function checkEbooks(src) {
     if (!groups.has(sid)) groups.set(sid, { sid, title, rows: [] });
     groups.get(sid).rows.push({ has, eid });
   }
+  if (UNKNOWN_ONLY) for (const [sid, g] of groups) if (!g.rows.some(r => !r.has)) groups.delete(sid);
 
   const changes = [], failed = [];
+  const needsAnswer = rows => rows.some(r => r.has !== 'false'); // 배지가 있거나 미확인인 책
   let done = 0;
   await pool([...groups.values()], async g => {
     const { sid, title, rows } = g;
     const h = await getText('https://product.kyobobook.co.kr/detail/' + sid);
-    if (h === null || h === '') { if (rows.some(r => r.has === 'true')) failed.push(g); return; }
+    if (h === null || h === '') { if (needsAnswer(rows)) failed.push(g); return; }
     const owns = async e => { const info = await ebookInfo(e); return info === null ? null : info.sids.has(sid); };
 
     // 1) 종이책 페이지에 나온 전자책 코드 중 역링크가 맞는 것
@@ -142,24 +148,25 @@ async function checkEbooks(src) {
       const ok = await owns(e);
       if (ok === null) unsure = true; else if (ok) want = e;
     }
-    // 3) 배지가 달린 책인데 아직 못 찾았으면 제목으로 전자책을 검색해 역링크 확인
-    if (!want && rows.some(r => r.has === 'true')) {
+    // 3) 배지가 달렸거나 미확인인 책인데 아직 못 찾았으면 제목으로 전자책을 검색해 역링크 확인
+    if (!want && needsAnswer(rows)) {
       const sh = await getText('https://search.kyobobook.co.kr/search?keyword=' + encodeURIComponent(title) + '&len=40');
       if (sh === null) unsure = true;
       const cands = (sh || '').split('<li class="prod_item"').slice(1)
         .filter(p => /data-code="EBK"/.test(p)).map(p => (p.match(/data-pid="(E\d+)"/) || [])[1]).filter(Boolean);
-      for (const e of cands.slice(0, 5)) {
+      for (const e of cands.slice(0, 8)) {
         const ok = await owns(e);
         if (ok === null) unsure = true; else if (ok) { want = e; break; }
       }
     }
-    if (!want && unsure) { if (rows.some(r => r.has === 'true')) failed.push(g); return; }
+    if (!want && unsure) { if (needsAnswer(rows)) failed.push(g); return; }
 
     const fixes = new Set();
     for (const r of rows) {
       if (want && r.has === 'true' && r.eid === want) continue;
       if (want) fixes.add(r.eid ? '교체' : r.has === 'true' ? '링크 추가' : '새로 확인');
       else if (r.has === 'true') fixes.add('배지 제거');
+      else if (!r.has) fixes.add('없음 확정');
     }
     if (fixes.size) {
       const info = want ? await ebookInfo(want) : null;
@@ -177,13 +184,12 @@ function applyEbooks(src, changes) {
   const out = src.split('\n').map(line => {
     const sid = (line.match(/product\.kyobobook\.co\.kr\/detail\/(S\d+)/) || [])[1];
     const c = sid && line.includes('title:') && bySid.get(sid);
-    if (!c || (!c.want && !line.includes('hasEbook: true'))) return line;
+    // 전자책이 없다고 확정된 책: hasEbook: false인 줄은 그대로, 배지·미확인 줄은 false로
+    if (!c || (!c.want && line.includes('hasEbook: false'))) return line;
     let l = line.replace(/ ebookUrl: '[^']*',/, '').replace(/ hasEbook: (true|false),/, '');
-    if (c.want) {
-      const ins = ` hasEbook: true, ebookUrl: '${EBOOK_PAGE}${c.want}',`;
-      const at = l.search(/ (isbn|imageUrl|pageUrl):/);
-      l = l.slice(0, at) + ins + l.slice(at);
-    }
+    const ins = c.want ? ` hasEbook: true, ebookUrl: '${EBOOK_PAGE}${c.want}',` : ' hasEbook: false,';
+    const at = l.search(/ (isbn|imageUrl|pageUrl):/);
+    l = l.slice(0, at) + ins + l.slice(at);
     if (l !== line) n++;
     return l;
   }).join('\n');
@@ -290,7 +296,7 @@ async function pool(items, fn) {
     `## 전자책 (${eb.changes.length})`, '',
     '종이책 상세페이지의 전자책 코드 → 전자책 페이지가 같은 종이책을 가리키는지 역으로 확인한 결과다.', '',
     '| 도서 | 조치 | 등록된 전자책 | 현재 판 전자책 |', '|---|---|---|---|',
-    ...eb.changes.map(c => `| ${c.title} | ${c.kinds.join(', ')} | ${c.before.map(E).join(' ') || '—'} | ${c.want ? `${E(c.want)} ${c.wantTitle}` : '확인 안 됨'} |`), '',
+    ...eb.changes.map(c => `| ${c.title} | ${c.kinds.join(', ')} | ${c.before.map(E).join(' ') || '—'} | ${c.want ? `${E(c.want)} ${c.wantTitle}` : '없음'} |`), '',
     ...(eb.failed.length ? [`### 전자책 조회 실패 (${eb.failed.length})`, '', ...eb.failed.map(g => `- ${g.title} (${g.sid})`), ''] : []),
   ];
 
