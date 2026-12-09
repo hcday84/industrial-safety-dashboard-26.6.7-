@@ -85,9 +85,8 @@
 ### 2028년 공고가 나오면
 - `SCHEDULES`, `ROUNDS_2027`, `CRAFT_ROUNDS_2027`, `MASTER_ROUNDS_2027`을 새 연도 기준으로 바꾸고, `NEXT_SCHEDULE_YEAR`를 올린다.
 - KCA·dataq 종목은 각 기관 공고를 확인해 `certs_data.js`를 직접 고친다.
-- 남은 일:
-  - 광산보안기사 실제 일정 반영
-  - 일부 종목 `heroTitle`의 '2026년도' 문구 정리
+- 광산보안기사(한국광해광업공단 시행)는 큐넷 공통 회차를 빼고 `ownSchedule`로 바꿨다(a415650). 2027년 일정이 공단 공지사항에 올라오면 `certs_data.js`에 직접 넣는다.
+- 화면 제목의 'YYYY년도'는 `heroTitleOf`가 등록된 일정 연도로 바꿔 보여 준다. 데이터의 `heroTitle` 연도는 고치지 않아도 된다.
 
 ## 최근 주요 작업 (2026-06-29)
 
