@@ -12698,6 +12698,10 @@ const CERTIFICATIONS = {
     icon: 'fa-hard-hat',
     category: '안전·소방',
     heroTitle: '광산보안기사 — 광산 안전·보안 관리 국가기술자격',
+    // 시행기관이 한국광해광업공단이라 큐넷 공통 회차가 맞지 않는다. 2027년 일정은 2026-12-09 현재 미공고 —
+    // 공단 공지사항(아래 url)에 시행계획이 올라오면 schedules에 직접 넣는다.
+    ownSchedule: true,
+    scheduleSource: { url: 'https://www.komir.or.kr/kor/article/ATCLae941cba8', asOf: '2026-12-09' },
     heroDesc: '광산보안기사는 광산의 채굴, 굴진, 환기, 배수, 지압 관리 등 광산 안전 전반을 담당하는 국가기술자격입니다. 광산보안법에 따라 일정 규모 이상 광산에서 보안 담당자 선임이 의무화되어 있어 실질적인 취업 연계성이 높습니다.',
     passRateSummary: '필기 51.5% | 실기 16.7%',
     avgPassRate: 48,

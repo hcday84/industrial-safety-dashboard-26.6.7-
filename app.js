@@ -938,7 +938,7 @@ function renderHero(cert) {
   let resolveHeroReady;
   _heroReady = new Promise(r => { resolveHeroReady = r; });
 
-  typeEffect(titleEl, cert.heroTitle)
+  typeEffect(titleEl, heroTitleOf(cert))
     .then(() => {
       if (_heroGen !== gen) return Promise.reject('cancelled');
       fadeIn(ddayEl);
@@ -1036,6 +1036,11 @@ function nextScheduleNotice(cert) {
   return (isQnetCert(cert) && !cert.scheduleSource)
     ? `${nextYearOf(cert)}년 일정은 큐넷 시행계획 공고(매년 11월 말~12월 초) 후 반영됩니다.`
     : `${nextYearOf(cert)}년 일정은 시행기관 공고 후 반영됩니다.`;
+}
+
+// 제목의 'YYYY년도'를 등록된 일정 연도로 바꿔 보여 준다(데이터의 연도는 그대로 둬도 됨)
+function heroTitleOf(cert) {
+  return String(cert.heroTitle || '').replace(/^20\d\d년도/, `${scheduleYear(cert)}년도`);
 }
 
 // 등록된 일정 중 가장 늦은 연도 (없으면 2026)
