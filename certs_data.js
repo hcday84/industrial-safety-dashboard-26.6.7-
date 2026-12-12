@@ -2677,16 +2677,15 @@ const CERTIFICATIONS = {
       { year: 2023, written: 52, practical: 60 },
       { year: 2024, written: 53, practical: 61 },
     ],
+    scheduleSource: { url: 'https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=08', asOf: '2026-12-12' },
     schedules: [
-      { round: '1회', writtenExam: '2026-01-19 ~ 2026-01-22', writtenResult: '2026-02-12', practicalExam: '2026-03-23 ~ 2026-04-05', practicalResult: '2026-04-18' },
-      { round: '2회', writtenExam: '2026-04-13 ~ 2026-04-16', writtenResult: '2026-05-07', practicalExam: '2026-06-28 ~ 2026-07-12', practicalResult: '2026-07-24' },
-      { round: '3회', writtenExam: '2026-07-27 ~ 2026-07-30', writtenResult: '2026-08-20', practicalExam: '2026-10-04 ~ 2026-10-17', practicalResult: '2026-11-06' },
+      // 한국산업인력공단 공고 제2026-192호 「2027년도 국가전문자격시험 시행일정 사전 재공고」(2026-12-08) — 최종 일정은 자격별 시행계획 공고 확인
+      { round: '2027년 제31회', writtenApply: '2027-06-21 ~ 2027-06-25', writtenExam: '2027-08-07', writtenResult: '2027-09-08', practicalApply: '—', practicalExam: '—', practicalResult: '—', finalResult: '2027-09-08' },
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-19' },
-      { label: '1회 실기', date: '2026-03-23' },
-      { label: '2회 필기', date: '2026-04-13' },
-      { label: '2회 실기', date: '2026-06-28' },
+      { label: '1차 원서접수', date: '2027-06-21' },
+      { label: '1차 시험', date: '2027-08-07' },
+      { label: '최종 발표', date: '2027-09-08' },
     ],
     subjects: [
       { name: '물류관리론', desc: '물류 시스템, 공급망 관리(SCM), 물류 전략 수립 이론' },
@@ -9936,14 +9935,16 @@ const CERTIFICATIONS = {
       { year: 2022, written: 55, practical: 40 }, { year: 2023, written: 57, practical: 42 },
       { year: 2024, written: 56, practical: 41 },
     ],
+    scheduleSource: { url: 'https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=08', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년 제24회', writtenExam: '2026-05-02', writtenResult: '2026-06-04', practicalExam: '2026-07-19', practicalResult: '2026-08-27' },
+      // 한국산업인력공단 공고 제2026-192호 「2027년도 국가전문자격시험 시행일정 사전 재공고」(2026-12-08) — 최종 일정은 자격별 시행계획 공고 확인
+      { round: '2027년 제24회', writtenApply: '2027-02-22 ~ 2027-02-26', writtenExam: '2027-04-03', writtenResult: '2027-05-06', practicalApply: '2027-05-17 ~ 2027-05-21', practicalExam: '2027-07-10', practicalResult: '2027-08-18', finalResult: '2027-08-18' },
     ],
     milestones: [
-      { label: '1차 시험 (필기)', date: '2026-05-02' },
-      { label: '1차 합격 발표', date: '2026-06-04' },
-      { label: '2차 시험 (필답형)', date: '2026-07-19' },
-      { label: '최종 합격 발표', date: '2026-08-27' },
+      { label: '1차 원서접수', date: '2027-02-22' },
+      { label: '1차 시험', date: '2027-04-03' },
+      { label: '2차 시험', date: '2027-07-10' },
+      { label: '최종 발표', date: '2027-08-18' },
     ],
     subjects: [
       { name: '관계 법령', desc: '농수산물품질관리법, 친환경농어업법, 농산물 표준규격 고시' },
@@ -9977,12 +9978,16 @@ const CERTIFICATIONS = {
       { year: 2022, written: 50, practical: 38 }, { year: 2023, written: 52, practical: 40 },
       { year: 2024, written: 51, practical: 39 },
     ],
+    scheduleSource: { url: 'https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=08', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도 시험', writtenExam: '2026-05 (예정)', writtenResult: '2026-06 (예정)', practicalExam: '2026-07 (예정)', practicalResult: '2026-08 (예정)' },
+      // 한국산업인력공단 공고 제2026-192호 「2027년도 국가전문자격시험 시행일정 사전 재공고」(2026-12-08) — 최종 일정은 자격별 시행계획 공고 확인
+      { round: '2027년 제13회', writtenApply: '2027-03-29 ~ 2027-04-02', writtenExam: '2027-05-08', writtenResult: '2027-06-09', practicalApply: '2027-08-02 ~ 2027-08-06', practicalExam: '2027-09-25', practicalResult: '2027-11-03', finalResult: '2027-11-03' },
     ],
     milestones: [
-      { label: '1차 시험 (예정)', date: '2026-05-01' },
-      { label: '2차 시험 (예정)', date: '2026-07-01' },
+      { label: '1차 원서접수', date: '2027-03-29' },
+      { label: '1차 시험', date: '2027-05-08' },
+      { label: '2차 시험', date: '2027-09-25' },
+      { label: '최종 발표', date: '2027-11-03' },
     ],
     subjects: [
       { name: '수산물품질관리 관련 법령', desc: '농수산물품질관리법, 수산물 표준규격, 수산물 이력제 규정' },
@@ -11942,20 +11947,16 @@ const CERTIFICATIONS = {
       { year: 2023, written: 16.5, practical: 51.9 },
       { year: 2024, written: 16.8, practical: 52.4 },
     ],
+    scheduleSource: { url: 'https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=08', asOf: '2026-12-12' },
     schedules: [
-      { round: '제1회', isCurrent: false, isDone: true,
-        writtenApply: '01.12 ~ 01.15', writtenExam: '02.28 ~ 03.01', writtenResult: '03.26',
-        practicalApply: '04.06 ~ 04.09', practicalExam: '05.17', finalResult: '06.26' },
-      { round: '제2회', isCurrent: true, isDone: false,
-        writtenApply: '07.06 ~ 07.09', writtenExam: '08.22 ~ 08.23', writtenResult: '09.18',
-        practicalApply: '09.28 ~ 10.01', practicalExam: '11.08', finalResult: '12.18' },
+      // 한국산업인력공단 공고 제2026-192호 「2027년도 국가전문자격시험 시행일정 사전 재공고」(2026-12-08) — 최종 일정은 자격별 시행계획 공고 확인
+      { round: '2027년 제27회', writtenApply: '2027-03-29 ~ 2027-04-02', writtenExam: '2027-05-01', writtenResult: '2027-06-02', practicalApply: '2027-07-26 ~ 2027-07-30', practicalExam: '2027-09-04', practicalResult: '2027-12-08', finalResult: '2027-12-08' },
     ],
     milestones: [
-      { label: '2회 필기 원서접수', date: '2026-07-06' },
-      { label: '2회 필기 시험', date: '2026-08-22' },
-      { label: '2회 실기 원서접수', date: '2026-09-28' },
-      { label: '2회 실기 시험', date: '2026-11-08' },
-      { label: '2회 최종 발표', date: '2026-12-18' },
+      { label: '1차 원서접수', date: '2027-03-29' },
+      { label: '1차 시험', date: '2027-05-01' },
+      { label: '2차 시험', date: '2027-09-04' },
+      { label: '최종 발표', date: '2027-12-08' },
     ],
     subjects: [
       { title: '소방 안전 관리론', tip: '화재 이론(연소·폭발·열전달), 건축물 방화 구조 기준이 출제됩니다.' },
@@ -12840,14 +12841,15 @@ const CERTIFICATIONS = {
       { year: 2023, written: 32, practical: 27 },
       { year: 2024, written: 30, practical: 25 },
     ],
+    scheduleSource: { url: 'https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=08', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도', writtenApply: '2026-08-03 ~ 2026-08-07', writtenExam: '2026-10-24', writtenResult: '2026-11-26', practicalApply: '2026-10-27 ~ 2026-10-31', practicalExam: '2026-11-07', practicalResult: '2026-12-03' },
+      // 한국산업인력공단 공고 제2026-192호 「2027년도 국가전문자격시험 시행일정 사전 재공고」(2026-12-08) — 최종 일정은 자격별 시행계획 공고 확인
+      { round: '2027년 제38회(1·2차 동시 시행)', writtenApply: '2027-08-02 ~ 2027-08-06', writtenExam: '2027-10-30', writtenResult: '2027-12-01', practicalApply: '1·2차 동시 접수', practicalExam: '2027-10-30', practicalResult: '2027-12-01', finalResult: '2027-12-01' },
     ],
     milestones: [
-      { label: '1차 원서접수', date: '2026-08-03' },
-      { label: '1차 시험', date: '2026-10-24' },
-      { label: '2차 시험', date: '2026-11-07' },
-      { label: '최종 합격 발표', date: '2026-12-03' },
+      { label: '1차 원서접수', date: '2027-08-02' },
+      { label: '1차 시험', date: '2027-10-30' },
+      { label: '최종 발표', date: '2027-12-01' },
     ],
     subjects: [
       { name: '부동산학 개론', desc: '부동산 경제·투자·금융·개발 이론 및 부동산 가격 결정 원리' },
@@ -12881,14 +12883,16 @@ const CERTIFICATIONS = {
       { year: 2023, written: 22, practical: 13 },
       { year: 2024, written: 26, practical: 15 },
     ],
+    scheduleSource: { url: 'https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=08', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도', writtenExam: '2026-05-09', writtenResult: '2026-06-25', practicalExam: '2026-09-05', practicalResult: '2026-11-12' },
+      // 한국산업인력공단 공고 제2026-192호 「2027년도 국가전문자격시험 시행일정 사전 재공고」(2026-12-08) — 최종 일정은 자격별 시행계획 공고 확인
+      { round: '2027년 제64회', writtenApply: '2027-03-22 ~ 2027-03-26', writtenExam: '2027-04-24', writtenResult: '2027-05-26', practicalApply: '2027-06-14 ~ 2027-06-18', practicalExam: '2027-07-24', practicalResult: '2027-11-17', finalResult: '2027-11-17' },
     ],
     milestones: [
-      { label: '1차 시험', date: '2026-05-09' },
-      { label: '1차 합격 발표', date: '2026-06-25' },
-      { label: '2차 시험', date: '2026-09-05' },
-      { label: '최종 합격 발표', date: '2026-11-12' },
+      { label: '1차 원서접수', date: '2027-03-22' },
+      { label: '1차 시험', date: '2027-04-24' },
+      { label: '2차 시험', date: '2027-07-24' },
+      { label: '최종 발표', date: '2027-11-17' },
     ],
     subjects: [
       { name: '재정학', desc: '조세 이론, 시장실패, 공공재, 외부효과, 조세의 귀착' },
@@ -12963,14 +12967,16 @@ const CERTIFICATIONS = {
       { year: 2023, written: 32, practical: 22 },
       { year: 2024, written: 29, practical: 19 },
     ],
+    scheduleSource: { url: 'https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=08', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도', writtenExam: '2026-02-08', writtenResult: '2026-03-19', practicalExam: '2026-07-04', practicalResult: '2026-09-17' },
+      // 한국산업인력공단 공고 제2026-192호 「2027년도 국가전문자격시험 시행일정 사전 재공고」(2026-12-08) — 최종 일정은 자격별 시행계획 공고 확인
+      { round: '2027년 제38회', writtenApply: '2027-02-01 ~ 2027-02-05', writtenExam: '2027-04-03', writtenResult: '2027-05-06', practicalApply: '2027-05-17 ~ 2027-05-21', practicalExam: '2027-07-03', practicalResult: '2027-10-27', finalResult: '2027-10-27' },
     ],
     milestones: [
-      { label: '1차 시험', date: '2026-02-08' },
-      { label: '1차 합격 발표', date: '2026-03-19' },
-      { label: '2차 시험', date: '2026-07-04' },
-      { label: '최종 합격 발표', date: '2026-09-17' },
+      { label: '1차 원서접수', date: '2027-02-01' },
+      { label: '1차 시험', date: '2027-04-03' },
+      { label: '2차 시험', date: '2027-07-03' },
+      { label: '최종 발표', date: '2027-10-27' },
     ],
     subjects: [
       { name: '민법', desc: '물권·채권·계약법 기초, 부동산 거래 관련 판례 중심' },
@@ -13004,14 +13010,16 @@ const CERTIFICATIONS = {
       { year: 2023, written: 24, practical: 15 },
       { year: 2024, written: 21, practical: 13 },
     ],
+    scheduleSource: { url: 'https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=08', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도', writtenExam: '2026-02-22', writtenResult: '2026-04-09', practicalExam: '2026-07-11', practicalResult: '2026-09-17' },
+      // 한국산업인력공단 공고 제2026-192호 「2027년도 국가전문자격시험 시행일정 사전 재공고」(2026-12-08) — 최종 일정은 자격별 시행계획 공고 확인
+      { round: '2027년 제64회', writtenApply: '2027-01-11 ~ 2027-01-15', writtenExam: '2027-02-27', writtenResult: '2027-03-31', practicalApply: '2027-04-19 ~ 2027-04-23', practicalExam: '2027-07-30 ~ 2027-07-31', practicalResult: '2027-10-27', finalResult: '2027-10-27' },
     ],
     milestones: [
-      { label: '1차 시험', date: '2026-02-22' },
-      { label: '1차 합격 발표', date: '2026-04-09' },
-      { label: '2차 시험', date: '2026-07-11' },
-      { label: '최종 합격 발표', date: '2026-09-17' },
+      { label: '1차 원서접수', date: '2027-01-11' },
+      { label: '1차 시험', date: '2027-02-27' },
+      { label: '2차 시험', date: '2027-07-30' },
+      { label: '최종 발표', date: '2027-10-27' },
     ],
     subjects: [
       { name: '산업재산권법', desc: '특허법·실용신안법·상표법·디자인보호법 4법 체계 이해' },
@@ -13086,14 +13094,16 @@ const CERTIFICATIONS = {
       { year: 2023, written: 32, practical: 13 },
       { year: 2024, written: 29, practical: 11 },
     ],
+    scheduleSource: { url: 'https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=08', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도', writtenExam: '2026-03-07', writtenResult: '2026-04-23', practicalExam: '2026-07-18', practicalResult: '2026-10-08' },
+      // 한국산업인력공단 공고 제2026-192호 「2027년도 국가전문자격시험 시행일정 사전 재공고」(2026-12-08) — 최종 일정은 자격별 시행계획 공고 확인
+      { round: '2027년 제36회(3차 면접 11.26)', writtenApply: '2027-03-29 ~ 2027-04-01', writtenExam: '2027-05-15', writtenResult: '2027-06-23', practicalApply: '2027-07-12 ~ 2027-07-15', practicalExam: '2027-08-28 ~ 2027-08-29', practicalResult: '2027-12-08', finalResult: '2027-12-08' },
     ],
     milestones: [
-      { label: '1차 시험', date: '2026-03-07' },
-      { label: '1차 합격 발표', date: '2026-04-23' },
-      { label: '2차 시험', date: '2026-07-18' },
-      { label: '최종 합격 발표', date: '2026-10-08' },
+      { label: '1차 원서접수', date: '2027-03-29' },
+      { label: '1차 시험', date: '2027-05-15' },
+      { label: '2차 시험', date: '2027-08-28' },
+      { label: '최종 발표', date: '2027-12-08' },
     ],
     subjects: [
       { name: '노동법 1', desc: '근로기준법·최저임금법·산업안전보건법 핵심 조문 및 판례' },
@@ -13127,14 +13137,16 @@ const CERTIFICATIONS = {
       { year: 2023, written: 28, practical: 16 },
       { year: 2024, written: 25, practical: 14 },
     ],
+    scheduleSource: { url: 'https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=08', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도', writtenExam: '2026-05-09', writtenResult: '2026-06-25', practicalExam: '2026-09-05', practicalResult: '2026-11-12' },
+      // 한국산업인력공단 공고 제2026-192호 「2027년도 국가전문자격시험 시행일정 사전 재공고」(2026-12-08) — 최종 일정은 자격별 시행계획 공고 확인
+      { round: '2027년 제44회', writtenApply: '2027-02-01 ~ 2027-02-05', writtenExam: '2027-03-13', writtenResult: '2027-04-14', practicalApply: '2027-05-10 ~ 2027-05-14', practicalExam: '2027-06-12', practicalResult: '2027-10-27', finalResult: '2027-10-27' },
     ],
     milestones: [
-      { label: '1차 시험', date: '2026-05-09' },
-      { label: '1차 합격 발표', date: '2026-06-25' },
-      { label: '2차 시험', date: '2026-09-05' },
-      { label: '최종 합격 발표', date: '2026-11-12' },
+      { label: '1차 원서접수', date: '2027-02-01' },
+      { label: '1차 시험', date: '2027-03-13' },
+      { label: '2차 시험', date: '2027-06-12' },
+      { label: '최종 발표', date: '2027-10-27' },
     ],
     subjects: [
       { name: '관세법개론', desc: '관세법 총칙·납세의무·과세표준·관세율 체계 이해' },
@@ -13250,14 +13262,16 @@ const CERTIFICATIONS = {
       { year: 2023, written: 40, practical: 33 },
       { year: 2024, written: 37, practical: 30 },
     ],
+    scheduleSource: { url: 'https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=08', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도', writtenExam: '2026-04-18', writtenResult: '2026-06-04', practicalExam: '2026-09-12', practicalResult: '2026-11-05' },
+      // 한국산업인력공단 공고 제2026-192호 「2027년도 국가전문자격시험 시행일정 사전 재공고」(2026-12-08) — 최종 일정은 자격별 시행계획 공고 확인
+      { round: '2027년 제15회', writtenApply: '2027-04-12 ~ 2027-04-16', writtenExam: '2027-05-29', writtenResult: '2027-06-30', practicalApply: '2027-07-26 ~ 2027-07-30', practicalExam: '2027-10-02', practicalResult: '2027-12-15', finalResult: '2027-12-15' },
     ],
     milestones: [
-      { label: '1차 시험', date: '2026-04-18' },
-      { label: '1차 합격 발표', date: '2026-06-04' },
-      { label: '2차 시험', date: '2026-09-12' },
-      { label: '최종 합격 발표', date: '2026-11-05' },
+      { label: '1차 원서접수', date: '2027-04-12' },
+      { label: '1차 시험', date: '2027-05-29' },
+      { label: '2차 시험', date: '2027-10-02' },
+      { label: '최종 발표', date: '2027-12-15' },
     ],
     subjects: [
       { name: '민법', desc: '총칙·물권·채권 기초, 행정 서류 작성 관련 판례 중심' },
@@ -13291,14 +13305,16 @@ const CERTIFICATIONS = {
       { year: 2023, written: 40, practical: 33 },
       { year: 2024, written: 37, practical: 30 },
     ],
+    scheduleSource: { url: 'https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=08', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도', writtenExam: '2026-04-18', writtenResult: '2026-06-04', practicalExam: '2026-09-12', practicalResult: '2026-11-05' },
+      // 한국산업인력공단 공고 제2026-192호 「2027년도 국가전문자격시험 시행일정 사전 재공고」(2026-12-08) — 최종 일정은 자격별 시행계획 공고 확인
+      { round: '2027년 제15회', writtenApply: '2027-04-12 ~ 2027-04-16', writtenExam: '2027-05-29', writtenResult: '2027-06-30', practicalApply: '2027-07-26 ~ 2027-07-30', practicalExam: '2027-10-02', practicalResult: '2027-12-15', finalResult: '2027-12-15' },
     ],
     milestones: [
-      { label: '1차 시험', date: '2026-04-18' },
-      { label: '1차 합격 발표', date: '2026-06-04' },
-      { label: '2차 시험', date: '2026-09-12' },
-      { label: '최종 합격 발표', date: '2026-11-05' },
+      { label: '1차 원서접수', date: '2027-04-12' },
+      { label: '1차 시험', date: '2027-05-29' },
+      { label: '2차 시험', date: '2027-10-02' },
+      { label: '최종 발표', date: '2027-12-15' },
     ],
     subjects: [
       { name: '민법', desc: '총칙·물권·채권 기초, 번역 서류 작성 관련 판례 중심' },
@@ -13332,14 +13348,16 @@ const CERTIFICATIONS = {
       { year: 2023, written: 40, practical: 33 },
       { year: 2024, written: 37, practical: 30 },
     ],
+    scheduleSource: { url: 'https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=08', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도', writtenExam: '2026-04-18', writtenResult: '2026-06-04', practicalExam: '2026-09-12', practicalResult: '2026-11-05' },
+      // 한국산업인력공단 공고 제2026-192호 「2027년도 국가전문자격시험 시행일정 사전 재공고」(2026-12-08) — 최종 일정은 자격별 시행계획 공고 확인
+      { round: '2027년 제15회', writtenApply: '2027-04-12 ~ 2027-04-16', writtenExam: '2027-05-29', writtenResult: '2027-06-30', practicalApply: '2027-07-26 ~ 2027-07-30', practicalExam: '2027-10-02', practicalResult: '2027-12-15', finalResult: '2027-12-15' },
     ],
     milestones: [
-      { label: '1차 시험', date: '2026-04-18' },
-      { label: '1차 합격 발표', date: '2026-06-04' },
-      { label: '2차 시험', date: '2026-09-12' },
-      { label: '최종 합격 발표', date: '2026-11-05' },
+      { label: '1차 원서접수', date: '2027-04-12' },
+      { label: '1차 시험', date: '2027-05-29' },
+      { label: '2차 시험', date: '2027-10-02' },
+      { label: '최종 발표', date: '2027-12-15' },
     ],
     subjects: [
       { name: '민법', desc: '총칙·물권·채권 기초, 해사 관련 판례 중심' },
@@ -13373,14 +13391,16 @@ const CERTIFICATIONS = {
       { year: 2023, written: 33, practical: 45 },
       { year: 2024, written: 29, practical: 40 },
     ],
+    scheduleSource: { url: 'https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=08', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도', writtenExam: '2026-05-30', writtenResult: '2026-07-02', practicalExam: '2026-09-26', practicalResult: '2026-11-26' },
+      // 한국산업인력공단 공고 제2026-192호 「2027년도 국가전문자격시험 시행일정 사전 재공고」(2026-12-08) — 최종 일정은 자격별 시행계획 공고 확인
+      { round: '2027년 제30회', writtenApply: '2027-05-10 ~ 2027-05-14', writtenExam: '2027-06-26', writtenResult: '2027-07-28', practicalApply: '2027-08-09 ~ 2027-08-13', practicalExam: '2027-09-25', practicalResult: '2027-12-08', finalResult: '2027-12-08' },
     ],
     milestones: [
-      { label: '1차 시험', date: '2026-05-30' },
-      { label: '1차 합격 발표', date: '2026-07-02' },
-      { label: '2차 시험', date: '2026-09-26' },
-      { label: '최종 합격 발표', date: '2026-11-26' },
+      { label: '1차 원서접수', date: '2027-05-10' },
+      { label: '1차 시험', date: '2027-06-26' },
+      { label: '2차 시험', date: '2027-09-25' },
+      { label: '최종 발표', date: '2027-12-08' },
     ],
     subjects: [
       { name: '민법', desc: '총칙·물권(구분소유권)·채권 기초, 공동주택 관련 판례' },
@@ -13418,12 +13438,15 @@ const CERTIFICATIONS = {
       { year: 2023, written: 52, practical: null },
       { year: 2024, written: 48, practical: null },
     ],
+    scheduleSource: { url: 'https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=08', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도', writtenExam: '2026-01-17', writtenResult: '2026-02-26', practicalApply: '—', practicalExam: '—', finalResult: '2026-02-26' },
+      // 한국산업인력공단 공고 제2026-192호 「2027년도 국가전문자격시험 시행일정 사전 재공고」(2026-12-08) — 최종 일정은 자격별 시행계획 공고 확인
+      { round: '2027년 제25회', writtenApply: '2026-12-07 ~ 2026-12-11', writtenExam: '2027-01-16', writtenResult: '2027-02-17(예정자)', practicalApply: '—', practicalExam: '—', practicalResult: '—', finalResult: '2027-03-24' },
     ],
     milestones: [
-      { label: '필기시험', date: '2026-01-17' },
-      { label: '최종 합격 발표', date: '2026-02-26' },
+      { label: '1차 원서접수', date: '2026-12-07' },
+      { label: '1차 시험', date: '2027-01-16' },
+      { label: '최종 발표', date: '2027-03-24' },
     ],
     subjects: [
       { name: '사회복지기초', desc: '인간행동과 사회환경, 사회복지조사론 핵심 이론' },
@@ -13456,13 +13479,16 @@ const CERTIFICATIONS = {
       { year: 2023, written: 61, practical: null },
       { year: 2024, written: 56, practical: null },
     ],
+    scheduleSource: { url: 'https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=08', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도 1차', writtenExam: '2026-07-11', writtenResult: '2026-08-14', practicalApply: '—', practicalExam: '—', finalResult: '2026-08-14' },
-      { round: '2026년도 2차', writtenExam: '2026-10-03', writtenResult: '2026-11-06', practicalApply: '—', practicalExam: '—', finalResult: '2026-11-06' },
+      // 한국산업인력공단 공고 제2026-192호 「2027년도 국가전문자격시험 시행일정 사전 재공고」(2026-12-08) — 최종 일정은 자격별 시행계획 공고 확인
+      { round: '2027년 제26회', writtenApply: '2027-07-12 ~ 2027-07-16', writtenExam: '2027-09-11', writtenResult: '2027-10-27', practicalApply: '2027-11-01 ~ 2027-11-05', practicalExam: '2027-11-29 ~ 2027-12-04', practicalResult: '2027-12-22', finalResult: '2027-12-22(예정자, 연수 후 최종)' },
     ],
     milestones: [
-      { label: '1차 필기시험', date: '2026-07-11' },
-      { label: '2차 필기시험', date: '2026-10-03' },
+      { label: '1차 원서접수', date: '2027-07-12' },
+      { label: '1차 시험', date: '2027-09-11' },
+      { label: '2차 시험', date: '2027-11-29' },
+      { label: '최종 발표', date: '2027-12-22' },
     ],
     subjects: [
       { name: '상담이론', desc: '정신분석·인지행동·인간중심·해결중심 주요 상담 이론' },
@@ -13495,13 +13521,16 @@ const CERTIFICATIONS = {
       { year: 2023, written: 51, practical: null },
       { year: 2024, written: 46, practical: null },
     ],
+    scheduleSource: { url: 'https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=08', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도 1차', writtenExam: '2026-07-11', writtenResult: '2026-08-14', practicalApply: '—', practicalExam: '—', finalResult: '2026-08-14' },
-      { round: '2026년도 2차', writtenExam: '2026-10-03', writtenResult: '2026-11-06', practicalApply: '—', practicalExam: '—', finalResult: '2026-11-06' },
+      // 한국산업인력공단 공고 제2026-192호 「2027년도 국가전문자격시험 시행일정 사전 재공고」(2026-12-08) — 최종 일정은 자격별 시행계획 공고 확인
+      { round: '2027년 제26회', writtenApply: '2027-07-12 ~ 2027-07-16', writtenExam: '2027-09-11', writtenResult: '2027-10-27', practicalApply: '2027-11-01 ~ 2027-11-05', practicalExam: '2027-11-29 ~ 2027-12-04', practicalResult: '2027-12-22', finalResult: '2027-12-22(예정자, 연수 후 최종)' },
     ],
     milestones: [
-      { label: '1차 필기시험', date: '2026-07-11' },
-      { label: '2차 필기시험', date: '2026-10-03' },
+      { label: '1차 원서접수', date: '2027-07-12' },
+      { label: '1차 시험', date: '2027-09-11' },
+      { label: '2차 시험', date: '2027-11-29' },
+      { label: '최종 발표', date: '2027-12-22' },
     ],
     subjects: [
       { name: '상담이론', desc: '정신분석·인지행동·인간중심·해결중심 주요 상담 이론' },
@@ -13533,13 +13562,16 @@ const CERTIFICATIONS = {
       { year: 2023, written: 44, practical: null },
       { year: 2024, written: 40, practical: null },
     ],
+    scheduleSource: { url: 'https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=08', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도 1차', writtenExam: '2026-07-11', writtenResult: '2026-08-14', practicalApply: '—', practicalExam: '—', finalResult: '2026-08-14' },
-      { round: '2026년도 2차', writtenExam: '2026-10-03', writtenResult: '2026-11-06', practicalApply: '—', practicalExam: '—', finalResult: '2026-11-06' },
+      // 한국산업인력공단 공고 제2026-192호 「2027년도 국가전문자격시험 시행일정 사전 재공고」(2026-12-08) — 최종 일정은 자격별 시행계획 공고 확인
+      { round: '2027년 제26회', writtenApply: '2027-07-12 ~ 2027-07-16', writtenExam: '2027-09-11', writtenResult: '2027-10-27', practicalApply: '2027-11-01 ~ 2027-11-05', practicalExam: '2027-11-29 ~ 2027-12-04', practicalResult: '2027-12-22', finalResult: '2027-12-22(예정자, 연수 후 최종)' },
     ],
     milestones: [
-      { label: '1차 필기시험', date: '2026-07-11' },
-      { label: '2차 필기시험', date: '2026-10-03' },
+      { label: '1차 원서접수', date: '2027-07-12' },
+      { label: '1차 시험', date: '2027-09-11' },
+      { label: '2차 시험', date: '2027-11-29' },
+      { label: '최종 발표', date: '2027-12-22' },
     ],
     subjects: [
       { name: '상담슈퍼비전', desc: '상담자 교육·수퍼비전 이론 및 실습 지도 방법' },
@@ -13645,13 +13677,15 @@ const CERTIFICATIONS = {
       { year: 2023, written: 48, practical: null },
       { year: 2024, written: 44, practical: null },
     ],
+    scheduleSource: { url: 'https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=08', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도 1차', writtenExam: '2026-07-11', writtenResult: '2026-08-14', practicalApply: '2026-08-17', practicalExam: '2026-10-17', finalResult: '2026-11-06' },
+      // 한국산업인력공단 공고 제2026-192호 「2027년도 국가전문자격시험 시행일정 사전 재공고」(2026-12-08) — 최종 일정은 자격별 시행계획 공고 확인
+      { round: '2027년 제35회', writtenApply: '2027-06-28 ~ 2027-07-02', writtenExam: '2027-08-21', writtenResult: '2027-09-22(예정자)', practicalApply: '—', practicalExam: '—', practicalResult: '—', finalResult: '2027-11-03' },
     ],
     milestones: [
-      { label: '1차 필기시험', date: '2026-07-11' },
-      { label: '면접(2차)', date: '2026-10-17' },
-      { label: '최종 합격 발표', date: '2026-11-06' },
+      { label: '1차 원서접수', date: '2027-06-28' },
+      { label: '1차 시험', date: '2027-08-21' },
+      { label: '최종 발표', date: '2027-11-03' },
     ],
     subjects: [
       { name: '청소년기관 운영', desc: '기관 운영·행정, 지자체 청소년 정책 연계 체계' },
@@ -14327,13 +14361,17 @@ const CERTIFICATIONS = {
       { year: 2023, written: 90, practical: null },
       { year: 2024, written: 91, practical: null },
     ],
+    scheduleSource: { url: 'https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=08', asOf: '2026-12-12' },
     schedules: [
       { round: '2026년도 상반기 양성과정', writtenApply: '2026-02-01 ~ 2026-02-28', writtenExam: '2026-03-02', writtenResult: '2026-06-30' },
       { round: '2026년도 하반기 양성과정', writtenApply: '2026-08-01 ~ 2026-08-31', writtenExam: '2026-09-01', writtenResult: '2026-12-30' },
+      // 한국산업인력공단 공고 제2026-192호 「2027년도 국가전문자격시험 시행일정 사전 재공고」(2026-12-08) — 최종 일정은 자격별 시행계획 공고 확인
+      { round: '2027년 제22회 한국어교육능력검정시험', writtenApply: '2027-07-05 ~ 2027-07-09', writtenExam: '2027-08-14', writtenResult: '2027-09-22', practicalApply: '2027-10-01 ~ 2027-10-07', practicalExam: '2027-11-06', practicalResult: '2027-11-24', finalResult: '2027-11-24' },
     ],
     milestones: [
-      { label: '상반기 양성과정 시작', date: '2026-03-02' },
-      { label: '하반기 양성과정 시작', date: '2026-09-01' },
+      { label: '검정 1차 시험', date: '2027-08-14' },
+      { label: '검정 2차 시험', date: '2027-11-06' },
+      { label: '최종 발표', date: '2027-11-24' },
     ],
     subjects: [
       { name: '한국어학 기초', desc: '음운론·형태론·통사론 기초, 한국어 구조 이해' },
@@ -16005,12 +16043,16 @@ const CERTIFICATIONS = {
       { year: 2023, written: 48, practical: 82 },
       { year: 2024, written: 50, practical: 83 },
     ],
+    scheduleSource: { url: 'https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=08', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년 1회', writtenExam: '2026-09-05', writtenResult: '2026-10-08', practicalApply: '2026-10-08', practicalExam: '2026-11-07', finalResult: '2026-11-28' },
+      // 한국산업인력공단 공고 제2026-192호 「2027년도 국가전문자격시험 시행일정 사전 재공고」(2026-12-08) — 최종 일정은 자격별 시행계획 공고 확인
+      { round: '2027년도', writtenApply: '2027-09-06 ~ 2027-09-10', writtenExam: '2027-11-06', writtenResult: '2027-12-01', practicalApply: '1·2차 동시 접수', practicalExam: '2027-12-11', practicalResult: '2027-12-29', finalResult: '2027-12-29' },
     ],
     milestones: [
-      { label: '필기 시험', date: '2026-09-05' },
-      { label: '면접 시험', date: '2026-11-07' },
+      { label: '1차 원서접수', date: '2027-09-06' },
+      { label: '1차 시험', date: '2027-11-06' },
+      { label: '2차 시험', date: '2027-12-11' },
+      { label: '최종 발표', date: '2027-12-29' },
     ],
     subjects: [
       { name: '관광국사', desc: '한국사 전 시대 관광 관련 문화재·유산 중심 역사' },
@@ -16082,12 +16124,16 @@ const CERTIFICATIONS = {
       { year: 2023, written: 35, practical: 77 },
       { year: 2024, written: 37, practical: 78 },
     ],
+    scheduleSource: { url: 'https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=08', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년 1회', writtenExam: '2026-09-05', writtenResult: '2026-10-08', practicalApply: '2026-10-08', practicalExam: '2026-11-14', finalResult: '2026-12-05' },
+      // 한국산업인력공단 공고 제2026-192호 「2027년도 국가전문자격시험 시행일정 사전 재공고」(2026-12-08) — 최종 일정은 자격별 시행계획 공고 확인
+      { round: '2027년도', writtenApply: '2027-07-05 ~ 2027-07-09', writtenExam: '2027-09-04', writtenResult: '2027-10-27', practicalApply: '1·2차 동시 접수', practicalExam: '2027-11-13 ~ 2027-11-14', practicalResult: '2027-12-15', finalResult: '2027-12-15' },
     ],
     milestones: [
-      { label: '필기 시험', date: '2026-09-05' },
-      { label: '외국어 면접', date: '2026-11-14' },
+      { label: '1차 원서접수', date: '2027-07-05' },
+      { label: '1차 시험', date: '2027-09-04' },
+      { label: '2차 시험', date: '2027-11-13' },
+      { label: '최종 발표', date: '2027-12-15' },
     ],
     subjects: [
       { name: '관광국사', desc: '한국사 전 시대 — 관광·문화재 중심 역사 지식' },
