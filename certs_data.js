@@ -4689,12 +4689,15 @@ const CERTIFICATIONS = {
       { year: 2023, written: 97, practical: null },
       { year: 2024, written: 96, practical: null },
     ],
+    scheduleSource: { url: 'https://www.kuksiwon.or.kr/subcnt/c_2005/1/view.do?seq=7', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년 제66회', writtenExam: '2026-01-17', writtenResult: '2026-02-19', practicalApply: '—', practicalExam: '—', finalResult: '2026-02-19' },
+      // 국시원 직종별 시험정보(공고 제2026-81호 CBT·PBT 시행계획) — 2026-12-12 확인
+      { round: '2027년도 국가시험', writtenApply: '2026-10-13 ~ 2026-10-20', writtenExam: '2027-01-22', writtenResult: '2027-02-16', practicalApply: '—', practicalExam: '—', finalResult: '2027-02-16' },
     ],
     milestones: [
-      { label: '제66회 필기시험', date: '2026-01-17' },
-      { label: '최종 합격 발표', date: '2026-02-19' },
+      { label: '원서접수', date: '2026-10-13' },
+      { label: '시험', date: '2027-01-22' },
+      { label: '최종 합격발표', date: '2027-02-16' },
     ],
     subjects: [
       { name: '성인간호학', desc: '내·외과계 질환별 병태생리, 간호중재, 약물 요법 핵심 정리' },
@@ -4782,12 +4785,15 @@ const CERTIFICATIONS = {
       { year: 2023, written: 87, practical: null },
       { year: 2024, written: 86, practical: null },
     ],
+    scheduleSource: { url: 'https://www.kuksiwon.or.kr/subcnt/c_2015/1/view.do?seq=7', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도 시험', writtenExam: '2026-01-17', writtenResult: '2026-02-19', practicalApply: '—', practicalExam: '—', finalResult: '2026-02-19' },
+      // 국시원 직종별 시험정보(공고 제2026-81호 CBT·PBT 시행계획) — 2026-12-12 확인
+      { round: '2026년도 하반기 국가시험', writtenApply: '2026-08-25 ~ 2026-09-01', writtenExam: '2026-12-05', writtenResult: '2026-12-23', practicalApply: '—', practicalExam: '—', finalResult: '2026-12-23' },
     ],
     milestones: [
-      { label: '필기시험', date: '2026-01-17' },
-      { label: '최종 합격 발표', date: '2026-02-19' },
+      { label: '원서접수', date: '2026-08-25' },
+      { label: '시험', date: '2026-12-05' },
+      { label: '최종 합격발표', date: '2026-12-23' },
     ],
     subjects: [
       { name: '작업치료학 기초', desc: '작업치료 이론, 모델, 작업 분석, 평가 도구 활용 방법' },
@@ -4826,13 +4832,16 @@ const CERTIFICATIONS = {
       { year: 2023, written: 66, practical: null },
       { year: 2024, written: 65, practical: null },
     ],
+    scheduleSource: { url: 'https://www.kuksiwon.or.kr/subcnt/c_2022/1/view.do?seq=7', asOf: '2026-12-12' },
     schedules: [
-      { round: '상반기(1회)', writtenExam: '2026-04-11', writtenResult: '2026-05-07', practicalApply: '—', practicalExam: '—', finalResult: '2026-05-07' },
-      { round: '하반기(2회)', writtenExam: '2026-10-10', writtenResult: '2026-11-05', practicalApply: '—', practicalExam: '—', finalResult: '2026-11-05' },
+      // 국시원 직종별 시험정보(공고 제2026-81호 CBT·PBT 시행계획) — 2026-12-12 확인
+      { round: '2026년도 하반기 국가시험', writtenApply: '2026-08-25 ~ 2026-09-01', writtenExam: '2026-11-28', writtenResult: '2026-12-17', practicalApply: '-', practicalExam: '2026-10-19 ~ 2026-10-23', practicalResult: '2026-11-13', finalResult: '2026-12-17' },
     ],
     milestones: [
-      { label: '상반기 시험', date: '2026-04-11' },
-      { label: '하반기 시험', date: '2026-10-10' },
+      { label: '원서접수', date: '2026-08-25' },
+      { label: '실기시험', date: '2026-10-19' },
+      { label: '시험', date: '2026-11-28' },
+      { label: '최종 합격발표', date: '2026-12-17' },
     ],
     subjects: [
       { name: '기초응급처치학', desc: '기본소생술(BLS), AED 사용법, 기도 확보, 산소 투여' },
@@ -4918,12 +4927,15 @@ const CERTIFICATIONS = {
       { year: 2023, written: 78, practical: null },
       { year: 2024, written: 77, practical: null },
     ],
+    scheduleSource: { url: 'https://www.kuksiwon.or.kr/subcnt/c_2018/1/view.do?seq=7', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도 시험', writtenExam: '2026-01-17', writtenResult: '2026-02-19', practicalApply: '—', practicalExam: '—', finalResult: '2026-02-19' },
+      // 국시원 직종별 시험정보(공고 제2026-81호 CBT·PBT 시행계획) — 2026-12-12 확인
+      { round: '2026년도 하반기 국가시험', writtenApply: '2026-09-02 ~ 2026-09-09', writtenExam: '2026-12-05', writtenResult: '2026-12-23', practicalApply: '—', practicalExam: '—', finalResult: '2026-12-23' },
     ],
     milestones: [
-      { label: '필기시험', date: '2026-01-17' },
-      { label: '최종 합격 발표', date: '2026-02-19' },
+      { label: '원서접수', date: '2026-09-02' },
+      { label: '시험', date: '2026-12-05' },
+      { label: '최종 합격발표', date: '2026-12-23' },
     ],
     subjects: [
       { name: '의무기록관리학', desc: '의료 기록 작성·보관·관리·파기 기준, 의무기록 질 관리' },
@@ -4962,16 +4974,15 @@ const CERTIFICATIONS = {
       { year: 2023, written: 44, practical: 50 },
       { year: 2024, written: 42, practical: 48 },
     ],
+    scheduleSource: { url: 'https://www.kuksiwon.or.kr/subcnt/c_2026/1/view.do?seq=7', asOf: '2026-12-12' },
     schedules: [
-      { round: '1회', writtenExam: '2026-01-19 ~ 2026-01-22', writtenResult: '2026-02-12', practicalExam: '2026-03-23 ~ 2026-04-05', practicalResult: '2026-04-18' },
-      { round: '2회', writtenExam: '2026-04-13 ~ 2026-04-16', writtenResult: '2026-05-07', practicalExam: '2026-06-28 ~ 2026-07-12', practicalResult: '2026-07-24' },
-      { round: '3회', writtenExam: '2026-07-27 ~ 2026-07-30', writtenResult: '2026-08-20', practicalExam: '2026-10-04 ~ 2026-10-17', practicalResult: '2026-11-06' },
+      // 국시원 직종별 시험정보(공고 제2026-81호 CBT·PBT 시행계획) — 2026-12-12 확인
+      { round: '2027년도 국가시험', writtenApply: '2026-09-15 ~ 2026-09-22', writtenExam: '2027-01-29', writtenResult: '2027-02-15', practicalApply: '—', practicalExam: '—', finalResult: '2027-02-15' },
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-19' },
-      { label: '1회 실기', date: '2026-03-23' },
-      { label: '2회 필기', date: '2026-04-13' },
-      { label: '2회 실기', date: '2026-06-28' },
+      { label: '원서접수', date: '2026-09-15' },
+      { label: '시험', date: '2027-01-29' },
+      { label: '최종 합격발표', date: '2027-02-15' },
     ],
     subjects: [
       { name: '보건교육학', desc: '보건교육의 개념·이론·방법론 및 교육 설계' },
@@ -5009,16 +5020,15 @@ const CERTIFICATIONS = {
       { year: 2023, written: 40, practical: 46 },
       { year: 2024, written: 38, practical: 44 },
     ],
+    scheduleSource: { url: 'https://www.kuksiwon.or.kr/subcnt/c_2021/1/view.do?seq=7', asOf: '2026-12-12' },
     schedules: [
-      { round: '1회', writtenExam: '2026-01-19 ~ 2026-01-22', writtenResult: '2026-02-12', practicalExam: '2026-03-23 ~ 2026-04-05', practicalResult: '2026-04-18' },
-      { round: '2회', writtenExam: '2026-04-13 ~ 2026-04-16', writtenResult: '2026-05-07', practicalExam: '2026-06-28 ~ 2026-07-12', practicalResult: '2026-07-24' },
-      { round: '3회', writtenExam: '2026-07-27 ~ 2026-07-30', writtenResult: '2026-08-20', practicalExam: '2026-10-04 ~ 2026-10-17', practicalResult: '2026-11-06' },
+      // 국시원 직종별 시험정보(공고 제2026-81호 CBT·PBT 시행계획) — 2026-12-12 확인
+      { round: '2026년도 하반기 국가시험', writtenApply: '2026-08-25 ~ 2026-09-01', writtenExam: '2026-11-21', writtenResult: '2026-12-09', practicalApply: '—', practicalExam: '—', finalResult: '2026-12-09' },
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-19' },
-      { label: '1회 실기', date: '2026-03-23' },
-      { label: '2회 필기', date: '2026-04-13' },
-      { label: '2회 실기', date: '2026-06-28' },
+      { label: '원서접수', date: '2026-08-25' },
+      { label: '시험', date: '2026-11-21' },
+      { label: '최종 합격발표', date: '2026-12-09' },
     ],
     subjects: [
       { name: '위생관계법령', desc: '공중위생관리법, 식품위생법 등 관련 법규 체계' },
@@ -5056,16 +5066,15 @@ const CERTIFICATIONS = {
       { year: 2023, written: 47, practical: 54 },
       { year: 2024, written: 45, practical: 52 },
     ],
+    scheduleSource: { url: 'https://www.kuksiwon.or.kr/subcnt/c_2020/1/view.do?seq=7', asOf: '2026-12-12' },
     schedules: [
-      { round: '1회', writtenExam: '2026-01-19 ~ 2026-01-22', writtenResult: '2026-02-12', practicalExam: '2026-03-23 ~ 2026-04-05', practicalResult: '2026-04-18' },
-      { round: '2회', writtenExam: '2026-04-13 ~ 2026-04-16', writtenResult: '2026-05-07', practicalExam: '2026-06-28 ~ 2026-07-12', practicalResult: '2026-07-24' },
-      { round: '3회', writtenExam: '2026-07-27 ~ 2026-07-30', writtenResult: '2026-08-20', practicalExam: '2026-10-04 ~ 2026-10-17', practicalResult: '2026-11-06' },
+      // 국시원 직종별 시험정보(공고 제2026-81호 CBT·PBT 시행계획) — 2026-12-12 확인
+      { round: '2026년도 하반기 국가시험', writtenApply: '2026-09-02 ~ 2026-09-09', writtenExam: '2026-12-19', writtenResult: '2027-01-08', practicalApply: '—', practicalExam: '—', finalResult: '2027-01-08' },
     ],
     milestones: [
-      { label: '1회 필기', date: '2026-01-19' },
-      { label: '1회 실기', date: '2026-03-23' },
-      { label: '2회 필기', date: '2026-04-13' },
-      { label: '2회 실기', date: '2026-06-28' },
+      { label: '원서접수', date: '2026-09-02' },
+      { label: '시험', date: '2026-12-19' },
+      { label: '최종 합격발표', date: '2027-01-08' },
     ],
     subjects: [
       { name: '영양학', desc: '영양소의 기능·대사·결핍증 및 영양 요구량 산정' },
@@ -10930,18 +10939,15 @@ const CERTIFICATIONS = {
       { year: 2023, written: 72.1, practical: null },
       { year: 2024, written: 73.4, practical: null },
     ],
+    scheduleSource: { url: 'https://www.kuksiwon.or.kr/subcnt/c_2012/1/view.do?seq=7', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도', isCurrent: false, isDone: true,
-        writtenApply: '2026.01.05 ~ 2026.01.09', writtenExam: '2026.03.07', writtenResult: '2026.03.27',
-        practicalApply: '-', practicalExam: '-', finalResult: '2026.03.27' },
-      { round: '2027년도', isCurrent: true, isDone: false,
-        writtenApply: '2027.01월 예정', writtenExam: '2027.03월 예정', writtenResult: '2027.03월 예정',
-        practicalApply: '-', practicalExam: '-', finalResult: '2027.03월 예정' },
+      // 국시원 직종별 시험정보(공고 제2026-81호 CBT·PBT 시행계획) — 2026-12-12 확인
+      { round: '2026년도 하반기 국가시험', writtenApply: '2026-09-02 ~ 2026-09-09', writtenExam: '2026-12-13', writtenResult: '2026-12-30', practicalApply: '—', practicalExam: '—', finalResult: '2026-12-30' },
     ],
     milestones: [
-      { label: '2027년도 원서접수 시작', date: '2027-01-05' },
-      { label: '2027년도 필기시험', date: '2027-03-06' },
-      { label: '2027년도 합격자 발표', date: '2027-03-26' },
+      { label: '원서접수', date: '2026-09-02' },
+      { label: '시험', date: '2026-12-13' },
+      { label: '최종 합격발표', date: '2026-12-30' },
     ],
     subjects: [
       { title: '임상화학', tip: '효소·지질·단백질 검사 원리와 참고치를 중심으로 정리. 계산 문제(검량선, 단위 환산)를 반드시 연습.' },
@@ -10978,18 +10984,15 @@ const CERTIFICATIONS = {
       { year: 2023, written: 76.9, practical: null },
       { year: 2024, written: 77.8, practical: null },
     ],
+    scheduleSource: { url: 'https://www.kuksiwon.or.kr/subcnt/c_2013/1/view.do?seq=7', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도', isCurrent: false, isDone: true,
-        writtenApply: '2026.01.05 ~ 2026.01.09', writtenExam: '2026.03.14', writtenResult: '2026.04.03',
-        practicalApply: '-', practicalExam: '-', finalResult: '2026.04.03' },
-      { round: '2027년도', isCurrent: true, isDone: false,
-        writtenApply: '2027.01월 예정', writtenExam: '2027.03월 예정', writtenResult: '2027.04월 예정',
-        practicalApply: '-', practicalExam: '-', finalResult: '2027.04월 예정' },
+      // 국시원 직종별 시험정보(공고 제2026-81호 CBT·PBT 시행계획) — 2026-12-12 확인
+      { round: '2026년도 하반기 국가시험', writtenApply: '2026-09-02 ~ 2026-09-09', writtenExam: '2026-12-19', writtenResult: '2027-01-08', practicalApply: '—', practicalExam: '—', finalResult: '2027-01-08' },
     ],
     milestones: [
-      { label: '2027년도 원서접수', date: '2027-01-05' },
-      { label: '2027년도 필기시험', date: '2027-03-13' },
-      { label: '2027년도 합격자 발표', date: '2027-04-02' },
+      { label: '원서접수', date: '2026-09-02' },
+      { label: '시험', date: '2026-12-19' },
+      { label: '최종 합격발표', date: '2027-01-08' },
     ],
     subjects: [
       { title: '방사선물리학', tip: '방사선의 성질, 상호작용, 선량 단위(Gy, Sv)를 정확히 구분하고 계산 문제 반복 연습.' },
@@ -11025,18 +11028,15 @@ const CERTIFICATIONS = {
       { year: 2023, written: 77.8, practical: null },
       { year: 2024, written: 78.5, practical: null },
     ],
+    scheduleSource: { url: 'https://www.kuksiwon.or.kr/subcnt/c_2014/1/view.do?seq=7', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도', isCurrent: false, isDone: true,
-        writtenApply: '2026.01.05 ~ 2026.01.09', writtenExam: '2026.02.21', writtenResult: '2026.03.13',
-        practicalApply: '-', practicalExam: '-', finalResult: '2026.03.13' },
-      { round: '2027년도', isCurrent: true, isDone: false,
-        writtenApply: '2027.01월 예정', writtenExam: '2027.02월 예정', writtenResult: '2027.03월 예정',
-        practicalApply: '-', practicalExam: '-', finalResult: '2027.03월 예정' },
+      // 국시원 직종별 시험정보(공고 제2026-81호 CBT·PBT 시행계획) — 2026-12-12 확인
+      { round: '2026년도 하반기 국가시험', writtenApply: '2026-09-02 ~ 2026-09-09', writtenExam: '2026-12-13', writtenResult: '2026-12-30', practicalApply: '—', practicalExam: '—', finalResult: '2026-12-30' },
     ],
     milestones: [
-      { label: '2027년도 원서접수', date: '2027-01-05' },
-      { label: '2027년도 필기시험', date: '2027-02-20' },
-      { label: '2027년도 합격자 발표', date: '2027-03-12' },
+      { label: '원서접수', date: '2026-09-02' },
+      { label: '시험', date: '2026-12-13' },
+      { label: '최종 합격발표', date: '2026-12-30' },
     ],
     subjects: [
       { title: '해부학·생리학', tip: '근육·관절의 해부학적 구조와 신경지배를 체계적으로 암기. 기능해부학 위주로 정리.' },
@@ -11072,18 +11072,16 @@ const CERTIFICATIONS = {
       { year: 2023, written: 57.6, practical: null },
       { year: 2024, written: 58.3, practical: null },
     ],
+    scheduleSource: { url: 'https://www.kuksiwon.or.kr/subcnt/c_2022/1/view.do?seq=7', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도', isCurrent: false, isDone: true,
-        writtenApply: '2026.02.03 ~ 2026.02.07', writtenExam: '2026.04.11', writtenResult: '2026.05.01',
-        practicalApply: '-', practicalExam: '-', finalResult: '2026.05.01' },
-      { round: '2027년도', isCurrent: true, isDone: false,
-        writtenApply: '2027.02월 예정', writtenExam: '2027.04월 예정', writtenResult: '2027.05월 예정',
-        practicalApply: '-', practicalExam: '-', finalResult: '2027.05월 예정' },
+      // 국시원 직종별 시험정보(공고 제2026-81호 CBT·PBT 시행계획) — 2026-12-12 확인
+      { round: '2026년도 하반기 국가시험', writtenApply: '2026-08-25 ~ 2026-09-01', writtenExam: '2026-11-28', writtenResult: '2026-12-09', practicalApply: '-', practicalExam: '2026-10-12 ~ 2026-10-16', practicalResult: '2026-11-13', finalResult: '2026-12-09' },
     ],
     milestones: [
-      { label: '2027년도 원서접수', date: '2027-02-02' },
-      { label: '2027년도 필기시험', date: '2027-04-10' },
-      { label: '2027년도 합격자 발표', date: '2027-04-30' },
+      { label: '원서접수', date: '2026-08-25' },
+      { label: '실기시험', date: '2026-10-12' },
+      { label: '시험', date: '2026-11-28' },
+      { label: '최종 합격발표', date: '2026-12-09' },
     ],
     subjects: [
       { title: '응급처치론', tip: '기도유지(BVM·LMA), 제세동(AED) 절차, 기본소생술(BLS) 단계를 정확히 암기.' },
@@ -11117,18 +11115,16 @@ const CERTIFICATIONS = {
       { year: 2023, written: 73.9, practical: null },
       { year: 2024, written: 74.6, practical: null },
     ],
+    scheduleSource: { url: 'https://www.kuksiwon.or.kr/subcnt/c_2017/1/view.do?seq=7', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도', isCurrent: false, isDone: true,
-        writtenApply: '2026.01.05 ~ 2026.01.09', writtenExam: '2026.03.07', writtenResult: '2026.03.27',
-        practicalApply: '-', practicalExam: '-', finalResult: '2026.03.27' },
-      { round: '2027년도', isCurrent: true, isDone: false,
-        writtenApply: '2027.01월 예정', writtenExam: '2027.03월 예정', writtenResult: '2027.03월 예정',
-        practicalApply: '-', practicalExam: '-', finalResult: '2027.03월 예정' },
+      // 국시원 직종별 시험정보(공고 제2026-81호 CBT·PBT 시행계획) — 2026-12-12 확인
+      { round: '2026년도 하반기 국가시험', writtenApply: '2026-08-25 ~ 2026-09-01', writtenExam: '2026-12-13', writtenResult: '2026-12-30', practicalApply: '-', practicalExam: '2026-11-07 ~ 2026-11-08', practicalResult: '2026-11-24', finalResult: '2026-12-30' },
     ],
     milestones: [
-      { label: '2027년도 원서접수', date: '2027-01-05' },
-      { label: '2027년도 필기시험', date: '2027-03-06' },
-      { label: '2027년도 합격자 발표', date: '2027-03-26' },
+      { label: '원서접수', date: '2026-08-25' },
+      { label: '실기시험', date: '2026-11-07' },
+      { label: '시험', date: '2026-12-13' },
+      { label: '최종 합격발표', date: '2026-12-30' },
     ],
     subjects: [
       { title: '치위생학 개론', tip: '치위생 과정(사정·진단·계획·수행·평가) 5단계와 치주 탐침 기록 방법 정리.' },
@@ -14077,14 +14073,15 @@ const CERTIFICATIONS = {
       { year: 2023, written: 96, practical: 98 },
       { year: 2024, written: 95, practical: 97 },
     ],
+    scheduleSource: { url: 'https://www.kuksiwon.or.kr/subcnt/c_2/1/view.do?seq=7&itm_seq=01', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도', writtenApply: '2025-09-01 ~ 2025-09-30', writtenExam: '2026-01-10', writtenResult: '2026-02-05', practicalApply: '2026-03-01 ~ 2026-03-31', practicalExam: '2026-06-01 ~ 2026-06-30', practicalResult: '2026-08-20' },
+      // 국시원 직종별 시험정보(공고 제2026-81호 CBT·PBT 시행계획) — 2026-12-12 확인
+      { round: '2027년도 국가시험', writtenApply: '2026-09-15 ~ 2026-09-22', writtenExam: '2027-01-07 ~ 2027-01-08', writtenResult: '2027-01-20', practicalApply: '—', practicalExam: '—', finalResult: '2027-01-20' },
     ],
     milestones: [
-      { label: '필기 원서접수', date: '2025-09-01' },
-      { label: '필기 시험', date: '2026-01-10' },
-      { label: '실기(OSCE·CPX) 시험', date: '2026-06-01' },
-      { label: '최종 합격 발표', date: '2026-08-20' },
+      { label: '원서접수', date: '2026-09-15' },
+      { label: '시험', date: '2027-01-07' },
+      { label: '최종 합격발표', date: '2027-01-20' },
     ],
     subjects: [
       { name: '내과학', desc: '심장·호흡기·소화기·내분비·신장·혈액종양 등 내과 전 분야 임상 지식' },
@@ -14119,14 +14116,15 @@ const CERTIFICATIONS = {
       { year: 2023, written: 94, practical: 98 },
       { year: 2024, written: 95, practical: 98 },
     ],
+    scheduleSource: { url: 'https://www.kuksiwon.or.kr/subcnt/c_2003/1/view.do?seq=7', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도', writtenApply: '2025-09-01 ~ 2025-09-30', writtenExam: '2026-01-17', writtenResult: '2026-02-12', practicalApply: '2026-03-01 ~ 2026-03-31', practicalExam: '2026-06-01 ~ 2026-06-30', practicalResult: '2026-08-20' },
+      // 국시원 직종별 시험정보(공고 제2026-81호 CBT·PBT 시행계획) — 2026-12-12 확인
+      { round: '2027년도 국가시험', writtenApply: '2026-09-15 ~ 2026-09-22', writtenExam: '2027-01-14', writtenResult: '2027-02-02', practicalApply: '—', practicalExam: '—', finalResult: '2027-02-02' },
     ],
     milestones: [
-      { label: '필기 원서접수', date: '2025-09-01' },
-      { label: '필기 시험', date: '2026-01-17' },
-      { label: '실기(OSCE) 시험', date: '2026-06-01' },
-      { label: '최종 합격 발표', date: '2026-08-20' },
+      { label: '원서접수', date: '2026-09-15' },
+      { label: '시험', date: '2027-01-14' },
+      { label: '최종 합격발표', date: '2027-02-02' },
     ],
     subjects: [
       { name: '구강악안면외과학', desc: '발치, 악골 낭종·종양, 악안면 외상, 임플란트 외과 원칙' },
@@ -14161,13 +14159,15 @@ const CERTIFICATIONS = {
       { year: 2023, written: 93, practical: null },
       { year: 2024, written: 92, practical: null },
     ],
+    scheduleSource: { url: 'https://www.kuksiwon.or.kr/subcnt/c_2004/1/view.do?seq=7', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도', writtenApply: '2025-09-01 ~ 2025-09-30', writtenExam: '2026-01-24', writtenResult: '2026-02-19' },
+      // 국시원 직종별 시험정보(공고 제2026-81호 CBT·PBT 시행계획) — 2026-12-12 확인
+      { round: '2027년도 국가시험', writtenApply: '2026-09-15 ~ 2026-09-22', writtenExam: '2027-01-15', writtenResult: '2027-02-02', practicalApply: '—', practicalExam: '—', finalResult: '2027-02-02' },
     ],
     milestones: [
-      { label: '원서접수', date: '2025-09-01' },
-      { label: '필기 시험', date: '2026-01-24' },
-      { label: '합격 발표', date: '2026-02-19' },
+      { label: '원서접수', date: '2026-09-15' },
+      { label: '시험', date: '2027-01-15' },
+      { label: '최종 합격발표', date: '2027-02-02' },
     ],
     subjects: [
       { name: '한방내과학', desc: '육경·장부 변증, 사상의학, 한방 내과 질환 진단·치료' },
@@ -14202,13 +14202,15 @@ const CERTIFICATIONS = {
       { year: 2023, written: 94, practical: null },
       { year: 2024, written: 95, practical: null },
     ],
+    scheduleSource: { url: 'https://www.kuksiwon.or.kr/subcnt/c_2009/1/view.do?seq=7', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도', writtenApply: '2025-09-01 ~ 2025-09-30', writtenExam: '2026-01-10', writtenResult: '2026-02-05' },
+      // 국시원 직종별 시험정보(공고 제2026-81호 CBT·PBT 시행계획) — 2026-12-12 확인
+      { round: '2027년도 국가시험', writtenApply: '2026-09-15 ~ 2026-09-22', writtenExam: '2027-01-21', writtenResult: '2027-02-11', practicalApply: '—', practicalExam: '—', finalResult: '2027-02-11' },
     ],
     milestones: [
-      { label: '원서접수', date: '2025-09-01' },
-      { label: '필기 시험', date: '2026-01-10' },
-      { label: '합격 발표', date: '2026-02-05' },
+      { label: '원서접수', date: '2026-09-15' },
+      { label: '시험', date: '2027-01-21' },
+      { label: '최종 합격발표', date: '2027-02-11' },
     ],
     subjects: [
       { name: '의약품학', desc: '의약품 화학 구조·성질, 합성 약물 메커니즘, 의약품 분류' },
@@ -14242,13 +14244,15 @@ const CERTIFICATIONS = {
       { year: 2023, written: 83, practical: null },
       { year: 2024, written: 85, practical: null },
     ],
+    scheduleSource: { url: 'https://www.kuksiwon.or.kr/subcnt/c_2010/1/view.do?seq=7', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도', writtenApply: '2025-09-01 ~ 2025-09-30', writtenExam: '2026-01-17', writtenResult: '2026-02-12' },
+      // 국시원 직종별 시험정보(공고 제2026-81호 CBT·PBT 시행계획) — 2026-12-12 확인
+      { round: '2027년도 국가시험', writtenApply: '2026-09-15 ~ 2026-09-22', writtenExam: '2027-01-06', writtenResult: '2027-01-20', practicalApply: '—', practicalExam: '—', finalResult: '2027-01-20' },
     ],
     milestones: [
-      { label: '원서접수', date: '2025-09-01' },
-      { label: '필기 시험', date: '2026-01-17' },
-      { label: '합격 발표', date: '2026-02-12' },
+      { label: '원서접수', date: '2026-09-15' },
+      { label: '시험', date: '2027-01-06' },
+      { label: '최종 합격발표', date: '2027-01-20' },
     ],
     subjects: [
       { name: '본초학', desc: '한약재 성미·귀경·효능·포제·금기 및 기원 감별' },
@@ -14483,14 +14487,15 @@ const CERTIFICATIONS = {
       { year: 2023, written: 78, practical: 89 },
       { year: 2024, written: 77, practical: 88 },
     ],
+    scheduleSource: { url: 'https://www.kuksiwon.or.kr/subcnt/c_2019/1/view.do?seq=7', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도 시험', writtenExam: '2026-01-17', writtenResult: '2026-02-19', practicalApply: '2026-02-20', practicalExam: '2026-03-08', finalResult: '2026-03-25' },
+      // 국시원 직종별 시험정보(공고 제2026-81호 CBT·PBT 시행계획) — 2026-12-12 확인
+      { round: '2026년도 하반기 국가시험', writtenApply: '2026-09-02 ~ 2026-09-09', writtenExam: '2026-12-19', writtenResult: '2027-01-08', practicalApply: '—', practicalExam: '—', finalResult: '2027-01-08' },
     ],
     milestones: [
-      { label: '필기시험', date: '2026-01-17' },
-      { label: '필기 합격 발표', date: '2026-02-19' },
-      { label: '실기시험', date: '2026-03-08' },
-      { label: '최종 합격 발표', date: '2026-03-25' },
+      { label: '원서접수', date: '2026-09-02' },
+      { label: '시험', date: '2026-12-19' },
+      { label: '최종 합격발표', date: '2027-01-08' },
     ],
     subjects: [
       { name: '기초안경광학', desc: '빛의 성질, 굴절 원리, 렌즈 광학 이론 기초' },
@@ -14530,14 +14535,15 @@ const CERTIFICATIONS = {
       { year: 2023, written: 82, practical: 87 },
       { year: 2024, written: 81, practical: 86 },
     ],
+    scheduleSource: { url: 'https://www.kuksiwon.or.kr/subcnt/c_2024/1/view.do?seq=7', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도 시험', writtenExam: '2026-01-17', writtenResult: '2026-02-19', practicalApply: '2026-02-20', practicalExam: '2026-03-08', finalResult: '2026-03-25' },
+      // 국시원 직종별 시험정보(공고 제2026-81호 CBT·PBT 시행계획) — 2026-12-12 확인
+      { round: '2026년도 하반기 국가시험', writtenApply: '2026-09-02 ~ 2026-09-09', writtenExam: '2026-12-05', writtenResult: '2026-12-23', practicalApply: '—', practicalExam: '—', finalResult: '2026-12-23' },
     ],
     milestones: [
-      { label: '필기시험', date: '2026-01-17' },
-      { label: '필기 합격 발표', date: '2026-02-19' },
-      { label: '실기시험', date: '2026-03-08' },
-      { label: '최종 합격 발표', date: '2026-03-25' },
+      { label: '원서접수', date: '2026-09-02' },
+      { label: '시험', date: '2026-12-05' },
+      { label: '최종 합격발표', date: '2026-12-23' },
     ],
     subjects: [
       { name: '언어발달', desc: '정상 언어 발달 단계, 언어발달지연 평가 및 중재 접근법' },
@@ -14577,14 +14583,15 @@ const CERTIFICATIONS = {
       { year: 2023, written: 72, practical: 78 },
       { year: 2024, written: 71, practical: 76 },
     ],
+    scheduleSource: { url: 'https://www.kuksiwon.or.kr/subcnt/c_2016/1/view.do?seq=7', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도 시험', writtenExam: '2026-01-17', writtenResult: '2026-02-19', practicalApply: '2026-02-20', practicalExam: '2026-03-14', finalResult: '2026-04-02' },
+      // 국시원 직종별 시험정보(공고 제2026-81호 CBT·PBT 시행계획) — 2026-12-12 확인
+      { round: '2026년도 하반기 국가시험', writtenApply: '2026-08-25 ~ 2026-09-01', writtenExam: '2026-11-28', writtenResult: '2026-12-17', practicalApply: '—', practicalExam: '—', finalResult: '2026-12-17' },
     ],
     milestones: [
-      { label: '필기시험', date: '2026-01-17' },
-      { label: '필기 합격 발표', date: '2026-02-19' },
-      { label: '실기시험', date: '2026-03-14' },
-      { label: '최종 합격 발표', date: '2026-04-02' },
+      { label: '원서접수', date: '2026-08-25' },
+      { label: '시험', date: '2026-11-28' },
+      { label: '최종 합격발표', date: '2026-12-17' },
     ],
     subjects: [
       { name: '치과기공학 개론', desc: '치과기공 역사·직무 범위, 기공 재료의 종류와 특성' },
@@ -15140,12 +15147,15 @@ const CERTIFICATIONS = {
       { year: 2023, written: 93, practical: null },
       { year: 2024, written: 92, practical: null },
     ],
+    scheduleSource: { url: 'https://www.kuksiwon.or.kr/subcnt/c_2006/1/view.do?seq=7', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년도 시험', writtenExam: '2026-01-17', writtenResult: '2026-02-19', practicalApply: '—', practicalExam: '—', finalResult: '2026-02-19' },
+      // 국시원 직종별 시험정보(공고 제2026-81호 CBT·PBT 시행계획) — 2026-12-12 확인
+      { round: '2027년도 국가시험', writtenApply: '2026-09-15 ~ 2026-09-22', writtenExam: '2027-01-15', writtenResult: '2027-02-02', practicalApply: '—', practicalExam: '—', finalResult: '2027-02-02' },
     ],
     milestones: [
-      { label: '필기시험', date: '2026-01-17' },
-      { label: '최종 합격 발표', date: '2026-02-19' },
+      { label: '원서접수', date: '2026-09-15' },
+      { label: '시험', date: '2027-01-15' },
+      { label: '최종 합격발표', date: '2027-02-02' },
     ],
     subjects: [
       { name: '임신·분만 관리', desc: '정상 임신 과정, 산전 관리, 분만 진행 단계 평가 및 분만 보조' },
@@ -15911,15 +15921,22 @@ const CERTIFICATIONS = {
       { year: 2023, written: 48, practical: null },
       { year: 2024, written: 49, practical: null },
     ],
+    scheduleSource: { url: 'https://www.history.go.kr/board/boardDetail.do?menuId=000000000944&itemId=000000066240', asOf: '2026-12-12' },
     schedules: [
-      { round: '2026년 4회', writtenExam: '2026-07-18', writtenResult: '2026-08-06', practicalApply: '—', practicalExam: '—', finalResult: '2026-08-06' },
-      { round: '2026년 5회', writtenExam: '2026-09-26', writtenResult: '2026-10-15', practicalApply: '—', practicalExam: '—', finalResult: '2026-10-15' },
-      { round: '2026년 6회', writtenExam: '2026-11-21', writtenResult: '2026-12-10', practicalApply: '—', practicalExam: '—', finalResult: '2026-12-10' },
+      // 국사편찬위원회 보도자료(2026-10-30): 제81회 및 2027년도 시행 일정. 합격 발표일은 회차별 응시요강에서 확인
+      { round: '제81회(심화)', writtenApply: '2026-11-03 ~ 2026-11-10', writtenExam: '2026-11-28', writtenResult: '-', practicalApply: '—', practicalExam: '—', finalResult: '-' },
+      { round: '제82회(심화)', writtenApply: '2027-01-12 ~ 2027-01-19', writtenExam: '2027-02-13', writtenResult: '-', practicalApply: '—', practicalExam: '—', finalResult: '-' },
+      { round: '제83회(심화·기본)', writtenApply: '2027-04-20 ~ 2027-04-27', writtenExam: '2027-05-23', writtenResult: '-', practicalApply: '—', practicalExam: '—', finalResult: '-' },
+      { round: '제84회(심화·기본)', writtenApply: '2027-07-06 ~ 2027-07-13', writtenExam: '2027-08-07', writtenResult: '-', practicalApply: '—', practicalExam: '—', finalResult: '-' },
+      { round: '제85회(심화)', writtenApply: '2027-09-06 ~ 2027-09-13', writtenExam: '2027-10-16', writtenResult: '-', practicalApply: '—', practicalExam: '—', finalResult: '-' },
+      { round: '제86회(심화)', writtenApply: '2027-11-02 ~ 2027-11-09', writtenExam: '2027-11-27', writtenResult: '-', practicalApply: '—', practicalExam: '—', finalResult: '-' },
     ],
     milestones: [
-      { label: '4회 시험', date: '2026-07-18' },
-      { label: '5회 시험', date: '2026-09-26' },
-      { label: '6회 시험', date: '2026-11-21' },
+      { label: '제82회 시험', date: '2027-02-13' },
+      { label: '제83회 시험', date: '2027-05-23' },
+      { label: '제84회 시험', date: '2027-08-07' },
+      { label: '제85회 시험', date: '2027-10-16' },
+      { label: '제86회 시험', date: '2027-11-27' },
     ],
     subjects: [
       { name: '선사~고대사', desc: '구석기~삼국시대·남북국시대 주요 사건·문화' },
@@ -16451,7 +16468,7 @@ const CERTIFICATIONS = {
     heroDesc: '9급 공채 중 가장 많은 인원을 선발하는 대표 직렬입니다. 국가직은 매년 4월 둘째주 토요일 전 직렬 동시시행, 지방직은 6월에 별도로 시행됩니다. 국어·영어·한국사·행정법총론·행정학개론 5과목을 준비하세요.',
     avgCompetitionRatio: '국가직 24.2:1',
     competitionRatioSummary: '2025년 국가직 9급 전체 평균 경쟁률 기준 (일반행정 필기 합격선 평균 90.3점/100점)',
-    scheduleSource: { url: 'https://www.mpm.go.kr/mpm/etc/yearlySchedule/', asOf: '2026-08' },
+    scheduleSource: { url: 'https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787998', asOf: '2026-12-12' },
     schedules: [
       { round: '2026년 국가직', isCurrent: false, isDone: true,
         writtenApply: '2026-02-02 ~ 2026-02-06', writtenExam: '2026-04-04', writtenResult: '2026-05-07',
@@ -16459,14 +16476,15 @@ const CERTIFICATIONS = {
       { round: '2026년 지방직', isCurrent: true, isDone: false,
         writtenApply: '2026-03-23 ~ 2026-03-27', writtenExam: '2026-06-20', writtenResult: '-',
         practicalApply: '-', practicalExam: '-', finalResult: '-' },
+      // 2027년도 국가공무원 공채 일정 — 인사혁신처 보도자료(2026-11-05). 선발 인원·과목은 2027년 1월 초 공고
+      { round: '2027년 국가직', writtenApply: '2027-01-25 ~ 2027-01-29', writtenExam: '2027-03-27', writtenResult: '2027-04-30', practicalApply: '-', practicalExam: '2027-05-27 ~ 2027-06-01', finalResult: '2027-06-16' },
     ],
     milestones: [
-      { label: '국가직 필기시험', date: '2026-04-04' },
-      { label: '국가직 필기 합격발표', date: '2026-05-07' },
-      { label: '국가직 면접시험', date: '2026-05-28' },
-      { label: '국가직 최종 발표', date: '2026-06-19' },
-      { label: '지방직 원서접수 마감', date: '2026-03-27' },
-      { label: '지방직 필기시험', date: '2026-06-20' },
+      { label: '원서접수', date: '2027-01-25' },
+      { label: '필기시험', date: '2027-03-27' },
+      { label: '필기 합격발표', date: '2027-04-30' },
+      { label: '면접시험', date: '2027-05-27' },
+      { label: '최종 발표', date: '2027-06-16' },
     ],
     subjects: [
       { title: '국어', tip: '문법·비문학 독해 비중이 높습니다. 최신 기출 지문 유형에 익숙해지는 것이 고득점 포인트.' },
@@ -16612,17 +16630,20 @@ const CERTIFICATIONS = {
     name: '세무직 공무원(9급)', icon: 'fa-file-invoice-dollar', category: '공무원',
     heroTitle: '2026년도 세무직 공무원(9급) 채용 가이드',
     heroDesc: '국세청·지방세 부서에서 근무하는 직렬로, 2022년부터 세법개론·회계학이 필수과목으로 지정됐습니다. 국가직 9급 공채와 동일한 일정으로 진행되며, 세법·회계 전공 지식이 합격을 좌우합니다.',
-    scheduleSource: { url: 'https://www.mpm.go.kr/mpm/etc/yearlySchedule/', asOf: '2026-08' },
+    scheduleSource: { url: 'https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787998', asOf: '2026-12-12' },
     schedules: [
       { round: '2026년 국가직', isCurrent: false, isDone: true,
         writtenApply: '2026-02-02 ~ 2026-02-06', writtenExam: '2026-04-04', writtenResult: '2026-05-07',
         practicalApply: '-', practicalExam: '2026-05-28 ~ 2026-06-02', finalResult: '2026-06-19' },
+      // 2027년도 국가공무원 공채 일정 — 인사혁신처 보도자료(2026-11-05). 선발 인원·과목은 2027년 1월 초 공고
+      { round: '2027년 국가직', writtenApply: '2027-01-25 ~ 2027-01-29', writtenExam: '2027-03-27', writtenResult: '2027-04-30', practicalApply: '-', practicalExam: '2027-05-27 ~ 2027-06-01', finalResult: '2027-06-16' },
     ],
     milestones: [
-      { label: '필기시험', date: '2026-04-04' },
-      { label: '필기 합격발표', date: '2026-05-07' },
-      { label: '면접시험', date: '2026-05-28' },
-      { label: '최종 발표', date: '2026-06-19' },
+      { label: '원서접수', date: '2027-01-25' },
+      { label: '필기시험', date: '2027-03-27' },
+      { label: '필기 합격발표', date: '2027-04-30' },
+      { label: '면접시험', date: '2027-05-27' },
+      { label: '최종 발표', date: '2027-06-16' },
     ],
     subjects: [
       { title: '국어', tip: '문법·비문학 독해 비중이 높습니다. 최신 기출 지문 유형에 익숙해지는 것이 고득점 포인트.' },
@@ -16734,17 +16755,20 @@ const CERTIFICATIONS = {
     name: '전산직 공무원(9급)', icon: 'fa-laptop-code', category: '공무원',
     heroTitle: '2026년도 전산직 공무원(9급) 채용 가이드',
     heroDesc: '국가·지자체 전산 시스템 구축·운영을 담당하는 직렬입니다. 전산개발·데이터·정보보호 3개 부직류로 나뉘며, 전산개발 기준 컴퓨터일반·정보보호론이 전공과목입니다. 국가직은 다른 9급 직렬과 같은 날 시행됩니다.',
-    scheduleSource: { url: 'https://www.mpm.go.kr/mpm/etc/yearlySchedule/', asOf: '2026-08' },
+    scheduleSource: { url: 'https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787998', asOf: '2026-12-12' },
     schedules: [
       { round: '2026년 국가직', isCurrent: false, isDone: true,
         writtenApply: '2026-02-02 ~ 2026-02-06', writtenExam: '2026-04-04', writtenResult: '2026-05-07',
         practicalApply: '-', practicalExam: '2026-05-28 ~ 2026-06-02', finalResult: '2026-06-19' },
+      // 2027년도 국가공무원 공채 일정 — 인사혁신처 보도자료(2026-11-05). 선발 인원·과목은 2027년 1월 초 공고
+      { round: '2027년 국가직', writtenApply: '2027-01-25 ~ 2027-01-29', writtenExam: '2027-03-27', writtenResult: '2027-04-30', practicalApply: '-', practicalExam: '2027-05-27 ~ 2027-06-01', finalResult: '2027-06-16' },
     ],
     milestones: [
-      { label: '필기시험', date: '2026-04-04' },
-      { label: '필기 합격발표', date: '2026-05-07' },
-      { label: '면접시험', date: '2026-05-28' },
-      { label: '최종 발표', date: '2026-06-19' },
+      { label: '원서접수', date: '2027-01-25' },
+      { label: '필기시험', date: '2027-03-27' },
+      { label: '필기 합격발표', date: '2027-04-30' },
+      { label: '면접시험', date: '2027-05-27' },
+      { label: '최종 발표', date: '2027-06-16' },
     ],
     subjects: [
       { title: '국어', tip: '문법·비문학 독해 비중이 높습니다. 최신 기출 지문 유형에 익숙해지는 것이 고득점 포인트.' },
@@ -16774,17 +16798,20 @@ const CERTIFICATIONS = {
     name: '관세직 공무원(9급)', icon: 'fa-ship', category: '공무원',
     heroTitle: '2026년도 관세직 공무원(9급) 채용 가이드',
     heroDesc: '세관에서 수출입 통관·관세 조사 업무를 담당하는 국가직 9급 직렬입니다. 관세법개론·회계원리가 전공과목이며, 회계원리는 재무회계 중심으로 출제되고 원가회계는 다루지 않습니다.',
-    scheduleSource: { url: 'https://www.mpm.go.kr/mpm/etc/yearlySchedule/', asOf: '2026-08' },
+    scheduleSource: { url: 'https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787998', asOf: '2026-12-12' },
     schedules: [
       { round: '2026년 국가직', isCurrent: false, isDone: true,
         writtenApply: '2026-02-02 ~ 2026-02-06', writtenExam: '2026-04-04', writtenResult: '2026-05-07',
         practicalApply: '-', practicalExam: '2026-05-28 ~ 2026-06-02', finalResult: '2026-06-19' },
+      // 2027년도 국가공무원 공채 일정 — 인사혁신처 보도자료(2026-11-05). 선발 인원·과목은 2027년 1월 초 공고
+      { round: '2027년 국가직', writtenApply: '2027-01-25 ~ 2027-01-29', writtenExam: '2027-03-27', writtenResult: '2027-04-30', practicalApply: '-', practicalExam: '2027-05-27 ~ 2027-06-01', finalResult: '2027-06-16' },
     ],
     milestones: [
-      { label: '필기시험', date: '2026-04-04' },
-      { label: '필기 합격발표', date: '2026-05-07' },
-      { label: '면접시험', date: '2026-05-28' },
-      { label: '최종 발표', date: '2026-06-19' },
+      { label: '원서접수', date: '2027-01-25' },
+      { label: '필기시험', date: '2027-03-27' },
+      { label: '필기 합격발표', date: '2027-04-30' },
+      { label: '면접시험', date: '2027-05-27' },
+      { label: '최종 발표', date: '2027-06-16' },
     ],
     subjects: [
       { title: '국어', tip: '문법·비문학 독해 비중이 높습니다. 최신 기출 지문 유형에 익숙해지는 것이 고득점 포인트.' },
@@ -16814,17 +16841,20 @@ const CERTIFICATIONS = {
     name: '검찰사무직 공무원(9급)', icon: 'fa-scale-balanced', category: '공무원',
     heroTitle: '2026년도 검찰사무직 공무원(9급) 채용 가이드',
     heroDesc: '검찰청에서 수사·공판 지원 및 사건 기록 관리를 담당하는 국가직 9급 직렬입니다. 형법총론·형사소송법개론이 전공과목으로, 법원직과 함께 법학 비중이 높은 직렬 중 하나입니다.',
-    scheduleSource: { url: 'https://www.mpm.go.kr/mpm/etc/yearlySchedule/', asOf: '2026-08' },
+    scheduleSource: { url: 'https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787998', asOf: '2026-12-12' },
     schedules: [
       { round: '2026년 국가직', isCurrent: false, isDone: true,
         writtenApply: '2026-02-02 ~ 2026-02-06', writtenExam: '2026-04-04', writtenResult: '2026-05-07',
         practicalApply: '-', practicalExam: '2026-05-28 ~ 2026-06-02', finalResult: '2026-06-19' },
+      // 2027년도 국가공무원 공채 일정 — 인사혁신처 보도자료(2026-11-05). 선발 인원·과목은 2027년 1월 초 공고
+      { round: '2027년 국가직', writtenApply: '2027-01-25 ~ 2027-01-29', writtenExam: '2027-03-27', writtenResult: '2027-04-30', practicalApply: '-', practicalExam: '2027-05-27 ~ 2027-06-01', finalResult: '2027-06-16' },
     ],
     milestones: [
-      { label: '필기시험', date: '2026-04-04' },
-      { label: '필기 합격발표', date: '2026-05-07' },
-      { label: '면접시험', date: '2026-05-28' },
-      { label: '최종 발표', date: '2026-06-19' },
+      { label: '원서접수', date: '2027-01-25' },
+      { label: '필기시험', date: '2027-03-27' },
+      { label: '필기 합격발표', date: '2027-04-30' },
+      { label: '면접시험', date: '2027-05-27' },
+      { label: '최종 발표', date: '2027-06-16' },
     ],
     subjects: [
       { title: '국어', tip: '문법·비문학 독해 비중이 높습니다. 최신 기출 지문 유형에 익숙해지는 것이 고득점 포인트.' },
@@ -16854,17 +16884,20 @@ const CERTIFICATIONS = {
     name: '출입국관리직 공무원(9급)', icon: 'fa-passport', category: '공무원',
     heroTitle: '2026년도 출입국관리직 공무원(9급) 채용 가이드',
     heroDesc: '법무부 출입국·외국인청에서 출입국 심사 및 체류 관리 업무를 담당하는 국가직 9급 직렬입니다. 행정법총론·국제법개론이 전공과목이며, 국가직 다른 직렬과 같은 날 필기시험을 치릅니다.',
-    scheduleSource: { url: 'https://www.mpm.go.kr/mpm/etc/yearlySchedule/', asOf: '2026-08' },
+    scheduleSource: { url: 'https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787998', asOf: '2026-12-12' },
     schedules: [
       { round: '2026년 국가직', isCurrent: false, isDone: true,
         writtenApply: '2026-02-02 ~ 2026-02-06', writtenExam: '2026-04-04', writtenResult: '2026-05-07',
         practicalApply: '-', practicalExam: '2026-05-28 ~ 2026-06-02', finalResult: '2026-06-19' },
+      // 2027년도 국가공무원 공채 일정 — 인사혁신처 보도자료(2026-11-05). 선발 인원·과목은 2027년 1월 초 공고
+      { round: '2027년 국가직', writtenApply: '2027-01-25 ~ 2027-01-29', writtenExam: '2027-03-27', writtenResult: '2027-04-30', practicalApply: '-', practicalExam: '2027-05-27 ~ 2027-06-01', finalResult: '2027-06-16' },
     ],
     milestones: [
-      { label: '필기시험', date: '2026-04-04' },
-      { label: '필기 합격발표', date: '2026-05-07' },
-      { label: '면접시험', date: '2026-05-28' },
-      { label: '최종 발표', date: '2026-06-19' },
+      { label: '원서접수', date: '2027-01-25' },
+      { label: '필기시험', date: '2027-03-27' },
+      { label: '필기 합격발표', date: '2027-04-30' },
+      { label: '면접시험', date: '2027-05-27' },
+      { label: '최종 발표', date: '2027-06-16' },
     ],
     subjects: [
       { title: '국어', tip: '문법·비문학 독해 비중이 높습니다. 최신 기출 지문 유형에 익숙해지는 것이 고득점 포인트.' },
@@ -16936,19 +16969,21 @@ const CERTIFICATIONS = {
     heroDesc: '9급보다 상위 직급으로 채용되는 국가직 7급 공채입니다. 1차 PSAT(언어논리·자료해석·상황판단), 2차 전공과목(경제학·행정법·헌법·행정학), 3차 심층 면접까지 3단계로 진행되며, 영어·한국사는 능력검정시험 성적으로 대체합니다.',
     avgCompetitionRatio: '38.4:1',
     competitionRatioSummary: '2026년 국가직 7급 전체 평균 기준 (668명 모집·25,650명 지원, 교육행정 세부단위 188.5:1로 최고)',
-    scheduleSource: { url: 'https://www.mpm.go.kr/mpm/etc/yearlySchedule/', asOf: '2026-08' },
+    scheduleSource: { url: 'https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787998', asOf: '2026-12-12' },
     schedules: [
       { round: '2026년 국가직', isCurrent: true, isDone: false,
         writtenApply: '2026-05-11 ~ 2026-05-15', writtenExam: '2026-07-18', writtenResult: '2026-08-19',
         practicalApply: '-', practicalExam: '2026-09-19 ~ 2026-11-26', finalResult: '2026-12-11' },
+      // 2027년부터 1차는 공직적격성평가(PSAT) 기본 성적으로 대체 — 인사혁신처 보도자료(2026-11-05)
+      { round: '2027년 국가직', writtenApply: '2027-07-12 ~ 2027-07-16', writtenExam: '2027-10-02', writtenResult: '2027-11-09', practicalApply: '-', practicalExam: '2027-11-24 ~ 2027-11-27', finalResult: '2027-12-09' },
     ],
     milestones: [
-      { label: '1차 PSAT', date: '2026-07-18' },
-      { label: '1차 합격발표', date: '2026-08-19' },
-      { label: '2차 전공시험', date: '2026-09-19' },
-      { label: '2차 합격발표', date: '2026-10-29' },
-      { label: '3차 면접시험', date: '2026-11-23' },
-      { label: '최종 발표', date: '2026-12-11' },
+      { label: '원서접수', date: '2027-07-12' },
+      { label: '1차(PSAT 기본 대체) 합격발표', date: '2027-08-20' },
+      { label: '2차 필기시험', date: '2027-10-02' },
+      { label: '2차 합격발표', date: '2027-11-09' },
+      { label: '3차 면접시험', date: '2027-11-24' },
+      { label: '최종 발표', date: '2027-12-09' },
     ],
     subjects: [
       { title: '1차 PSAT — 언어논리영역', tip: '지문 독해·논리 추론 문제입니다. 암기가 아닌 실전 감각이 중요하므로 기출 문제를 시간 재고 반복 푸는 훈련이 핵심입니다.' },
@@ -16981,17 +17016,20 @@ const CERTIFICATIONS = {
     name: '교정직 공무원(9급)', icon: 'fa-lock', category: '공무원',
     heroTitle: '2026년도 교정직 공무원(9급) 채용 가이드',
     heroDesc: '법무부 산하 교정시설(교도소·구치소)에서 수용자 관리·교정 업무를 담당하는 국가직 9급 직렬입니다. 교정학개론·형사소송법개론이 전공과목이며, 필기 합격 후 체력검사(실기)를 거쳐야 하는 것이 특징입니다.',
-    scheduleSource: { url: 'https://www.mpm.go.kr/mpm/etc/yearlySchedule/', asOf: '2026-08' },
+    scheduleSource: { url: 'https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787998', asOf: '2026-12-12' },
     schedules: [
       { round: '2026년 국가직', isCurrent: false, isDone: true,
         writtenApply: '2026-02-02 ~ 2026-02-06', writtenExam: '2026-04-04', writtenResult: '2026-05-07',
         practicalApply: '-', practicalExam: '2026-05-28 ~ 2026-06-02', finalResult: '2026-06-19' },
+      // 2027년도 국가공무원 공채 일정 — 인사혁신처 보도자료(2026-11-05). 선발 인원·과목은 2027년 1월 초 공고
+      { round: '2027년 국가직', writtenApply: '2027-01-25 ~ 2027-01-29', writtenExam: '2027-03-27', writtenResult: '2027-04-30', practicalApply: '-', practicalExam: '2027-05-27 ~ 2027-06-01', finalResult: '2027-06-16' },
     ],
     milestones: [
-      { label: '필기시험', date: '2026-04-04' },
-      { label: '필기 합격발표', date: '2026-05-07' },
-      { label: '체력검사·면접', date: '2026-05-28' },
-      { label: '최종 발표', date: '2026-06-19' },
+      { label: '원서접수', date: '2027-01-25' },
+      { label: '필기시험', date: '2027-03-27' },
+      { label: '필기 합격발표', date: '2027-04-30' },
+      { label: '면접시험', date: '2027-05-27' },
+      { label: '최종 발표', date: '2027-06-16' },
     ],
     subjects: [
       { title: '국어', tip: '문법·비문학 독해 비중이 높습니다. 최신 기출 지문 유형에 익숙해지는 것이 고득점 포인트.' },
@@ -17479,17 +17517,20 @@ const CERTIFICATIONS = {
     name: '고용노동직 공무원(9급)', icon: 'fa-briefcase', category: '공무원',
     heroTitle: '2026년도 고용노동직 공무원(9급) 채용 가이드',
     heroDesc: '고용노동부 산하 고용센터·근로감독 부서에서 근무하는 국가직 9급 직렬입니다. 노동법개론·행정법총론이 전공과목이며, 최근 채용 인원이 큰 폭으로 늘어난 직렬입니다. 다른 국가직 9급과 같은 날 필기시험을 치릅니다.',
-    scheduleSource: { url: 'https://www.mpm.go.kr/mpm/etc/yearlySchedule/', asOf: '2026-08' },
+    scheduleSource: { url: 'https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787998', asOf: '2026-12-12' },
     schedules: [
       { round: '2026년 국가직', isCurrent: false, isDone: true,
         writtenApply: '2026-02-02 ~ 2026-02-06', writtenExam: '2026-04-04', writtenResult: '2026-05-07',
         practicalApply: '-', practicalExam: '2026-05-28 ~ 2026-06-02', finalResult: '2026-06-19' },
+      // 2027년도 국가공무원 공채 일정 — 인사혁신처 보도자료(2026-11-05). 선발 인원·과목은 2027년 1월 초 공고
+      { round: '2027년 국가직', writtenApply: '2027-01-25 ~ 2027-01-29', writtenExam: '2027-03-27', writtenResult: '2027-04-30', practicalApply: '-', practicalExam: '2027-05-27 ~ 2027-06-01', finalResult: '2027-06-16' },
     ],
     milestones: [
-      { label: '필기시험', date: '2026-04-04' },
-      { label: '필기 합격발표', date: '2026-05-07' },
-      { label: '면접시험', date: '2026-05-28' },
-      { label: '최종 발표', date: '2026-06-19' },
+      { label: '원서접수', date: '2027-01-25' },
+      { label: '필기시험', date: '2027-03-27' },
+      { label: '필기 합격발표', date: '2027-04-30' },
+      { label: '면접시험', date: '2027-05-27' },
+      { label: '최종 발표', date: '2027-06-16' },
     ],
     subjects: [
       { title: '국어', tip: '문법·비문학 독해 비중이 높습니다. 최신 기출 지문 유형에 익숙해지는 것이 고득점 포인트.' },
@@ -17520,17 +17561,20 @@ const CERTIFICATIONS = {
     name: '통계직 공무원(9급)', icon: 'fa-chart-column', category: '공무원',
     heroTitle: '2026년도 통계직 공무원(9급) 채용 가이드',
     heroDesc: '통계청 본청·지방통계청에서 통계 조사·분석 업무를 담당하는 국가직 9급 직렬입니다. 지방직 채용은 없고 국가직으로만 선발하며, 통계학개론·경제학개론이 전공과목입니다. 다른 국가직 9급과 같은 날 필기시험을 치릅니다.',
-    scheduleSource: { url: 'https://www.mpm.go.kr/mpm/etc/yearlySchedule/', asOf: '2026-08' },
+    scheduleSource: { url: 'https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787998', asOf: '2026-12-12' },
     schedules: [
       { round: '2026년 국가직', isCurrent: false, isDone: true,
         writtenApply: '2026-02-02 ~ 2026-02-06', writtenExam: '2026-04-04', writtenResult: '2026-05-07',
         practicalApply: '-', practicalExam: '2026-05-28 ~ 2026-06-02', finalResult: '2026-06-19' },
+      // 2027년도 국가공무원 공채 일정 — 인사혁신처 보도자료(2026-11-05). 선발 인원·과목은 2027년 1월 초 공고
+      { round: '2027년 국가직', writtenApply: '2027-01-25 ~ 2027-01-29', writtenExam: '2027-03-27', writtenResult: '2027-04-30', practicalApply: '-', practicalExam: '2027-05-27 ~ 2027-06-01', finalResult: '2027-06-16' },
     ],
     milestones: [
-      { label: '필기시험', date: '2026-04-04' },
-      { label: '필기 합격발표', date: '2026-05-07' },
-      { label: '면접시험', date: '2026-05-28' },
-      { label: '최종 발표', date: '2026-06-19' },
+      { label: '원서접수', date: '2027-01-25' },
+      { label: '필기시험', date: '2027-03-27' },
+      { label: '필기 합격발표', date: '2027-04-30' },
+      { label: '면접시험', date: '2027-05-27' },
+      { label: '최종 발표', date: '2027-06-16' },
     ],
     subjects: [
       { title: '국어', tip: '문법·비문학 독해 비중이 높습니다. 최신 기출 지문 유형에 익숙해지는 것이 고득점 포인트.' },
@@ -17757,17 +17801,20 @@ const CERTIFICATIONS = {
     name: '보호직 공무원(9급)', icon: 'fa-user-shield', category: '공무원',
     heroTitle: '2026년도 보호직 공무원(9급) 채용 가이드',
     heroDesc: '법무부 산하 보호관찰소·소년원 등에서 범죄자 재범 방지·사회복귀 업무를 담당하는 국가직 9급 공안직 직렬입니다. 형사정책개론·사회복지학개론이 전공과목이며, 교정직과 마찬가지로 응시연령이 만 20세 이상으로 제한됩니다.',
-    scheduleSource: { url: 'https://www.mpm.go.kr/mpm/etc/yearlySchedule/', asOf: '2026-08' },
+    scheduleSource: { url: 'https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787998', asOf: '2026-12-12' },
     schedules: [
       { round: '2026년 국가직', isCurrent: false, isDone: true,
         writtenApply: '2026-02-02 ~ 2026-02-06', writtenExam: '2026-04-04', writtenResult: '2026-05-07',
         practicalApply: '-', practicalExam: '2026-05-28 ~ 2026-06-02', finalResult: '2026-06-19' },
+      // 2027년도 국가공무원 공채 일정 — 인사혁신처 보도자료(2026-11-05). 선발 인원·과목은 2027년 1월 초 공고
+      { round: '2027년 국가직', writtenApply: '2027-01-25 ~ 2027-01-29', writtenExam: '2027-03-27', writtenResult: '2027-04-30', practicalApply: '-', practicalExam: '2027-05-27 ~ 2027-06-01', finalResult: '2027-06-16' },
     ],
     milestones: [
-      { label: '필기시험', date: '2026-04-04' },
-      { label: '필기 합격발표', date: '2026-05-07' },
-      { label: '면접시험', date: '2026-05-28' },
-      { label: '최종 발표', date: '2026-06-19' },
+      { label: '원서접수', date: '2027-01-25' },
+      { label: '필기시험', date: '2027-03-27' },
+      { label: '필기 합격발표', date: '2027-04-30' },
+      { label: '면접시험', date: '2027-05-27' },
+      { label: '최종 발표', date: '2027-06-16' },
     ],
     subjects: [
       { title: '국어', tip: '문법·비문학 독해 비중이 높습니다. 최신 기출 지문 유형에 익숙해지는 것이 고득점 포인트.' },
@@ -17798,17 +17845,20 @@ const CERTIFICATIONS = {
     name: '마약수사직 공무원(9급)', icon: 'fa-magnifying-glass', category: '공무원',
     heroTitle: '2026년도 마약수사직 공무원(9급) 채용 가이드',
     heroDesc: '검찰청 산하에서 마약류 사범 수사를 전담하는 국가직 9급 공안직 직렬입니다. 형법·형사소송법이 전공과목이며, 검찰사무직과 달리 7급 채용은 없고 9급으로만 선발합니다. 선발 인원이 매우 적은 소수 정예 직렬입니다.',
-    scheduleSource: { url: 'https://www.mpm.go.kr/mpm/etc/yearlySchedule/', asOf: '2026-08' },
+    scheduleSource: { url: 'https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787998', asOf: '2026-12-12' },
     schedules: [
       { round: '2026년 국가직', isCurrent: false, isDone: true,
         writtenApply: '2026-02-02 ~ 2026-02-06', writtenExam: '2026-04-04', writtenResult: '2026-05-07',
         practicalApply: '-', practicalExam: '2026-05-28 ~ 2026-06-02', finalResult: '2026-06-19' },
+      // 2027년도 국가공무원 공채 일정 — 인사혁신처 보도자료(2026-11-05). 선발 인원·과목은 2027년 1월 초 공고
+      { round: '2027년 국가직', writtenApply: '2027-01-25 ~ 2027-01-29', writtenExam: '2027-03-27', writtenResult: '2027-04-30', practicalApply: '-', practicalExam: '2027-05-27 ~ 2027-06-01', finalResult: '2027-06-16' },
     ],
     milestones: [
-      { label: '필기시험', date: '2026-04-04' },
-      { label: '필기 합격발표', date: '2026-05-07' },
-      { label: '면접시험', date: '2026-05-28' },
-      { label: '최종 발표', date: '2026-06-19' },
+      { label: '원서접수', date: '2027-01-25' },
+      { label: '필기시험', date: '2027-03-27' },
+      { label: '필기 합격발표', date: '2027-04-30' },
+      { label: '면접시험', date: '2027-05-27' },
+      { label: '최종 발표', date: '2027-06-16' },
     ],
     subjects: [
       { title: '국어', tip: '문법·비문학 독해 비중이 높습니다. 최신 기출 지문 유형에 익숙해지는 것이 고득점 포인트.' },
@@ -17839,17 +17889,20 @@ const CERTIFICATIONS = {
     name: '철도경찰직 공무원(9급)', icon: 'fa-train', category: '공무원',
     heroTitle: '2026년도 철도경찰직 공무원(9급) 채용 가이드',
     heroDesc: '국토교통부 산하 철도특별사법경찰대에서 철도 안전·범죄 예방 업무를 담당하는 국가직 9급 공안직 직렬입니다. 형사소송법개론·형법총론이 전공과목이며, 필기시험 합격 후 체력검사(5종목 중 4종목 이상 합격)를 거칩니다.',
-    scheduleSource: { url: 'https://www.mpm.go.kr/mpm/etc/yearlySchedule/', asOf: '2026-08' },
+    scheduleSource: { url: 'https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787998', asOf: '2026-12-12' },
     schedules: [
       { round: '2026년 국가직', isCurrent: false, isDone: true,
         writtenApply: '2026-02-02 ~ 2026-02-06', writtenExam: '2026-04-04', writtenResult: '2026-05-07',
         practicalApply: '-', practicalExam: '2026-05-28 ~ 2026-06-02', finalResult: '2026-06-19' },
+      // 2027년도 국가공무원 공채 일정 — 인사혁신처 보도자료(2026-11-05). 선발 인원·과목은 2027년 1월 초 공고
+      { round: '2027년 국가직', writtenApply: '2027-01-25 ~ 2027-01-29', writtenExam: '2027-03-27', writtenResult: '2027-04-30', practicalApply: '-', practicalExam: '2027-05-27 ~ 2027-06-01', finalResult: '2027-06-16' },
     ],
     milestones: [
-      { label: '필기시험', date: '2026-04-04' },
-      { label: '필기 합격발표', date: '2026-05-07' },
-      { label: '체력검사·면접시험', date: '2026-05-28' },
-      { label: '최종 발표', date: '2026-06-19' },
+      { label: '원서접수', date: '2027-01-25' },
+      { label: '필기시험', date: '2027-03-27' },
+      { label: '필기 합격발표', date: '2027-04-30' },
+      { label: '면접시험', date: '2027-05-27' },
+      { label: '최종 발표', date: '2027-06-16' },
     ],
     subjects: [
       { title: '국어', tip: '문법·비문학 독해 비중이 높습니다. 최신 기출 지문 유형에 익숙해지는 것이 고득점 포인트.' },
