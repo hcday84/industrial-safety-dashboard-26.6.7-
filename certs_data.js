@@ -4739,11 +4739,12 @@ const CERTIFICATIONS = {
     ],
     scheduleSource: { url: 'https://www.kuksiwon.or.kr/notice/brd/m_51/view.do?seq=4033&itm_seq_1=1&itm_seq_2=0', asOf: '2026-12-26' },
     schedules: [
-      { round: '2027년 상반기', writtenApply: '2027-01-11 ~ 2027-01-28', writtenExam: '센터별 상시 시행 (CBT)', writtenResult: '2027-03-24', practicalApply: '—', practicalExam: '—', finalResult: '2027-03-24' },
+      { round: '2027년 상반기', writtenApply: '2027-01-11 ~ 2027-01-28', writtenExam: '2027-03-12 ~ 2027-03-20', writtenResult: '2027-03-24', practicalApply: '—', practicalExam: '—', finalResult: '2027-03-24' },
       { round: '2027년 하반기', writtenApply: '2027-07-20 ~ 2027-08-06', writtenExam: '센터별 상시 시행 (CBT)', writtenResult: '2027-09-30', practicalApply: '—', practicalExam: '—', finalResult: '2027-09-30' },
     ],
     milestones: [
       { label: '상반기 원서접수', date: '2027-01-11' },
+      { label: '상반기 시험', date: '2027-03-12' },
       { label: '상반기 합격 발표', date: '2027-03-24' },
       { label: '하반기 원서접수', date: '2027-07-20' },
       { label: '하반기 합격 발표', date: '2027-09-30' },
