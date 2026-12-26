@@ -244,8 +244,8 @@ function parseExamItems(items) {
 
   Object.values(CERTIFICATIONS).forEach(cert => {
     const n = cert.name;
-    // 운전면허·상시 자격증 제외
-    if (n.includes('운전면허') || n.includes('운전기능사') || n === 'SQLD') return;
+    // 운전면허·상시 자격증 제외 (운전기능사는 2027 시행회 표를 따른다)
+    if (n.includes('운전면허') || n === 'SQLD') return;
     // 수시검정 신설 종목·일부 회차만 시행하는 종목은 certs_data.js의 자체 일정 유지
     if (cert.ownSchedule) return;
     const key = n.replace(/s/g, '');
