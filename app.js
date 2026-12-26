@@ -1176,6 +1176,15 @@ function renderDdays(cert) {
     if (diff !== null && diff >= 0) { nextWritten = { s, diff }; break; }
   }
 
+  // 모든 회차의 실기 칸이 '—'·'-'·빈칸이면 실기시험이 없는 자격증(간호사·TOEIC·9급 공무원 등).
+  // '학과 합격 후 즉시 예약'처럼 글이 있으면 실기는 있고 날짜만 없는 것이므로 제외한다.
+  const noPractical = !noticeCard && (schedules || []).length > 0 &&
+    schedules.every(s => /^[\s—–-]*$/.test(s.practicalExam || ''));
+  // 날짜 대신 안내 글만 있는 실기 칸(예: '학과 합격 후 즉시 예약', '추후 공지')
+  const practicalNote = noticeCard ? null : ((schedules || [])
+    .map(s => (s.practicalExam || '').trim())
+    .find(v => v && !/\d/.test(v) && !/상시/.test(v) && !/^[—–-]+$/.test(v)) || null);
+
   let nextPractical = null;
   let practicalAlways = false;
   for (const s of schedules) {
@@ -1205,7 +1214,11 @@ function renderDdays(cert) {
   const practicalValEl = document.getElementById('practical-exam-dday');
   const practicalLblEl = document.getElementById('practical-exam-label');
   if (practicalValEl && practicalLblEl) {
-    if (practicalAlways) {
+    if (noPractical) {
+      practicalValEl.textContent = '실기 없음';
+      practicalValEl.className   = 'stat-value text-muted';
+      practicalLblEl.textContent = '실기시험이 없는 자격증입니다.';
+    } else if (practicalAlways) {
       practicalValEl.textContent = '상시CBT';
       practicalValEl.className   = 'stat-value text-green';
       practicalLblEl.textContent = '원하는 날짜에 상시 CBT로 응시 가능합니다.';
@@ -1213,6 +1226,11 @@ function renderDdays(cert) {
       practicalValEl.textContent = ddayText(nextPractical.diff);
       practicalValEl.className   = ddayClass(nextPractical.diff);
       practicalLblEl.textContent = `${nextPractical.s.round} 실기 (${nextPractical.s.practicalExam})`;
+    } else if (practicalNote) {
+      // 운전면허('학과 합격 후 즉시 예약') 등: 실기는 있지만 정해진 날짜가 없어 실기 칸의 안내 글을 그대로 보여준다
+      practicalValEl.textContent = '별도 일정';
+      practicalValEl.className   = 'stat-value text-muted';
+      practicalLblEl.textContent = practicalNote;
     } else {
       practicalValEl.textContent = noticeCard ? '시행 안 함' : '공고 대기';
       practicalValEl.className   = 'stat-value text-muted';
