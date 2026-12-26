@@ -4066,6 +4066,7 @@ const REAL_BOOKS = {
     { title: '2027 NCS 한식조리기능사 필기시험문제', author: '노수정', publisher: '크라운출판사', price: 19800, originalPrice: 22000, discount: '10%', tags: [], hasEbook: false, isbn: '9788940651278', imageUrl: KB('9788940651278'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000220842748' },
     { title: '한식조리 기능사실기한식고급요리', author: '차원, 한인경, 박보석, 이윤선, 이우숙, 양성숙, 손희진', publisher: '미림원', price: 22950, originalPrice: 25500, discount: '10%', tags: [], hasEbook: false, isbn: '9788994204680', imageUrl: KB('9788994204680'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000221519137' },
     { title: '2026 박문각 한식조리기능사 실기 기본서+무료특강', author: '안이준', publisher: '박문각', price: 19800, originalPrice: 22000, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012246117', isbn: '9791175193406', imageUrl: KB('9791175193406'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000218668238' },
+    { title: '2027 NCS 원턴킬 한식조리기능사 실기시험문제', author: '윤경희, 민경미, 민경선, 최입선', publisher: '크라운출판사', price: 13500, originalPrice: 15000, discount: '10%', tags: [], hasEbook: false, isbn: '9788940651445', imageUrl: KB('9788940651445'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000220648429' },
   ],
 
   // ────────────────────────────────────────

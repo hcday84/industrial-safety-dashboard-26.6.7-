@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cert-dashboard-v271';
+const CACHE_NAME = 'cert-dashboard-v272';
 const ASSETS = [
   '/style.css',
   '/manifest.json',
