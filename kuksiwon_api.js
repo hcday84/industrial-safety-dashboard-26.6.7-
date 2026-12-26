@@ -131,11 +131,19 @@ const KUKSIWON_API = {
       const cert = CERTIFICATIONS[certKey];
       if (!cert) continue;
 
+      // 수동으로 넣은 일정(certs_data.js)이 API보다 같거나 새 연도면 건드리지 않는다.
+      // API(공공데이터포털)는 갱신이 늦어, 덮어쓰면 2027 일정이 지난 일정으로 밀려난다(2026-12-26 확인).
+      const existing = cert.schedules || [];
+      const manualYear = Math.max(0, ...existing.map(s => {
+        const m = String(s.round || '').match(/(20\d{2})/);
+        return m ? Number(m[1]) : 0;
+      }));
+      if (Number(apiRow.연도) <= manualYear) continue;
+
       const newScheduleRow = this.toScheduleRow(apiRow);
       const newMilestones = this.toMilestones(apiRow);
 
       // 기존 schedules에서 같은 연도 항목 교체 또는 추가
-      const existing = cert.schedules || [];
       const idx = existing.findIndex(s => s.round === newScheduleRow.round);
       if (idx >= 0) {
         existing[idx] = newScheduleRow;
