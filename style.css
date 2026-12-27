@@ -3780,7 +3780,32 @@ a.ebook-badge:hover {
 .monthly-section-desc {
   color: var(--text-secondary);
   font-size: 0.875rem;
+  line-height: 1.6;
   margin-bottom: 20px;
+}
+
+/* 월별 일정 기간 배지 — 기간 숫자를 크게, 아래에 자동 갱신 안내 */
+.monthly-period {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  flex-shrink: 0;
+}
+.monthly-year-badge {
+  white-space: nowrap;
+  font-size: 1rem;
+  padding: 6px 14px;
+  letter-spacing: 0.01em;
+}
+.monthly-period-note {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+.monthly-period-note i { margin-right: 3px; }
+@media (max-width: 600px) {
+  #monthly-section .section-header { flex-wrap: wrap; gap: 8px; }
+  .monthly-period { align-items: flex-start; }
 }
 
 /* ── 이달의 신간 확인하기 (웰컴 화면, 발주&재고관리에서 이동) ── */
