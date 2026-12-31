@@ -53,6 +53,7 @@ const REAL_BOOKS = {
     { title: '2027 전기응용 및 공사재료', author: '김상훈, 한빛전기수험연구회', publisher: '윤조북스', price: 13500, originalPrice: 15000, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013680660', isbn: '9791194702627', imageUrl: KB('9791194702627'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000221573699' },
     { title: '2026 전기기사 필기 최근 10년간 기출문제', author: '이재원', publisher: '일진사', price: 22500, originalPrice: 25000, discount: '10%', rating: 5, reviews: 2, tags: [], hasEbook: false, isbn: '9791169673495', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791169673495.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218820738' },
     { title: '2026 전기기사 필기 필수기출 1200제', author: '엔지니어랩 연구소', publisher: '엔지니어랩', price: 27000, originalPrice: 30000, discount: '10%', rating: 4.8, reviews: 37, tags: [], hasEbook: false, isbn: '9791173490996', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791173490996.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218188325' },
+    { title: '2027 전기기사 실기', author: '김상훈, 한빛전기수험연구회', publisher: '윤조', price: 35100, originalPrice: 39000, discount: '10%', rating: 5, reviews: 2, tags: [], hasEbook: false, isbn: '9791194702863', imageUrl: KB('9791194702863'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222185039' },
   ],
 
   // ────────────────────────────────────────
@@ -148,6 +149,7 @@ const REAL_BOOKS = {
     { title: '2026 시나공 정보처리기사 실기 기출문제집', author: '길벗알앤디', publisher: '길벗', price: 20700, originalPrice: 23000, discount: '10%', rating: 4, reviews: 27, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012523021', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791140717491.jpg', pageUrl: 'https://product.kyobobook.co.kr/detail/S000219055682' },
     { title: '2026 수제비 정보처리기사 필기 기출문제집', author: '윤영빈 외', publisher: '수제비', price: 20700, originalPrice: 23000, discount: '10%', rating: 5, reviews: 10, tags: [], hasEbook: false, isbn: '9791199551008', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791199551008.jpg', saleStatus: '품절', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218609731' },
     { title: '2026 이기적 정보처리기사 필기+실기 올인원', author: '고소현', publisher: '영진닷컴', price: 40500, originalPrice: 45000, discount: '10%', rating: 4.6, reviews: 14, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000011845197', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9788931479805.jpg', saleStatus: '품절', pageUrl: 'https://product.kyobobook.co.kr/detail/S000217287449' },
+    { title: '2027 흥달쌤의 정보처리기사 실기+프로그래밍언어 세트', author: '이흥직', publisher: '에듀콕스', price: 36000, originalPrice: 40000, discount: '10%', tags: [], hasEbook: false, isbn: '9791193666630', imageUrl: KB('9791193666630'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222257674' },
   ],
 
   // ────────────────────────────────────────
@@ -170,6 +172,7 @@ const REAL_BOOKS = {
     { title: '2026 따다 건설안전산업기사 실기 초간단 핵심완성 필답형+작업형 세트', author: '김병진, 김희권', publisher: '예문사', price: 34200, originalPrice: 38000, discount: '10%', tags: [], hasEbook: false, isbn: '9788927462125', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9788927462125.jpg', pageUrl: 'https://product.kyobobook.co.kr/detail/S000219602363' },
     { title: '2027 건설안전산업기사실기 필답형+작업형 4주완성', author: '경국현', publisher: '명인북스', price: 34200, originalPrice: 38000, discount: '10%', tags: [], hasEbook: false, isbn: '9791194269519', imageUrl: KB('9791194269519'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000221936219' },
     { title: '2027 건설안전산업기사 필기 기출문제', author: '김응주', publisher: '책과상상', price: 22500, originalPrice: 25000, discount: '10%', tags: [], hasEbook: false, isbn: '9791169674324', imageUrl: KB('9791169674324'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222037963' },
+    { title: '2027 AI 건설안전산업기사 필기 이론+문제+요점QR 세트', author: '정재수', publisher: '세화', price: 37800, originalPrice: 42000, discount: '10%', tags: [], hasEbook: false, isbn: '9788931714210', imageUrl: KB('9788931714210'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000221600735' },
   ],
 
   // ────────────────────────────────────────
@@ -214,6 +217,7 @@ const REAL_BOOKS = {
     { title: '기계 인벤터-3D/2D 실기 활용서[일반기계기사, 기계설계산업기사, 전산응용기계제도기능사 대비]', author: '권신혁', publisher: '예문사', price: 25200, originalPrice: 28000, discount: '10%', tags: [], hasEbook: false, isbn: '9788927450306', imageUrl: KB('9788927450306'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000201944602' },
     { title: '개념탑재 일반기계기사 작업형 실기 3일 완성', author: '개념탑재팀', publisher: '피앤피북', price: 21600, originalPrice: 24000, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000011429826', isbn: '9791194085478', imageUrl: KB('9791194085478'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000216407721' },
     { title: '2027 일반기계기사 필기+무료동영상 세트', author: '김영기', publisher: '구민사', price: 55800, originalPrice: 62000, discount: '10%', tags: [], hasEbook: false, isbn: '9791168757783', imageUrl: KB('9791168757783'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222164467' },
+    { title: '일반기계기사 필기: 이론정리 편', author: '고진목', publisher: '에디북스', price: 18000, originalPrice: 20000, discount: '10%', tags: [], hasEbook: false, isbn: '9791197295713', imageUrl: KB('9791197295713'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000001985595' },
   ],
 
   // ────────────────────────────────────────
@@ -302,6 +306,7 @@ const REAL_BOOKS = {
     { title: '2026 모아 가스기능사 실기 핵심이론+과년도 13개년', author: '모아합격전략연구소', publisher: '모아교육그룹', price: 33300, originalPrice: 37000, discount: '10%', rating: 5, reviews: 9, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012567322', isbn: '9791168045071', imageUrl: KB('9791168045071'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218822380' },
     { title: '2026 모아 가스기능사 필기 핵심이론+과년도 12개년', author: '모아합격전략연구소', publisher: '모아교육그룹', price: 28800, originalPrice: 32000, discount: '10%', rating: 5, reviews: 6, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012565414', isbn: '9791168044906', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9791168044906.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218629626' },
     { title: '홍까스와 함께하는 가스기능사 필기 핵심강의노트', author: '홍경표', publisher: '에듀피디', price: 22500, originalPrice: 25000, discount: '10%', rating: 4.6, reviews: 4, tags: [], hasEbook: false, isbn: '9791155865668', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9791155865668.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000214578925' },
+    { title: '2027 가스기능사 필기 10일 완성+기출 5개년 무료동영상', author: '권오수, 현일식, 황이영', publisher: '예문사', price: 20700, originalPrice: 23000, discount: '10%', tags: [], hasEbook: false, isbn: '9788927464013', imageUrl: KB('9788927464013'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222131380' },
   ],
 
   // ────────────────────────────────────────
@@ -387,6 +392,7 @@ const REAL_BOOKS = {
     { title: '2027 이기적 컴퓨터활용능력 1급 실기 기출문제집', author: '박윤정', publisher: '영진닷컴', price: 19800, originalPrice: 22000, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013777682', isbn: '9788931483482', imageUrl: KB('9788931483482'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000221738734' },
     { title: '2027 이기적 컴퓨터활용능력 1급 필기 최신문제집 10일 패스', author: '영진정보연구소, 홍태성', publisher: '영진닷컴', price: 19800, originalPrice: 22000, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013969379', isbn: '9788931483536', imageUrl: KB('9788931483536'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222136863' },
     { title: '2026 한 권으로 끝장내는 이기적X커미조아가현샘 컴퓨터활용능력 1급 실기', author: '박가현', publisher: '영진닷컴', price: 23400, originalPrice: 26000, discount: '10%', rating: 5, reviews: 20, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012329294', isbn: '9788931478075', imageUrl: KB('9788931478075'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218667743' },
+    { title: '2027 빠르게 따는 컴퓨터활용능력 1급 필기+실기', author: '이강용, 박은선', publisher: '골든래빗(주)', price: 36000, originalPrice: 40000, discount: '10%', rating: 5, reviews: 14, tags: [], hasEbook: false, isbn: '9791124516614', imageUrl: KB('9791124516614'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000221268797' },
   ],
 
   // ────────────────────────────────────────
@@ -412,6 +418,7 @@ const REAL_BOOKS = {
     { title: '2027 시나공 컴퓨터활용능력 2급 실기 총정리', author: '길벗알앤디', publisher: '길벗', price: 17100, originalPrice: 19000, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013743243', isbn: '9791140720828', imageUrl: KB('9791140720828'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000221730142' },
     { title: '2027 에듀윌 컴퓨터활용능력 2급 필기 기본서', author: '이상미, 양숙희, 에듀윌 IT자격교육연구소', publisher: '에듀윌', price: 19800, originalPrice: 22000, discount: '10%', tags: [], hasEbook: false, isbn: '9791136043788', imageUrl: KB('9791136043788'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000221745439' },
     { title: '2027 이기적 컴퓨터활용능력 2급 필기 기출문제집 800제', author: '영진정보연구소', publisher: '영진닷컴', price: 11700, originalPrice: 13000, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013969386', isbn: '9788931483253', imageUrl: KB('9788931483253'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222136752' },
+    { title: '2027 합격Easy 7일 챌린지 컴퓨터활용능력 2급 필기', author: '정남경', publisher: '건기원', price: 18900, originalPrice: 21000, discount: '10%', tags: [], hasEbook: false, isbn: '9791157679720', imageUrl: KB('9791157679720'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222096694' },
   ],
 
   // ────────────────────────────────────────
@@ -431,6 +438,7 @@ const REAL_BOOKS = {
     { title: '이지패스 2026 ADsP 데이터분석 준전문가', author: '전용문', publisher: '위키북스', price: 27000, originalPrice: 30000, discount: '10%', rating: 5, reviews: 425, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012314588', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9791158396510.jpg', saleStatus: '품절', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218736039' },
     { title: '2026 빠르게 따는 ADsP 데이터분석 준전문가', author: '임한울, 조영훈, 이유성', publisher: '골든래빗', price: 27000, originalPrice: 30000, discount: '10%', rating: 5, reviews: 26, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012439045', isbn: '9791194383697', imageUrl: KB('9791194383697'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218942038' },
     { title: '2026 이기적 ADsP 데이터분석 준전문가 기본서', author: '임경덕', publisher: '영진닷컴', price: 22500, originalPrice: 25000, discount: '10%', rating: 4.8, reviews: 41, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000011643326', isbn: '9788931477207', imageUrl: KB('9788931477207'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000216858037' },
+    { title: '2027 시대에듀 유선배 데이터분석 준전문가 ADsP 핵심이론+기출변형+무료강의', author: '정미나', publisher: '시대고시기획', price: 27000, originalPrice: 30000, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000014034956', isbn: '9791143427304', imageUrl: KB('9791143427304'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222285048' },
   ],
 
   // ────────────────────────────────────────
@@ -493,6 +501,8 @@ const REAL_BOOKS = {
     { title: '2027 토목기사 실기', author: '이경미, 권유동', publisher: '성안당', price: 31500, originalPrice: 35000, discount: '10%', tags: [], hasEbook: false, isbn: '9788931512380', imageUrl: KB('9788931512380'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000221804258' },
     { title: '2027 토목기사산업기사 필기 철근콘크리트 및 강구조', author: '채수하, 신광열', publisher: '예문사', price: 21600, originalPrice: 24000, discount: '10%', tags: [], hasEbook: false, isbn: '9788927463481', imageUrl: KB('9788927463481'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000221652972' },
     { title: '2026 토목기사 필기 4주완성 핵심 및 과년도', author: '이상도 외', publisher: '한솔아카데미', price: 40500, originalPrice: 45000, discount: '10%', rating: 5, reviews: 37, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012305224', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9791166547461.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218561636' },
+    { title: '2027 토목기사·토목산업기사필기 시리즈 5: 토질 및 기초', author: '안성중, 박광진, 김창원, 홍성협', publisher: '한솔아카데미', price: 25200, originalPrice: 28000, discount: '10%', rating: 4.5, reviews: 4, tags: [], hasEbook: false, isbn: '9791166549335', imageUrl: KB('9791166549335'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222029150' },
+    { title: '2027 토목기사·토목산업기사필기 시리즈 3: 수리학 및 수문학', author: '심기오, 노재식, 한웅규', publisher: '한솔아카데미', price: 25200, originalPrice: 28000, discount: '10%', rating: 5, reviews: 3, tags: [], hasEbook: false, isbn: '9791166549311', imageUrl: KB('9791166549311'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222029077' },
   ],
 
   // ────────────────────────────────────────
@@ -514,6 +524,8 @@ const REAL_BOOKS = {
     { title: '2026 건축기사·건축산업기사 시리즈 4: 건축설비', author: '오병칠, 권영철, 오호영', publisher: '한솔아카데미', price: 24300, originalPrice: 27000, discount: '10%', rating: 5, reviews: 18, tags: [], hasEbook: false, isbn: '9791166547577', imageUrl: KB('9791166547577'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218353214' },
     { title: '2026 에듀윌 건축기사 필기 10+2개년 기출문제집', author: '최하진', publisher: '에듀윌', price: 35100, originalPrice: 39000, discount: '10%', rating: 5, reviews: 10, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013223871', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791136039620.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218189843' },
     { title: '2026 에듀윌 건축기사 필기 한권끝장', author: '김강섭', publisher: '에듀윌', price: 36000, originalPrice: 40000, discount: '10%', rating: 5, reviews: 1, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013223873', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791136040138.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218473002' },
+    { title: '2027 건축기사·건축산업기사필기 시리즈 3: 건축구조', author: '안광호, 고길용', publisher: '한솔아카데미', price: 24300, originalPrice: 27000, discount: '10%', tags: [], hasEbook: false, isbn: '9791166549557', imageUrl: KB('9791166549557'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222143029' },
+    { title: '2027 모아 건축기사 실기(핵심이론+과년도 9개년)', author: 'MCC(MOA Creator Center)', publisher: '모아교육그룹', price: 28800, originalPrice: 32000, discount: '10%', tags: [], hasEbook: false, isbn: '9791168047914', imageUrl: KB('9791168047914'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222102779' },
   ],
 
   // ────────────────────────────────────────
@@ -602,6 +614,8 @@ const REAL_BOOKS = {
     { title: '발송배전기술사 기본기초이론 및 고장계산 4', author: '이종수', publisher: '전기박사드림', price: 45000, originalPrice: 50000, discount: '10%', tags: ['추천'], hasEbook: false, isbn: '9791199492646', imageUrl: null, saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000219074079' },
     { title: '발송배전기술사 기본기초이론 2', author: '이종수', publisher: '전기박사드림', price: 45000, originalPrice: 50000, discount: '10%', tags: [], hasEbook: false, isbn: '9791198683571', imageUrl: KB('9791198683571'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000217333389' },
     { title: '발송배전기술사 기본기초이론 1', author: '이종수', publisher: '전기박사드림', price: 45000, originalPrice: 50000, discount: '10%', tags: [], hasEbook: false, isbn: '9791198683564', imageUrl: KB('9791198683564'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000217333384' },
+    { title: '발송배전기술사 기본 기초이론 및 고장계산 2: 전자기학과 회로이론', author: '이종수', publisher: '전기박사드림', price: 45000, originalPrice: 50000, discount: '10%', tags: [], hasEbook: false, isbn: '9791124543085', imageUrl: KB('9791124543085'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222180242' },
+    { title: '발송배전기술사 기본 기초이론 및 고장계산 4: 대칭 성분법의 개념 및 선로 정수의 이해', author: '이종수', publisher: '전기박사드림', price: 45000, originalPrice: 50000, discount: '10%', tags: [], hasEbook: false, isbn: '9791124543108', imageUrl: KB('9791124543108'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222180264' },
   ],
 
   '전기응용기술사': [
@@ -821,6 +835,7 @@ const REAL_BOOKS = {
     { title: '2027 간호조무사 파이널 7일 완성', author: '피앤피북 편집부', publisher: '피앤피북', price: 19800, originalPrice: 22000, discount: '10%', tags: [], hasEbook: false, isbn: '9791124549186', imageUrl: KB('9791124549186'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000221109096' },
     { title: '2027 박문각 간호조무사 필기+실기 만점왕 합격모의고사 +무료특강', author: '박지혜', publisher: '박문각', price: 16200, originalPrice: 18000, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013686818', isbn: '9791176494915', imageUrl: KB('9791176494915'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000221600426' },
     { title: '간호조무사 교과서 요약집', author: '간호조무사 학술연구회', publisher: '라이프사이언스', price: 17000, originalPrice: 17000, discount: '0%', tags: [], hasEbook: false, isbn: '9788961544788', imageUrl: KB('9788961544788'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000217114028' },
+    { title: '2027 간호조무사총정리문제 (7일 완성)', author: '노성신', publisher: '책과상상', price: 15300, originalPrice: 17000, discount: '10%', tags: [], hasEbook: false, isbn: '9791169673587', imageUrl: KB('9791169673587'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222028010' },
   ],
 
   '작업치료사': [
@@ -926,6 +941,8 @@ const REAL_BOOKS = {
     { title: '2025 토목기사/토목산업기사 대비 핵심시리즈 2: 측량학', author: '송낙원, 송용희', publisher: '성안당', price: 21600, originalPrice: 24000, discount: '10%', tags: ['추천'], hasEbook: false, isbn: '9788931511628', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9788931511628.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000214176428' },
     { title: '2025 토목기사/토목산업기사 대비 핵심시리즈 6: 상하수도공학', author: '박재성', publisher: '성안당', price: 22500, originalPrice: 25000, discount: '10%', tags: [], hasEbook: false, isbn: '9788931511666', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9788931511666.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000214145837' },
     { title: '2025 토목기사/토목산업기사 대비 핵심시리즈 3: 수리수문학', author: '박영태', publisher: '성안당', price: 22500, originalPrice: 25000, discount: '10%', tags: [], hasEbook: false, isbn: '9788931511635', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9788931511635.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000214145833' },
+    { title: '2027 토목기사·토목산업기사필기 시리즈 5: 토질 및 기초', author: '안성중, 박광진, 김창원, 홍성협', publisher: '한솔아카데미', price: 25200, originalPrice: 28000, discount: '10%', rating: 4.5, reviews: 4, tags: [], hasEbook: false, isbn: '9791166549335', imageUrl: KB('9791166549335'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222029150' },
+    { title: '2027 토목기사·토목산업기사필기 시리즈 3: 수리학 및 수문학', author: '심기오, 노재식, 한웅규', publisher: '한솔아카데미', price: 25200, originalPrice: 28000, discount: '10%', rating: 5, reviews: 3, tags: [], hasEbook: false, isbn: '9791166549311', imageUrl: KB('9791166549311'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222029077' },
   ],
 
   '건축산업기사': [
@@ -942,6 +959,8 @@ const REAL_BOOKS = {
     { title: '2026 건축기사·건축산업기사 시리즈 5: 건축법규', author: '현정기, 조영호, 한웅규, 김주석', publisher: '한솔아카데미', price: 24300, originalPrice: 27000, discount: '10%', rating: 5, reviews: 19, tags: [], hasEbook: false, isbn: '9791166547584', imageUrl: KB('9791166547584'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218353219' },
     { title: '2026 건축산업기사 필기 4주완성', author: '남재호, 송우용', publisher: '한솔아카데미', price: 39600, originalPrice: 44000, discount: '10%', rating: 5, reviews: 14, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012408612', isbn: '9791166547416', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9791166547416.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218686161' },
     { title: '이패스 실내건축기사(산업기사) 실기 작업형', author: '강덕진', publisher: '이패스코리아', price: 28800, originalPrice: 32000, discount: '10%', rating: 2.7, reviews: 8, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013125531', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791172095109.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000220161851' },
+    { title: '2027 건축기사·건축산업기사필기 시리즈 3: 건축구조', author: '안광호, 고길용', publisher: '한솔아카데미', price: 24300, originalPrice: 27000, discount: '10%', tags: [], hasEbook: false, isbn: '9791166549557', imageUrl: KB('9791166549557'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222143029' },
+    { title: '2027 건축기사·건축산업기사필기 시리즈 2: 건축시공', author: '한규대, 김형중, 이명철', publisher: '한솔아카데미', price: 24300, originalPrice: 27000, discount: '10%', tags: [], hasEbook: false, isbn: '9791166549540', imageUrl: KB('9791166549540'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222286766' },
   ],
 
   '실내건축기사': [
@@ -960,6 +979,7 @@ const REAL_BOOKS = {
     { title: '실내건축기사 2차실기', author: '동방디자인학원', publisher: '동방디자인', price: 28800, originalPrice: 32000, discount: '10%', tags: [], hasEbook: false, isbn: '9788986881707', imageUrl: KB('9788986881707'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000001370141' },
     { title: '2027 실내건축기사 필기 예상문제집', author: '에듀채널 편집부(AI 활용)', publisher: '스터디채널', price: 20700, originalPrice: 23000, discount: '10%', tags: [], hasEbook: false, isbn: '9791176182263', imageUrl: KB('9791176182263'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000221838228' },
     { title: '최신판 이패스 실내건축기사(산업기사) 실기 작업형', author: '강덕진', publisher: '이패스코리아', price: 28800, originalPrice: 32000, discount: '10%', rating: 2.7, reviews: 8, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013125531', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9791172095109.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000220161851' },
+    { title: '2027 나합격 실내건축기사 필기 핵심이론+18개년 기출+무료특강+온라인CBT문제풀이', author: '김수진', publisher: '삼원북스', price: 32400, originalPrice: 36000, discount: '10%', tags: [], hasEbook: false, isbn: '9791176400862', imageUrl: KB('9791176400862'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222285627' },
   ],
 
   '조경기사': [
@@ -1014,6 +1034,7 @@ const REAL_BOOKS = {
     { title: '2027 조경기능사 필기 5개년 시험문제', author: '윤봉준', publisher: '크라운출판사', price: 17100, originalPrice: 19000, discount: '10%', tags: [], hasEbook: false, isbn: '9788940651759', imageUrl: KB('9788940651759'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000221950336' },
     { title: '2027 나합격 조경기능사 필기+무료특강+온라인 CBT 문제풀이', author: '나합격콘텐츠연구소', publisher: '삼원북스', price: 25200, originalPrice: 28000, discount: '10%', tags: [], hasEbook: false, isbn: '9791176400831', imageUrl: KB('9791176400831'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222121503' },
     { title: '2026 나합격 조경기능사 필기+무료특강', author: '조은정', publisher: '삼원북스', price: 25200, originalPrice: 28000, discount: '10%', rating: 3.8, reviews: 3, tags: [], hasEbook: false, isbn: '9791199411531', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9791199411531.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000217298551' },
+    { title: '2026 조경기능사 필기', author: '이윤진', publisher: '한솔아카데미', price: 26100, originalPrice: 29000, discount: '10%', rating: 5, reviews: 6, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012898300', isbn: '9791166548406', imageUrl: KB('9791166548406'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000219015668' },
   ],
 
   '측량및지형공간정보기사': [
@@ -1088,6 +1109,7 @@ const REAL_BOOKS = {
     { title: '모아 건설안전기사 필기', author: '윤경화', publisher: '모아교육그룹', price: 37800, originalPrice: 42000, discount: '10%', rating: 5, reviews: 10, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013372304', isbn: '9791168045873', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9791168045873.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000219601573' },
     { title: '2026 한번에 합격하는 건설안전기사 기출문제집 필기', author: '강윤진', publisher: '성안당', price: 27000, originalPrice: 30000, discount: '10%', rating: 5, reviews: 10, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012691543', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9788931585575.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218749521' },
     { title: '2027 나합격 건설안전기사 필기 + 무료특강', author: '김현우, 허선혜', publisher: '삼원북스', price: 38700, originalPrice: 43000, discount: '10%', rating: 4.2, reviews: 5, tags: [], hasEbook: false, isbn: '9791194997948', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9791194997948.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000219514820' },
+    { title: '2027 직8딴 직접 8일 만에 딴 건설안전기사 필기', author: '김진태', publisher: '김영북스', price: 32400, originalPrice: 36000, discount: '10%', tags: [], hasEbook: false, isbn: '9791173493652', imageUrl: KB('9791173493652'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222290201' },
   ],
 
   '소방설비산업기사(기계분야)': [
@@ -1114,6 +1136,7 @@ const REAL_BOOKS = {
     { title: '2026 평생 무료 동영상과 함께하는 소방설비산업기사 필기 최근 기출문제(전기편)', author: '강석민, 정진홍', publisher: '세진북스', price: 22500, originalPrice: 25000, discount: '10%', rating: 5, reviews: 3, tags: ['추천'], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012141068', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9791157457373.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218191535' },
     { title: '2026 찐합격 7개년 과년도 소방설비산업기사 필기 (전기 ③-7)', author: '공하성', publisher: '성안당', price: 26550, originalPrice: 29500, discount: '10%', rating: 5, reviews: 2, tags: ['추천'], hasEbook: false, isbn: '9788931514094', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9788931514094.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218728792' },
     { title: '2026 소방설비산업기사 필기 전기 3', author: '공하성', publisher: '성안당', price: 41400, originalPrice: 46000, discount: '10%', rating: 5, reviews: 1, tags: ['추천'], hasEbook: false, isbn: '9788931514032', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9788931514032.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218735475' },
+    { title: '소방설비산업기사(전기분야) 필기 예상문제', author: '에듀채널 편집부(AI 활용)', publisher: '스터디채널', price: 20700, originalPrice: 23000, discount: '10%', tags: [], hasEbook: false, isbn: '9791176183628', imageUrl: KB('9791176183628'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222330889' },
   ],
 
   '소방시설관리사': [
@@ -1144,6 +1167,7 @@ const REAL_BOOKS = {
     { title: '2027 체크업 소방시설관리사 단원별 기출문제집', author: '김종상', publisher: '북스케치', price: 26100, originalPrice: 29000, discount: '10%', tags: [], hasEbook: false, isbn: '9791124496206', imageUrl: KB('9791124496206'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222141677' },
     { title: '2026 찐합격 31년 과년도 소방시설관리사 1차', author: '공하성', publisher: '성안당', price: 44100, originalPrice: 49000, discount: '10%', rating: 5, reviews: 7, tags: [], hasEbook: false, isbn: '9788931513943', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9788931513943.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218400484' },
     { title: '2026 엔드 업 소방시설관리사 만제: 설계 및 시공', author: '함형덕', publisher: '모아교육그룹', price: 51300, originalPrice: 57000, discount: '10%', rating: 5, reviews: 6, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012730742', isbn: '9791168045101', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9791168045101.jpg', saleStatus: '절판', pageUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012730742' }, // 2026-08-23: 종이책 절판 확인, eBook만 판매 중이라 pageUrl을 eBook 상품페이지로 교체
+    { title: '2027 소방시설관리사 제1차 (Non-Stop High-Pass)', author: '김상현', publisher: '동일출판사', price: 49500, originalPrice: 55000, discount: '10%', tags: [], hasEbook: false, isbn: '9788938117762', imageUrl: KB('9788938117762'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000220860175' },
   ],
 
   '산업위생관리기사': [
@@ -1163,6 +1187,7 @@ const REAL_BOOKS = {
     { title: '2027 물쌤닷컴 산업위생관리기사 산업기사 필기', author: '최고야', publisher: '미교원(미래교육개발원)', price: 30600, originalPrice: 34000, discount: '10%', tags: [], hasEbook: false, isbn: '9791194457350', imageUrl: KB('9791194457350'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222073107' },
     { title: '2027 합격비법 산업위생관리기사 필기 핵심이론 및 예상문제', author: '이태랑', publisher: '오스틴북스', price: 20700, originalPrice: 23000, discount: '10%', tags: [], hasEbook: false, isbn: '9791124051726', imageUrl: KB('9791124051726'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222102079' },
     { title: '2026 물쌤닷컴 산업위생관리기사 산업기사 실기+기출해설', author: '최고야', publisher: '미교원(미래교육개발원)', price: 31500, originalPrice: 35000, discount: '10%', rating: 5, reviews: 1, tags: [], hasEbook: false, isbn: '9791194457237', imageUrl: KB('9791194457237'), saleStatus: '품절', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218971495' },
+    { title: '2027 시대에듀 무단뽀 산업위생관리기사 필기 + 무료 동영상', author: '제민주, 이승용, 양세훈, 김유창', publisher: '시대고시기획', price: 36000, originalPrice: 40000, discount: '10%', rating: 5, reviews: 1, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013999584', isbn: '9791143423610', imageUrl: KB('9791143423610'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222250168' },
   ],
 
   '위험물기능사': [
@@ -1188,6 +1213,8 @@ const REAL_BOOKS = {
     { title: '2026 모아 위험물기능사 실기 핵심이론+과년도 10개년+무료특강', author: '모아합격전략연구소', publisher: '모아교육그룹', price: 27000, originalPrice: 30000, discount: '10%', rating: 5, reviews: 2, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012730630', isbn: '9791168045200', imageUrl: KB('9791168045200'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218918422' },
     { title: '2026 위험물기능사 실기 - 요약이론 & 13개년 기출문제집', author: '파이팅혼공TV', publisher: '지식오름', price: 27000, originalPrice: 30000, discount: '10%', rating: 5, reviews: 1, tags: [], hasEbook: false, isbn: '9791174910196', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9791174910196.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218080875' },
     { title: '2026 나합격 위험물기능사 필기 + 실기 + 무료특강', author: '나합격콘텐츠연구소', publisher: '삼원북스', price: 36900, originalPrice: 41000, discount: '10%', rating: 4.7, reviews: 8, tags: [], hasEbook: false, isbn: '9791194997443', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9791194997443.jpg', saleStatus: '품절', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218741778' },
+    { title: '2026 박문각 위험물기능사 필기 기본서', author: '김연진', publisher: '박문각', price: 22410, originalPrice: 24900, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012095075', isbn: '9791175192959', imageUrl: KB('9791175192959'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000218228793' },
+    { title: '2027 기분파 위험물기능사 필기', author: '에듀웨이 R&D 연구소', publisher: '에듀웨이', price: 18000, originalPrice: 20000, discount: '10%', tags: [], hasEbook: false, isbn: '9791194328599', imageUrl: KB('9791194328599'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222297251' },
   ],
 
   '위험물산업기사': [
@@ -1213,6 +1240,7 @@ const REAL_BOOKS = {
     { title: '모아 위험물산업기사 필기', author: '모아합격전략연구소', publisher: '모아교육그룹', price: 27000, originalPrice: 30000, discount: '10%', rating: 5, reviews: 6, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013370070', isbn: '9791168045811', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9791168045811.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000219450771' },
     { title: '2026 나합격 위험물산업기사 필기 + 실기 + 무료특강', author: '나합격콘텐츠연구소', publisher: '삼원북스', price: 38700, originalPrice: 43000, discount: '10%', rating: 4.7, reviews: 16, tags: [], hasEbook: false, isbn: '9791194997337', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9791194997337.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218358287' },
     { title: '2022 단기완성 위험물산업기사 필기 최근 기출문제 + 무료 동영상 강의', author: '정진홍', publisher: '세진북스', price: 22500, originalPrice: 25000, discount: '10%', tags: [], hasEbook: false, isbn: '9791157454846', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791157454846.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000001754685' },
+    { title: '2026 박문각 위험물산업기사 필기+무료특강', author: '김연진', publisher: '박문각', price: 23400, originalPrice: 26000, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012288740', isbn: '9791175194434', imageUrl: KB('9791175194434'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000218729937' },
   ],
 
   '공조냉동기계기사': [
@@ -1291,6 +1319,7 @@ const REAL_BOOKS = {
     { title: '2026 고수열강 피복아크용접기능사 필기+실기', author: '정균호, 나중쇠, 박재원', publisher: '구민사', price: 27000, originalPrice: 30000, discount: '10%', tags: [], hasEbook: false, isbn: '9791168755949', imageUrl: KB('9791168755949'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000218055285' },
     { title: '2026 패스 피복아크용접기능사 필기', author: 'Gb생각공작소', publisher: '골든벨', price: 19800, originalPrice: 22000, discount: '10%', tags: [], hasEbook: false, isbn: '9791124114414', imageUrl: KB('9791124114414'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000219744318' },
     { title: '2027 피복아크용접기능사 필기 이론+기출문제집', author: '정완모, 이기훈, 이재호', publisher: '지식오름', price: 21600, originalPrice: 24000, discount: '10%', tags: [], hasEbook: false, isbn: '9791174912091', imageUrl: KB('9791174912091'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222250753' },
+    { title: '2027 단기완성 피복아크용접기능사 필기 이론 +기출문제 (핵심 이론 강의 + 평생 무료 강의 제공)', author: '최갑규', publisher: '세진북스', price: 25200, originalPrice: 28000, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013911673', isbn: '9791157458981', imageUrl: KB('9791157458981'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222015997' },
   ],
 
   '가스텅스텐아크용접기능사': [
@@ -1418,6 +1447,7 @@ const REAL_BOOKS = {
     { title: '2026 수질환경기사 실기', author: '고경미', publisher: '일진사', price: 28800, originalPrice: 32000, discount: '10%', tags: [], hasEbook: false, isbn: '9788942920938', imageUrl: KB('9788942920938'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000219511900' },
     { title: '2027 신동성 수질환경기사, 산업기사 필기', author: '신동성, 하부영, 박지연', publisher: '세진사', price: 40000, originalPrice: 40000, discount: '0%', tags: [], hasEbook: false, isbn: '9791160457452', imageUrl: KB('9791160457452'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222130135' },
     { title: '2026 나합격 수질환경기사 필기+무료특강+온라인CBT문제풀이', author: '김현우', publisher: '삼원북스', price: 39600, originalPrice: 44000, discount: '10%', rating: 4.8, reviews: 6, tags: [], hasEbook: false, isbn: '9791194997108', imageUrl: KB('9791194997108'), saleStatus: '품절', pageUrl: 'https://product.kyobobook.co.kr/detail/S000217824148' },
+    { title: '수질환경기사 필기시험', author: '고경미', publisher: '일진사', price: 36000, originalPrice: 40000, discount: '10%', rating: 5, reviews: 1, tags: [], hasEbook: false, isbn: '9788942920839', imageUrl: KB('9788942920839'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000219186598' },
   ],
 
   '초음파비파괴검사기사': [
@@ -1465,6 +1495,7 @@ const REAL_BOOKS = {
     { title: '비파괴검사 필기 공통과목 완전정복', author: 'NDT시험연구회', publisher: '세진사', price: 30000, tags: ['베스트'], hasEbook: false, isbn: '9791160455885', imageUrl: KB('9791160455885'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000208784132' },
     { title: '최신 비파괴검사 개론', author: '이형준, 노명수, 서동만', publisher: '엔플북스', price: 26100, originalPrice: 29000, discount: '10%', tags: ['추천'], hasEbook: false, isbn: '9788968130649', imageUrl: KB('9788968130649'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000001051666' },
     // 2026-09-21 확인: '자기비파괴검사기사' 전용 종이책은 없음(eBook 1종뿐). 기사/산업기사 공통 NDT 이론서로 보강, 위 6종이 실질 상한.
+    { title: '2027 자기비파괴검사기사 필기 예상문제', author: '에듀채널 편집부 (AI 활용)', publisher: '스터디채널', price: 20700, originalPrice: 23000, discount: '10%', tags: [], hasEbook: false, isbn: '9791176183529', imageUrl: KB('9791176183529'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222301572' },
   ],
 
   '전기공사기사': [
@@ -1538,6 +1569,8 @@ const REAL_BOOKS = {
     { title: '2026 에듀윌 전기 전기기능사 필기 한권끝장', author: '유치형, 홍석묵, 최대규', publisher: '에듀윌', price: 25200, originalPrice: 28000, discount: '10%', rating: 5, reviews: 46, tags: [], hasEbook: false, isbn: '9791136039194', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9791136039194.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218229311' },
     { title: '2026 시대에듀 전기기능사 필기 + 실기 한권합격', author: '김민우, 민지현', publisher: '시대에듀', price: 25200, originalPrice: 28000, discount: '10%', rating: 5, reviews: 15, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000011909604', isbn: '9791138397872', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9791138397872.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000217401797' },
     { title: '2026 이기적 전기기능사 필기 + 실기 올인원', author: '안경재', publisher: '영진.com', price: 25200, originalPrice: 28000, discount: '10%', rating: 4.9, reviews: 8, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012899740', isbn: '9788931480290', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9788931480290.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000219801065' },
+    { title: '2027 전기기능사 필기 3주완성+무료강의제공', author: '이승원, 김승철, 윤종식', publisher: '한솔아카데미', price: 26100, originalPrice: 29000, discount: '10%', rating: 4.4, reviews: 2, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013682657', isbn: '9791166549083', imageUrl: KB('9791166549083'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000220860223' },
+    { title: '2027 해커스 전기기능사 필기 한권합격+무료특강 (이론+최신기출+핵심노트)', author: '오우진, 문영철, 류시형', publisher: '해커스자격증', price: 26100, originalPrice: 29000, discount: '10%', rating: 5, reviews: 10, tags: [], hasEbook: false, isbn: '9788969658135', imageUrl: KB('9788969658135'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222180239' },
   ],
 
   // ────────────────────────────────────────
@@ -1624,6 +1657,7 @@ const REAL_BOOKS = {
     { title: '2027 기발한 지게차 운전기능사 필기 총정리문제', author: '김준한', publisher: '크라운출판사', price: 11700, originalPrice: 13000, discount: '10%', tags: [], hasEbook: false, isbn: '9788940651797', imageUrl: KB('9788940651797'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222029410' },
     { title: '2027 지게차운전기능사 필기', author: '자격시험연구소', publisher: '서원각', price: 12600, originalPrice: 14000, discount: '10%', tags: [], hasEbook: false, isbn: '9791125749646', imageUrl: KB('9791125749646'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222044701' },
     { title: '2027 시대에듀 지게차운전기능사 필기 총정리 기출문제집', author: '최진호', publisher: '시대고시기획', price: 12600, originalPrice: 14000, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013849195', isbn: '9791143424976', imageUrl: KB('9791143424976'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000221905356' },
+    { title: '2027 경록 지게차운전기능사 필기', author: '한국국가기술자격시험연구회', publisher: '경록', price: 12600, originalPrice: 14000, discount: '10%', rating: 5, reviews: 1, tags: [], hasEbook: false, isbn: '9791124897003', imageUrl: KB('9791124897003'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000220870366' },
   ],
 
   // ────────────────────────────────────────
@@ -1708,6 +1742,7 @@ const REAL_BOOKS = {
     { title: '정보보안기사ㆍ산업기사 실기문제(2021)', author: '추승우', publisher: '크라운출판사', price: 22500, originalPrice: 25000, discount: '10%', rating: 4, reviews: 4, tags: ['추천'], hasEbook: false, isbn: '9788940642979', imageUrl: KB('9788940642979'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000000643982' },
     { title: '2026 알기사 정보보안기사(산업기사) 필기+핵심기출 1200제 세트', author: '조현준', publisher: '지안에듀', price: 54000, originalPrice: 60000, discount: '10%', rating: 5, reviews: 21, tags: ['추천'], hasEbook: false, isbn: '9788966113217', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9788966113217.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218322836' },
     { title: '2026 알기사 정보보안기사(산업기사) 실기', author: '정일영', publisher: '지안에듀', price: 36000, originalPrice: 40000, discount: '10%', rating: 5, reviews: 9, tags: ['추천'], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012550477', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9788966113422.jpg', saleStatus: '품절', pageUrl: 'https://product.kyobobook.co.kr/detail/S000219083573' },
+    { title: '정보보안산업기사 필기 예상문제', author: '에듀채널 편집부 (AI 활용)', publisher: '스터디채널', price: 18900, originalPrice: 21000, discount: '10%', tags: [], hasEbook: false, isbn: '9791176184663', imageUrl: KB('9791176184663'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222291212' },
   ],
 
   // ────────────────────────────────────────
@@ -1892,6 +1927,7 @@ const REAL_BOOKS = {
     { title: '2026 열림 영양사 실전모의고사 핵심요약 5회 실전모의', author: '이경연, 김지연, 이승훈, 김만수, 이진아', publisher: 'BTB Books', price: 22500, originalPrice: 25000, discount: '10%', rating: 5, reviews: 2, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013717889', isbn: '9791194690580', imageUrl: KB('9791194690580'), saleStatus: '품절', pageUrl: 'https://product.kyobobook.co.kr/detail/S000221567054' },
     { title: '2024 영양사 모의고사 핵심 문제집', author: '영양사국가고시시험연구회', publisher: '광문각', price: 30000, rating: 5, reviews: 1, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000009101083', isbn: '9791193965030', imageUrl: KB('9791193965030'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000214160633' },
     { title: '2026 시대에듀 영양사 한권으로 끝내기', author: '만점해법저자진', publisher: '시대고시기획', price: 40500, originalPrice: 45000, discount: '10%', rating: 4.4, reviews: 11, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012840425', isbn: '9791143412232', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791143412232.jpg', saleStatus: '품절', pageUrl: 'https://product.kyobobook.co.kr/detail/S000219601314' },
+    { title: '2026 영양사 핵심요약+적중문제(1교시+2교시)', author: '원성숙', publisher: '시스컴', price: 24300, originalPrice: 27000, discount: '10%', tags: [], hasEbook: false, isbn: '9791169419055', imageUrl: KB('9791169419055'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000218968545' },
   ],
 
   // ────────────────────────────────────────
@@ -1920,6 +1956,8 @@ const REAL_BOOKS = {
     { title: '2026 박문각 공인중개사 2차 단원별 기출문제집', author: '박문각 공인중개사연구소', publisher: '박문각', price: 27000, originalPrice: 30000, discount: '10%', rating: 5, reviews: 3, tags: [], hasEbook: false, isbn: '9791176490429', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791176490429.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000219931403' },
     { title: '2026 에듀윌 공인중개사 1차 부동산학개론 이영방 합격서', author: '이영방', publisher: '에듀윌', price: 16200, originalPrice: 18000, discount: '10%', rating: 4.9, reviews: 14, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012411685', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791136040008.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218640567' },
     { title: '2026 박문각 공인중개사 1차 단원별 기출문제집', author: '박문각 공인중개사연구소', publisher: '박문각', price: 27000, originalPrice: 30000, discount: '10%', rating: 4.4, reviews: 8, tags: [], hasEbook: false, isbn: '9791176490412', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791176490412.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000219926627' },
+    { title: '2027 에듀윌 공인중개사 2차 기본서 부동산공법', author: '오시훈, 에듀윌 공인중개사기출연구회', publisher: '에듀윌', price: 40500, originalPrice: 45000, discount: '10%', rating: 4.8, reviews: 7, tags: [], hasEbook: false, isbn: '9791136044648', imageUrl: KB('9791136044648'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222179559' },
+    { title: '2027 박문각 공인중개사 양진영 필수서 2차 부동산공시법령', author: '양진영', publisher: '박문각', price: 20700, originalPrice: 23000, discount: '10%', tags: [], hasEbook: false, isbn: '9791176497268', imageUrl: KB('9791176497268'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222136942' },
   ],
 
   '세무사': [
@@ -1974,6 +2012,8 @@ const REAL_BOOKS = {
     { title: '2027 박문각 감정평가사 1차 조경국 경제학원론 베스트 기출정선', author: '조경국', publisher: '박문각', price: 40500, originalPrice: 45000, discount: '10%', rating: 5, reviews: 1, tags: [], hasEbook: false, isbn: '9791176494991', imageUrl: KB('9791176494991'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000221665931' },
     { title: '2027 해커스 감정평가사(감평사) 양기백 감정평가관계법규 1차 기본서', author: '양기백', publisher: '해커스 감정평가사', price: 36000, originalPrice: 40000, discount: '10%', rating: 4.9, reviews: 18, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012973544', isbn: '9791176440387', imageUrl: KB('9791176440387'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000219713475' },
     { title: '2027 박문각 감정평가사 2차 지오 감정평가이론 기출문제', author: '지오', publisher: '박문각', price: 38700, originalPrice: 43000, discount: '10%', tags: [], hasEbook: false, isbn: '9791176493567', imageUrl: KB('9791176493567'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000221283453' },
+    { title: '2027 해커스 감정평가사 김춘환 민법 1차 기출+예상문제집', author: '김춘환', publisher: '해커스 감정평가사', price: 42300, originalPrice: 47000, discount: '10%', rating: 5, reviews: 4, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013365214', isbn: '9791176446341', imageUrl: KB('9791176446341'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000220632603' },
+    { title: '2027 박문각 감정평가사 1차 국승옥 부동산학원론 강의노트', author: '국승옥', publisher: '박문각', price: 16200, originalPrice: 18000, discount: '10%', rating: 5, reviews: 3, tags: [], hasEbook: false, isbn: '9791176491594', imageUrl: KB('9791176491594'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000220221992' },
   ],
 
   '변리사': [
@@ -2077,6 +2117,7 @@ const REAL_BOOKS = {
     { title: '시대에듀 보험계리사 1차 한권으로 끝내기 (전4권)', author: '이상호, 황사빈, 홍지민, 유준수', publisher: '시대고시기획', price: 81000, originalPrice: 90000, discount: '10%', rating: 4.5, reviews: 14, tags: [], hasEbook: false, isbn: '9791143404299', imageUrl: KB('9791143404299'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000218615607' },
     { title: '2027 올인원 7개년 보험계리사 1차 기출문제집', author: '인스TV보험교육원', publisher: '고시아카데미', price: 29700, originalPrice: 33000, discount: '10%', tags: [], hasEbook: false, isbn: '9788966314232', imageUrl: KB('9788966314232'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000220924405' },
     { title: '2026 시대에듀 보험계리사 1차 7개년 기출문제해설', author: '김명규, 류건식, 김창영', publisher: '시대고시기획', price: 36000, originalPrice: 40000, discount: '10%', rating: 5, reviews: 12, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000011937574', isbn: '9791138397612', imageUrl: KB('9791138397612'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000217462915' },
+    { title: '2027 시대에듀 보험계리사 1차 7개년 기출문제해설 한권으로 끝내기', author: '김명규, 류건식, 김창영', publisher: '시대고시기획', price: 39600, originalPrice: 44000, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013901985', isbn: '9791143424235', imageUrl: KB('9791143424235'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222071715' },
   ],
 
   '일반행정사': [
@@ -2131,6 +2172,8 @@ const REAL_BOOKS = {
     { title: '2027 해커스 사회복지사 1급 Final 봉투모의고사 5회', author: '박정훈', publisher: '해커스 사회복지사', price: 24300, originalPrice: 27000, discount: '10%', tags: [], hasEbook: false, isbn: '9791165401535', imageUrl: KB('9791165401535'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000220052169' },
     { title: '2027 김유경 사회복지사 1급 봉투모의고사', author: '김유경', publisher: '지식터', price: 16200, originalPrice: 18000, discount: '10%', tags: [], hasEbook: false, isbn: '9791124326831', imageUrl: KB('9791124326831'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222232490' },
     { title: '2027 사회복지사 1급 기출문제집 딱풀 + 무료강의', author: '김유경', publisher: '지식터', price: 31500, originalPrice: 35000, discount: '10%', rating: 5, reviews: 15, tags: [], hasEbook: false, isbn: '9791124326329', imageUrl: KB('9791124326329'), saleStatus: '품절', pageUrl: 'https://product.kyobobook.co.kr/detail/S000219744560' },
+    { title: '2027 김진원 사회복지사 1급 9개년 회차별 기출문제집', author: '김진원', publisher: '오이코스북스', price: 39600, originalPrice: 44000, discount: '10%', rating: 5, reviews: 4, tags: [], hasEbook: false, isbn: '9791192648859', imageUrl: KB('9791192648859'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000220293024' },
+    { title: '2027 김진원 사회복지사1급 시험에 꼭 나오는 기출족보 OX', author: '김진원', publisher: '오이코스북스', price: 24300, originalPrice: 27000, discount: '10%', rating: 3.8, reviews: 1, tags: [], hasEbook: false, isbn: '9791124962169', imageUrl: KB('9791124962169'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222072924' },
   ],
 
   '청소년상담사2급': [
@@ -2231,6 +2274,7 @@ const REAL_BOOKS = {
     { title: '2026 시대에듀 사회조사분석사 2급 2차 실기 한권으로 끝내기', author: '소정현', publisher: '시대고시기획', price: 31500, originalPrice: 35000, discount: '10%', rating: 4.9, reviews: 22, tags: [], hasEbook: false, isbn: '9791143405852', imageUrl: KB('9791143405852'), saleStatus: '품절', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218854000' },
     { title: '2026 사회조사분석사 기출문제 완전분석', author: '시대통계연구소', publisher: '시대고시기획', price: 27000, originalPrice: 30000, discount: '10%', rating: 4.9, reviews: 14, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000011937569', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9791138397490.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000217462891' },
     { title: '2026 해커스 사회조사분석사 2급 필기 한권합격 이론+최신기출+핵심노트', author: '김홍규', publisher: '해커스자격증', price: 30510, originalPrice: 33900, discount: '10%', tags: [], hasEbook: false, isbn: '9788969656483', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9788969656483.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218560804' },
+    { title: '2027 사회조사분석사 2급 실기 기본서', author: '현수영, 김대현', publisher: '미디어정훈', price: 31500, originalPrice: 35000, discount: '10%', rating: 5, reviews: 1, tags: [], hasEbook: false, isbn: '9791166431814', imageUrl: KB('9791166431814'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222257066' },
   ],
 
   '사회조사분석사1급': [
@@ -2371,6 +2415,7 @@ const REAL_BOOKS = {
     { title: '2026 시대에듀 물류관리사 한권으로 끝내기', author: '시대물류관리연구소', publisher: '시대고시기획', price: 37800, originalPrice: 42000, discount: '10%', rating: 5, reviews: 16, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012202685', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791138394529.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218437555' },
     { title: '2026 시대에듀 물류관리사 5개년 첨삭식 기출문제해설', author: '시대물류관리연구소', publisher: '시대고시기획', price: 23400, originalPrice: 26000, discount: '10%', rating: 4.7, reviews: 16, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012017412', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791138394512.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000217600693' },
     { title: '2026 해커스 물류관리사 한권합격 이론+최신기출', author: '이인호, 정연태, 송민', publisher: '해커스금융', price: 38700, originalPrice: 43000, discount: '10%', rating: 4.5, reviews: 9, tags: [], hasEbook: false, isbn: '9791174045553', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791174045553.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218366552' },
+    { title: '토마토패스 물류관리사 물류관련이론', author: '변달수', publisher: '예문에듀', price: 26100, originalPrice: 29000, discount: '10%', tags: [], hasEbook: false, isbn: '9791163865582', imageUrl: KB('9791163865582'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000219337565' },
   ],
 
   // ────────────────────────────────────────
@@ -2426,6 +2471,7 @@ const REAL_BOOKS = {
     { title: '2026 양재호의 도시계획기사 필기 이론편', author: '양재호', publisher: '트랜북스', price: 49500, originalPrice: 55000, discount: '10%', rating: 5, reviews: 1, tags: ['추천'], hasEbook: false, isbn: '9791193643372', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791193643372.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218229943' },
     // 2026-10-22 재확인: 법률저널 우선순위 도시계획론(제1과목) 추가 → 10종 달성.
     { title: '2026 양재호의 도시계획기사 필기 기출편', author: '양재호', publisher: '트랜북스', price: 39600, originalPrice: 44000, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012084971', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9791193643389.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218179861' },
+    { title: '2027 도시계획기사 필기 예상문제', author: '에듀채널 편집부 (AI 활용)', publisher: '스터디채널', price: 20700, originalPrice: 23000, discount: '10%', tags: [], hasEbook: false, isbn: '9791176183390', imageUrl: KB('9791176183390'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222301550' },
   ],
 
   // ────────────────────────────────────────
@@ -2630,6 +2676,8 @@ const REAL_BOOKS = {
     { title: '해커스중국어 HSK 3급 한 권으로 합격 기본서 + 실전모의고사 + 핵심어휘집', author: '리우윈, 해커스어학연구소', publisher: '해커스', price: 21510, originalPrice: 23900, discount: '10%', rating: 4.9, reviews: 58, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000005061441', isbn: '9791137904378', imageUrl: KB('9791137904378'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000061351816' },
     { title: '해커스 중국어 HSK 6급 한 권으로 고득점 달성 기본서 + 실전모의고사 + 핵심어휘집', author: '리우윈, 해커스 HSK연구소', publisher: '해커스', price: 24210, originalPrice: 26900, discount: '10%', rating: 4.9, reviews: 38, tags: [], hasEbook: false, isbn: '9791137904385', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9791137904385.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000061351817' },
     { title: '해커스 중국어 HSK 1-2급 한 권으로 가뿐하게 합격', author: '해커스 HSK연구소', publisher: '해커스어학연구소', price: 17010, originalPrice: 18900, discount: '10%', rating: 4.8, reviews: 99, tags: [], hasEbook: false, isbn: '9791164302918', imageUrl: KB('9791164302918'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000001826899' },
+    { title: 'HSK 5급 한권으로 끝내기(HSK 3.0 완벽 반영)', author: '남미숙', publisher: '다락원', price: 27900, originalPrice: 31000, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013986282', isbn: '9788927723738', imageUrl: KB('9788927723738'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222171383' },
+    { title: '(HSK 3.0 완벽 반영) HSK 3급 최강적중 모의고사(문제집+해설집+말하기 영역 IBT 모의고사)', author: '차오팡', publisher: '다락원', price: 16200, originalPrice: 18000, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013986249', isbn: '9788927723622', imageUrl: KB('9788927723622'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222044110' },
   ],
 
   '재경관리사': [
@@ -2824,6 +2872,7 @@ const REAL_BOOKS = {
     { title: '2026 해커스 한국사능력검정시험 심화(1·2·3급) 한능검 초단기 3급+ 합격', author: '해커스 한국사연구소', publisher: '해커스한국사', price: 13500, originalPrice: 15000, discount: '10%', rating: 4.8, reviews: 31, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012526761', isbn: '9788969656919', imageUrl: KB('9788969656919'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000218969538' },
     { title: '2026 에듀윌 한국사능력검정시험 심화 한권끝장+무료특강', author: '에듀윌 한국사교육연구소', publisher: '에듀윌', price: 22500, originalPrice: 25000, discount: '10%', rating: 4.9, reviews: 25, tags: [], hasEbook: false, isbn: '9791136039217', imageUrl: KB('9791136039217'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218358750' },
     { title: '2026 에듀윌 한국사능력검정시험 심화 만점자 필기노트로 2주끝장', author: '패스바이위드윌', publisher: '에듀윌', price: 20700, originalPrice: 23000, discount: '10%', rating: 4.9, reviews: 21, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013223816', isbn: '9791136039545', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9791136039545.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218268592' },
+    { title: '2027 문동균의 한국사능력검정시험 심화 한 권으로 정리하는 판서노트', author: '문동균', publisher: '에스티유니타스', price: 23400, originalPrice: 26000, discount: '10%', tags: [], hasEbook: false, isbn: '9791169667562', imageUrl: KB('9791169667562'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222257437' },
   ],
 
   '사회통합프로그램': [
@@ -2842,6 +2891,7 @@ const REAL_BOOKS = {
     { title: '2027 시대에듀 귀화 면접심사 & 사회통합프로그램 구술시험 기출분석 + 무료 강의', author: '사회통합교육연구회', publisher: '시대고시기획', price: 15300, originalPrice: 17000, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013788497', isbn: '9791143423764', imageUrl: KB('9791143423764'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000221773897' },
     { title: '2026 시대에듀 사회통합프로그램 사전평가 실전 모의고사 + 무료 강의', author: '사회통합교육연구회', publisher: '시대고시기획', price: 13500, originalPrice: 15000, discount: '10%', rating: 5, reviews: 12, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012526940', isbn: '9791143407849', imageUrl: KB('9791143407849'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000219059288' },
     { title: '2026 유튜버 눈사람쌤의 사회통합프로그램 구술시험 귀화 면접심사 핵심이론 기출문제', author: '최지은', publisher: '종이향기', price: 19800, originalPrice: 22000, discount: '10%', rating: 5, reviews: 1, tags: [], hasEbook: false, isbn: '9791174910240', imageUrl: KB('9791174910240'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218238091' },
+    { title: '2027 100% 무료강의 눈사람쌤의 사회통합프로그램 구술시험&귀화 면접심사 핵심이론&기출문제', author: '최지은', publisher: '종이향기', price: 19800, originalPrice: 22000, discount: '10%', tags: [], hasEbook: false, isbn: '9791174911827', imageUrl: KB('9791174911827'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000221816919' },
   ],
 
   '국내여행안내사': [
@@ -2889,6 +2939,7 @@ const REAL_BOOKS = {
     { title: '2026 관광통역안내사 실전 모의고사 7회분', author: '자격시험연구소', publisher: '서원각', price: 18000, originalPrice: 20000, discount: '10%', rating: 5, reviews: 5, tags: [], hasEbook: false, isbn: '9791125746898', imageUrl: KB('9791125746898'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218666756' },
     { title: '2026 시대에듀 관광학개론 한권으로 끝내기', author: '시대관광교육연구소', publisher: '시대고시기획', price: 22500, originalPrice: 25000, discount: '10%', rating: 4.9, reviews: 13, tags: [], hasEbook: false, isbn: '9791143401472', imageUrl: KB('9791143401472'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218277207' },
     { title: '2026 시대에듀 관광자원해설 한권으로 끝내기', author: '시대관광교육연구소', publisher: '시대고시기획', price: 22500, originalPrice: 25000, discount: '10%', rating: 4.7, reviews: 17, tags: [], hasEbook: false, isbn: '9791143401496', imageUrl: KB('9791143401496'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218277204' },
+    { title: '중국어 관광통역안내사 한권으로 합격하기', author: '이은미', publisher: 'JRC북스', price: 17820, originalPrice: 19800, discount: '10%', rating: 5, reviews: 2, tags: [], hasEbook: false, isbn: '9788998444617', imageUrl: KB('9788998444617'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000001632545' },
   ],
 
   '한국어능력시험(TOPIK)': [
@@ -2932,6 +2983,8 @@ const REAL_BOOKS = {
     // 2026-10-22 재확인: 해커스·에듀윌(7일컷/1주끝장)·김영북스·이기적(2026-11 출간)·박문각·혜원국어 7종 추가 → 8종이 한계(그 외는 절판).
     { title: '에듀윌 한국실용글쓰기 기출분석으로 1주끝장+무료특강', author: '이영택', publisher: '에듀윌', price: 15750, originalPrice: 17500, discount: '10%', rating: 5, reviews: 11, tags: ['추천'], hasEbook: false, isbn: '9791136036841', imageUrl: KB('9791136036841'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000216452952' },
     { title: '2026 시대에듀 한국실용글쓰기 실제 기출로 끝내기', author: '이원근, 김슬옹', publisher: '시대고시기획', price: 18000, originalPrice: 20000, discount: '10%', rating: 4.9, reviews: 111, tags: ['추천'], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012355946', isbn: '9791143406422', imageUrl: KB('9791143406422'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218787224' },
+    { title: '2027 시대에듀 오선희 쌤의 한국실용글쓰기 파이널 실전 모의고사+무료 강의', author: '오선희', publisher: '시대고시기획', price: 18000, originalPrice: 20000, discount: '10%', tags: [], hasEbook: false, isbn: '9791143427960', imageUrl: KB('9791143427960'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222301021' },
+    { title: '2027 해커스 한국실용글쓰기 7일 합격 (모의고사 5회분+무료특강)', author: '해커스 한국어연구소', publisher: '해커스자격증', price: 17100, originalPrice: 19000, discount: '10%', tags: [], hasEbook: false, isbn: '9788969658302', imageUrl: KB('9788969658302'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222334731' },
   ],
 
   '임상심리사2급': [
@@ -2957,6 +3010,7 @@ const REAL_BOOKS = {
     { title: '2026 임상심리사 2급 실기 초단기완성', author: '이은주', publisher: '예문에듀', price: 23400, originalPrice: 26000, discount: '10%', tags: [], hasEbook: false, isbn: '9791163865605', imageUrl: KB('9791163865605'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000219337568' },
     { title: '2026 원큐패스 임상심리사 2급 필기(모바일 모의고사)', author: '이경희', publisher: '다락원', price: 29700, originalPrice: 33000, discount: '10%', tags: [], hasEbook: false, isbn: '9788927775423', imageUrl: KB('9788927775423'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000218148346' },
     { title: '2026 임상심리사 2급 필기 한권으로 끝내기', author: '박지원', publisher: '시대에듀', price: 27000, originalPrice: 30000, discount: '10%', rating: 5, reviews: 11, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012067695', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/400x0/pdt/9791143400666.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000217613999' },
+    { title: '2026 홍쌤 임상심리사 2급 실기 대비', author: '홍현희', publisher: '미디어정훈', price: 30600, originalPrice: 34000, discount: '10%', tags: [], hasEbook: false, isbn: '9791166431494', imageUrl: KB('9791166431494'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000218935502' },
   ],
 
   '심리상담사': [
@@ -2998,6 +3052,7 @@ const REAL_BOOKS = {
     { title: '컬러리스트 기사 산업기사 필기 따라잡기', author: '박연지, 노은석', publisher: '시스컴', price: 27000, originalPrice: 30000, discount: '10%', tags: ['추천'], hasEbook: false, isbn: '9788960097452', imageUrl: KB('9788960097452'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000000918120' },
     { title: '컬러리스트 기사 산업기사 실기문제집', author: '류혜경, 김진선, 박연지', publisher: '경춘사', price: 12000, originalPrice: 12000, discount: '0%', tags: ['추천'], hasEbook: false, isbn: '9788958951216', imageUrl: KB('9788958951216'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000000885370' },
     { title: '2023 NEW출제경향대비 컬러리스트 필기시험 산업기사·기사 세트', author: '빈혜진', publisher: '미진사', price: 37000, originalPrice: 37000, discount: '0%', rating: 4.4, reviews: 3, tags: [], hasEbook: false, isbn: '9788940806685', imageUrl: 'https://contents.kyobobook.co.kr/sih/fit-in/458x0/pdt/9788940806685.jpg', saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000200833726' },
+    { title: '컬러리스트기사 필기 예상문제', author: '에듀채널 편집부 (AI 활용)', publisher: '스터디채널', price: 20700, originalPrice: 23000, discount: '10%', tags: [], hasEbook: false, isbn: '9791176183291', imageUrl: KB('9791176183291'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222300887' },
   ],
 
   // ────────────────────────────────────────
@@ -3127,6 +3182,7 @@ const REAL_BOOKS = {
     { title: '2027 정보처리산업기사 필기 예상문제집', author: '에듀채널 편집부(AI 활용)', publisher: '스터디채널', price: 18900, originalPrice: 21000, discount: '10%', tags: [], hasEbook: false, isbn: '9791176182157', imageUrl: KB('9791176182157'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000221816745' },
     { title: '2027 흥달쌤의 정보처리산업기사 필기', author: '이흥직', publisher: '에듀콕스', price: 28800, originalPrice: 32000, discount: '10%', tags: [], hasEbook: false, isbn: '9791193666609', imageUrl: KB('9791193666609'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000221847512' },
     { title: '2027 수제비 정보처리산업기사 필기 기본서', author: '윤영빈, 서용욱, 박인상, 김영호', publisher: '수제비출판사', price: 27900, originalPrice: 31000, discount: '10%', tags: [], hasEbook: false, isbn: '9791199730199', imageUrl: KB('9791199730199'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222141313' },
+    { title: '2027 흥달쌤의 정보처리산업기사 실기+프로그래밍언어 세트', author: '이흥직', publisher: '에듀콕스', price: 35100, originalPrice: 39000, discount: '10%', tags: [], hasEbook: false, isbn: '9791193666654', imageUrl: KB('9791193666654'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222257699' },
   ],
 
   // ────────────────────────────────────────
@@ -3226,6 +3282,7 @@ const REAL_BOOKS = {
     { title: '폐기물처리기사 필기', author: '에듀채널 편집부(AI 활용)', publisher: '스터디채널', price: 20700, originalPrice: 23000, discount: '10%', tags: [], hasEbook: false, isbn: '9791176182676', imageUrl: KB('9791176182676'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000221981990' },
     { title: '2026 폐기물처리기사·산업기사 실기', author: '서영민', publisher: '예문사', price: 32400, originalPrice: 36000, discount: '10%', tags: [], hasEbook: false, isbn: '9788927461500', imageUrl: KB('9788927461500'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000219198700' },
     { title: '에듀피디 폐기물처리기사·산업기사 실기', author: '전나훈', publisher: '에듀피디', price: 18000, originalPrice: 20000, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000008533772', isbn: '9791155865408', imageUrl: KB('9791155865408'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000212912064' },
+    { title: '2027 신동성 폐기물처리기사/산업기사 필기', author: '신동성, 하부영', publisher: '세진사', price: 36000, originalPrice: 36000, discount: '0%', tags: [], hasEbook: false, isbn: '9791160457513', imageUrl: KB('9791160457513'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222135703' },
   ],
 
   // ────────────────────────────────────────
@@ -3307,6 +3364,8 @@ const REAL_BOOKS = {
     { title: '2026 평생 무료 동영상과 함께하는 위험물기능장 실기 20개년 기출문제', author: '강석민, 정진홍', publisher: '세진북스', price: 27000, originalPrice: 30000, discount: '10%', rating: 5, reviews: 2, tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012141071', isbn: '9791157457434', imageUrl: KB('9791157457434'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218228200' },
     { title: '2026 평생 무료 동영상과 함께하는 위험물기능장 실기', author: '강석민, 정진홍', publisher: '세진북스', price: 40500, originalPrice: 45000, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012141069', isbn: '9791157457427', imageUrl: KB('9791157457427'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218228278' },
     { title: '2026 평생 무료 동영상과 함께하는 위험물기능장 필기 + 실기', author: '강석민, 정진홍', publisher: '세진북스', price: 54000, originalPrice: 60000, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012591889', isbn: '9791157458080', imageUrl: KB('9791157458080'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218961391' },
+    { title: '2027 평생 무료 동영상과 함께하는 위험물기능장 실기 21개년 기출문제', author: '강석민, 정진홍, 이민호', publisher: '세진북스', price: 29700, originalPrice: 33000, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013960346', isbn: '9791157459193', imageUrl: KB('9791157459193'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222124918' },
+    { title: '2027 평생 무료 동영상과 함께하는 위험물기능장 필기+실기  이론+기출문제', author: '강석민, 정진홍, 이민호', publisher: '세진북스', price: 56700, originalPrice: 63000, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013960348', isbn: '9791157459223', imageUrl: KB('9791157459223'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222124910' },
   ],
 
   // ────────────────────────────────────────
@@ -3327,6 +3386,8 @@ const REAL_BOOKS = {
     { title: '2026 유단자 승강기기능사 필기+실기+CBT 모의고사', author: '김창일', publisher: '미디어몬', price: 22500, originalPrice: 25000, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013083342', isbn: '9791124115039', imageUrl: KB('9791124115039'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000218732046' },
     { title: '승강기 기능사 필기', author: '최기호', publisher: '대광서림', price: 19800, originalPrice: 22000, discount: '10%', tags: [], hasEbook: false, isbn: '9788938452078', imageUrl: KB('9788938452078'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000217409902' },
     { title: '2026 승강기기능사 필기+실기 한권 완성', author: '민찬식, 김진만 외', publisher: '예문사', price: 25200, originalPrice: 28000, discount: '10%', rating: 5, reviews: 1, tags: [], hasEbook: false, isbn: '9788927459989', imageUrl: KB('9788927459989'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000218136476' },
+    { title: '2027 초스피드 승강기기능사 필기 최신출제기준 완벽 반영', author: '이후곤', publisher: '성안당', price: 31500, originalPrice: 35000, discount: '10%', tags: [], hasEbook: false, isbn: '9788931514506', imageUrl: KB('9788931514506'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222183631' },
+    { title: '모아 승강기기능사 실기', author: '모아합격전략연구소', publisher: '모아교육그룹', price: 16200, originalPrice: 18000, discount: '10%', rating: 5, reviews: 3, tags: [], hasEbook: false, isbn: '9791168045255', imageUrl: KB('9791168045255'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000218935028' },
   ],
 
   // ────────────────────────────────────────
@@ -3454,6 +3515,7 @@ const REAL_BOOKS = {
     { title: '2026 인간공학기사 필기 10개년 과년도', author: '경국현', publisher: '명인북스', price: 31500, originalPrice: 35000, discount: '10%', tags: [], hasEbook: false, isbn: '9791194269328', imageUrl: KB('9791194269328'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000218330195' },
     { title: '2027 인간공학기사 실기 초단기완성', author: '경국현', publisher: '명인북스', price: 34200, originalPrice: 38000, discount: '10%', tags: [], hasEbook: false, isbn: '9791194269731', imageUrl: KB('9791194269731'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222141323' },
     { title: '2026 인간공학기사 필기 세트', author: '김관오, 김형주, 박형준, 정재수', publisher: '세화', price: 36000, originalPrice: 40000, discount: '10%', tags: [], hasEbook: false, isbn: '9788931713633', imageUrl: KB('9788931713633'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000218612954' },
+    { title: '2026 인간공학기사 실기', author: '이광수', publisher: '일진사', price: 19800, originalPrice: 22000, discount: '10%', rating: 5, reviews: 1, tags: [], hasEbook: false, isbn: '9788942920808', imageUrl: KB('9788942920808'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000219129589' },
   ],
 
   // ────────────────────────────────────────
@@ -3528,6 +3590,7 @@ const REAL_BOOKS = {
     { title: '2027 명품 산림기능사 필기', author: '권현준', publisher: '올배움', price: 22500, originalPrice: 25000, discount: '10%', tags: ['추천'], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013892077', isbn: '9791165172206', imageUrl: KB('9791165172206'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222044226' },
     { title: '2027 산림기능사 필기', author: '이정희', publisher: '예문사', price: 24300, originalPrice: 27000, discount: '10%', tags: ['추천'], hasEbook: false, isbn: '9788927462576', imageUrl: KB('9788927462576'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000220101524' },
     { title: '2024 산림기능사 기출문제해설 핵심요약기출문제분석', author: '부민문화사 자연과학부', publisher: '부민문화사', price: 19000, tags: ['추천'], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000009621720', isbn: '9788938503756', imageUrl: KB('9788938503756'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000000633312' },
+    { title: '산림기능사 필기 예상문제', author: '에듀채널 편집부(AI 활용)', publisher: '스터디채널', price: 17100, originalPrice: 19000, discount: '10%', tags: [], hasEbook: false, isbn: '9791176183598', imageUrl: KB('9791176183598'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222330905' },
   ],
 
   // ────────────────────────────────────────
@@ -3904,6 +3967,8 @@ const REAL_BOOKS = {
     { title: '2027 한번에 끝내주기 택시운전 자격시험 총정리문제(부산,울산,경남)', author: '대한교통안전연구회', publisher: '크라운출판사', price: 11700, originalPrice: 13000, discount: '10%', tags: [], hasEbook: false, isbn: '9788940651919', imageUrl: KB('9788940651919'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222089673' },
     { title: '2026 한번에 끝내주기 택시운전 자격시험 총정리문제: 광주, 전라, 제주', author: '대한교통안전연구회', publisher: '크라운출판사', price: 11700, originalPrice: 13000, discount: '10%', tags: [], hasEbook: false, isbn: '9788940650684', imageUrl: KB('9788940650684'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000219027012' },
     { title: '2027 택시운전자격시험문제 전남광주.전북.제주도지역', author: '택시운전자격시험연구회', publisher: '책과상상', price: 11700, originalPrice: 13000, discount: '10%', tags: [], hasEbook: false, isbn: '9791169673655', imageUrl: KB('9791169673655'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222252045' },
+    { title: '2027 택시운전자격시험문제집(대구.경북.강원도지역)', author: '택시운전자격시험연구회', publisher: '책과상상', price: 11700, originalPrice: 13000, discount: '10%', tags: [], hasEbook: false, isbn: '9791169673631', imageUrl: KB('9791169673631'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222296751' },
+    { title: '2027 택시운전자격시험문제집 부산.울산.경남지역', author: '택시운전자격시험연구회', publisher: '책과상상', price: 11700, originalPrice: 13000, discount: '10%', tags: [], hasEbook: false, isbn: '9791169673624', imageUrl: KB('9791169673624'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222252044' },
   ],
 
   // ────────────────────────────────────────
@@ -3923,6 +3988,7 @@ const REAL_BOOKS = {
     // 2026-10-24 확인: 교보 판매중 전용 수험서 2권뿐 — 니치 시장
     { title: '패스 자동차차체수리기능사 필기', author: '김태원, 박상윤 외', publisher: '골든벨', price: 23400, originalPrice: 26000, discount: '10%', rating: 5, reviews: 1, tags: ['베스트'], hasEbook: false, isbn: '9791124114797', imageUrl: KB('9791124114797'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000220861013' },
     { title: '202X 자동차차체수리기능사 필기', author: '김현열, 오만진 외', publisher: '구민사', price: 25200, originalPrice: 28000, discount: '10%', tags: ['베스트'], hasEbook: false, isbn: '9791168757592', imageUrl: KB('9791168757592'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000221641017' },
+    { title: '자동차차체수리기능사 필기 예상문제', author: '에듀채널 편집부 (AI 활용)', publisher: '스터디채널', price: 16200, originalPrice: 18000, discount: '10%', tags: [], hasEbook: false, isbn: '9791176183277', imageUrl: KB('9791176183277'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222300873' },
   ],
 
   // ────────────────────────────────────────
@@ -4067,6 +4133,8 @@ const REAL_BOOKS = {
     { title: '한식조리 기능사실기한식고급요리', author: '차원, 한인경, 박보석, 이윤선, 이우숙, 양성숙, 손희진', publisher: '미림원', price: 22950, originalPrice: 25500, discount: '10%', tags: [], hasEbook: false, isbn: '9788994204680', imageUrl: KB('9788994204680'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000221519137' },
     { title: '2026 박문각 한식조리기능사 실기 기본서+무료특강', author: '안이준', publisher: '박문각', price: 19800, originalPrice: 22000, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012246117', isbn: '9791175193406', imageUrl: KB('9791175193406'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000218668238' },
     { title: '2027 NCS 원턴킬 한식조리기능사 실기시험문제', author: '윤경희, 민경미, 민경선, 최입선', publisher: '크라운출판사', price: 13500, originalPrice: 15000, discount: '10%', tags: [], hasEbook: false, isbn: '9788940651445', imageUrl: KB('9788940651445'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000220648429' },
+    { title: '2027 시대에듀 한식조리기능사 실기 한권합격', author: '배은자, 김아현, 정소연', publisher: '시대고시기획', price: 18000, originalPrice: 20000, discount: '10%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013739308', isbn: '9791143423801', imageUrl: KB('9791143423801'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000221665126' },
+    { title: '한식조리기능사 필기 실기 통합본', author: '오순환, 최덕주', publisher: '백산출판사', price: 27000, originalPrice: 27000, discount: '0%', tags: [], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000005181535', isbn: '9791166392702', imageUrl: KB('9791166392702'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000200687925' },
   ],
 
   // ────────────────────────────────────────
@@ -4269,6 +4337,7 @@ const REAL_BOOKS = {
     { title: '2026 유기농업기능사 실기', author: '김명희', publisher: '일진사', price: 26100, originalPrice: 29000, discount: '10%', tags: ['추천'], hasEbook: false, isbn: '9788942921003', imageUrl: KB('9788942921003'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000220226255' },
     { title: '2025 유기농업기능사 실기 필답형', author: '안제국, 강태윤 외', publisher: '부민문화사', price: 20000, rating: 5, reviews: 4, tags: ['추천'], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000010794662', isbn: '9788938504623', imageUrl: KB('9788938504623'), saleStatus: '품절', pageUrl: 'https://product.kyobobook.co.kr/detail/S000215561463' },
     { title: '유기농업기능사 필기', author: '김영세', publisher: '부민문화사', price: 25000, rating: 4.4, reviews: 2, tags: [], hasEbook: false, isbn: '9788938503800', imageUrl: KB('9788938503800'), saleStatus: '절판', pageUrl: 'https://product.kyobobook.co.kr/detail/S000000633317' },
+    { title: '2027 명품 유기농업기능사 필기,실기', author: '권현준', publisher: '올배움', price: 25200, originalPrice: 28000, discount: '10%', tags: [], hasEbook: false, isbn: '9791165172404', imageUrl: KB('9791165172404'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222330213' },
   ],
 
   // ────────────────────────────────────────
@@ -4428,6 +4497,7 @@ const REAL_BOOKS = {
     { title: '2026 유기농업기사 필기', author: '김두석', publisher: '성안당', price: 35100, originalPrice: 39000, discount: '10%', tags: ['베스트'], hasEbook: false, isbn: '9788931583984', imageUrl: KB('9788931583984'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000218491287' },
     { title: '2024 SD에듀 Win-Q 유기농업기사·산업기사 필기 단기합격', author: '최광희', publisher: '시대고시기획', price: 31500, originalPrice: 35000, discount: '10%', rating: 5, reviews: 7, tags: ['베스트'], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000005406180', isbn: '9791138356978', imageUrl: KB('9791138356978'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000209019450' },
     { title: '유기농업기사 필기', author: '권현준', publisher: '올배움', price: 31500, originalPrice: 35000, discount: '10%', tags: ['추천'], hasEbook: false, isbn: '9791165172046', imageUrl: KB('9791165172046'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000218941864' },
+    { title: '유기농업기사 필기 예상문제', author: '에듀채널 편집부(AI 활용)', publisher: '스터디채널', price: 20700, originalPrice: 23000, discount: '10%', tags: [], hasEbook: false, isbn: '9791176183697', imageUrl: KB('9791176183697'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222330865' },
   ],
 
   // ────────────────────────────────────────
@@ -4492,6 +4562,7 @@ const REAL_BOOKS = {
     { title: '2022 무선설비기사 산업기사 10개년 영역별 기출문제 풀이', author: '김기남 고시연구회', publisher: 'NT미디어', price: 19800, originalPrice: 22000, discount: '10%', rating: 4.4, reviews: 2, tags: ['베스트'], hasEbook: false, isbn: '9791187180234', imageUrl: KB('9791187180234'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000001898396' },
     { title: '무선설비 기출문제풀이(기사 산업기사)', author: '김기남 고시연구회', publisher: 'NT미디어', price: 31500, originalPrice: 35000, discount: '10%', tags: ['베스트'], hasEbook: false, isbn: '9791187180135', imageUrl: KB('9791187180135'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000001898390' },
     { title: '무선설비 (산업)기사 실기 노트', author: '조준익', publisher: '기한재', price: 18000, tags: ['추천'], hasEbook: false, isbn: '9788970187587', imageUrl: KB('9788970187587'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000001070779' },
+    { title: '2027 무선설비산업기사 필기', author: '구기준', publisher: '기문사', price: 36900, originalPrice: 41000, discount: '10%', tags: [], hasEbook: false, isbn: '9791194568728', imageUrl: KB('9791194568728'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222327697' },
   ],
 
   // ────────────────────────────────────────
@@ -4599,6 +4670,7 @@ const REAL_BOOKS = {
     // 2026-10-24: REAL_BOOKS 미등록(가상 도서 노출) → 교보문고 실판매 도서로 등록 (검색 관련도순, 상위 5권 베스트)
     // 2026-10-24 확인: 교보 판매중 전용 수험서 1권뿐 — 니치 시장
     { title: '2026 시대에듀 Win-Q 수산양식기사·산업기사 필기 단기합격', author: '최석희', publisher: '시대고시기획', price: 33300, originalPrice: 37000, discount: '10%', rating: 5, reviews: 10, tags: ['베스트'], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012058467', isbn: '9791143400352', imageUrl: KB('9791143400352'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000218028924' },
+    { title: '수산양식기사 필기 예상문제', author: '에듀채널 편집부(AI 활용)', publisher: '스터디채널', price: 20700, originalPrice: 23000, discount: '10%', tags: [], hasEbook: false, isbn: '9791176183642', imageUrl: KB('9791176183642'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222330878' },
   ],
 
   // ────────────────────────────────────────
@@ -4662,6 +4734,7 @@ const REAL_BOOKS = {
     { title: '2027 청소년상담사 3급 기출문제집', author: '이민아, 김은희, 고인숙, 이영란, 김현희', publisher: '신지원', price: 22500, originalPrice: 25000, discount: '10%', tags: [], hasEbook: false, isbn: '9791166337451', imageUrl: KB('9791166337451'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222035215' },
     { title: '청소년상담사 3급 필기 한권으로 끝내기', author: '고인숙', publisher: '메인에듀', price: 32400, originalPrice: 36000, discount: '10%', tags: [], hasEbook: false, isbn: '9791189357436', imageUrl: KB('9791189357436'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000061838773' },
     { title: '2026 청소년상담사 3급 이론서 전과목 통합서', author: '김형준, 유상현', publisher: '나눔Book', price: 39600, originalPrice: 44000, discount: '10%', tags: [], hasEbook: false, isbn: '9791174910417', imageUrl: KB('9791174910417'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000218603970' },
+    { title: '2027 에듀윌 청소년상담사 3급 필기 한권합격(핵심이론+기출문제+모의고사+무료특강)', author: '손용근', publisher: '에듀윌', price: 36000, originalPrice: 40000, discount: '10%', tags: [], hasEbook: false, isbn: '9791136045317', imageUrl: KB('9791136045317'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222257573' },
   ],
 
   // ────────────────────────────────────────
@@ -5247,6 +5320,8 @@ const REAL_BOOKS = {
     { title: '2026 시대에듀 Win-Q 이륜자동차정비기능사 필기 단기합격', author: '최광희', publisher: '시대고시기획', price: 26100, originalPrice: 29000, discount: '10%', rating: 4.8, reviews: 8, tags: ['추천'], hasEbook: true, ebookUrl: 'https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013050342', isbn: '9791143414168', imageUrl: KB('9791143414168'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000220004107' },
     { title: '2026 이륜자동차정비기능사 필기 예상문제집', author: '유재웅', publisher: '예문에듀', price: 21600, originalPrice: 24000, discount: '10%', rating: 1.3, reviews: 1, tags: ['추천'], hasEbook: false, isbn: '9791163865728', imageUrl: KB('9791163865728'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000219602164' },
     { title: '2026 경록 이륜자동차 정비기능사 필기', author: '경록 국가자격시험 연구위원회', publisher: '경록', price: 26100, originalPrice: 29000, discount: '10%', tags: ['추천'], hasEbook: false, isbn: '9791194560968', imageUrl: KB('9791194560968'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000220616020' },
+    { title: '2027 패스 이륜자동차정비기능사 안별 실기', author: '김학광, 전상민, 유범렬, 고훈국, 심은정, 김승기, 김주현, 여미사', publisher: '골든벨', price: 18000, originalPrice: 20000, discount: '10%', tags: [], hasEbook: false, isbn: '9791123332000', imageUrl: KB('9791123332000'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222330452' },
+    { title: '2027 이륜자동차정비기능사 필기 예상문제', author: '에듀채널 편집부 (AI 활용)', publisher: '스터디채널', price: 16200, originalPrice: 18000, discount: '10%', tags: [], hasEbook: false, isbn: '9791176183499', imageUrl: KB('9791176183499'), pageUrl: 'https://product.kyobobook.co.kr/detail/S000222301568' },
   ],
 
   // ────────────────────────────────────────
